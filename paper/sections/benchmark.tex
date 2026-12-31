@@ -109,22 +109,28 @@ operator progressively more choices.
 
 \begin{table}[t]
 \centering
-\caption{Dictionary strategies. Tree is the proposed joint optimizer.}
+\caption{Dictionary strategies. Tree is the proposed joint optimizer.
+The last two methods appear only in the validation study
+(Figure~\ref{fig:headroom}).}
 \label{tab:methods}
 \small
+\setlength{\tabcolsep}{3pt}
 \begin{tabular}{@{}lll@{}}
 \toprule
-Method & Groups & Allocation \\
+Method & Groups & Dictionary choice \\
 \midrule
-Single & All sources together & One tuned dictionary \\
-Pool & All sources together & One dictionary or none \\
-Rules & \multicolumn{2}{l@{}}{Pool plus simple splits and six-sample search} \\
+Single & All sources & One tuned dictionary \\
+Pool & All sources & One dictionary or none \\
+Rules & \multicolumn{2}{l@{}}{Pool plus splits and six-sample search} \\
 \midrule
-SourceProp & Up to 16 source groups & Proportional \\
+SourceProp & Up to 16 groups & Proportional \\
 Labels & Fixed by label & Optimized \\
 Even & From Tree & Equal \\
 Volume & From Tree & Proportional \\
-Tree & Chosen from the hierarchy & Optimized \\
+Tree & From hierarchy & Optimized \\
+\midrule
+Best Simple Split & By label & Equal or proportional \\
+Hindsight Dictionary & All sources & Trained on validation \\
 \bottomrule
 \end{tabular}
 \end{table}

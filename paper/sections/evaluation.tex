@@ -1,12 +1,12 @@
 \begin{figure*}[t]
   \centering
   \includegraphics[width=\textwidth]{figures/headroom.pdf}
-  \caption{Validation bytes saved by Single (circles), the best simple
-  split (squares) and the hindsight dictionary (triangles), each relative
+  \caption{Validation bytes saved by Single (circles), Best Simple
+  Split (squares) and Hindsight Dictionary (triangles), each relative
   to Single at 32\,KiB on the same stream and seed. Solid curves average
   seeds 1--3. The dashed curve uses one dictionary trained and tuned on
   validation itself (seed~1). All three use tuned FastCOVER.}
-  \Description{Seven budget curves. On AIT and RE3-TT the selected simple split
+  \Description{Seven budget curves. On AIT and RE3-TT Best Simple Split
   gains more as the budget grows. On the BGL control a larger single dictionary
   loses ground relative to the 32 KiB reference.}
   \label{fig:headroom}
@@ -32,7 +32,7 @@ produces the fewest bytes.
 
 \begin{table*}[t]
 \centering
-\caption{Baseline selected on validation for each stream and budget.
+\caption{Validation winners for the Rules baseline by stream and budget.
 Numbers indicate the maximum number of groups. Shares are equal
 or proportional (prop.) to input volume.}
 \label{tab:main}
@@ -134,10 +134,10 @@ positive means in 23 of 30 cases on the same test records.
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{figures/allocation.pdf}
-\caption{Online Boutique on the test block, averaged over three
-seeds. The winning rule divides space equally among services.
-It uses the entire budget (full) or the size selected on validation
-within that budget (capped).}
+\caption{Tree versus equal shares per service on Online Boutique,
+averaged over three seeds. The equal split uses the full budget
+or the size selected by Rules on validation (capped). The panels
+show test bytes per record and installed dictionary size.}
 \Description{Frame bytes for Tree remain near 48 per record.
 Full equal shares grow from 47 to over 49 bytes per record. The
 capped rule stays near 47 after 64 KiB. Tree uses less than half
@@ -174,11 +174,11 @@ budget as Tree, which fixes the groups exactly.
 
 \begin{table}[t]
 \centering
-\caption{Test savings on mixed streams. Median is the percentage
-of bytes saved by Tree against each reference. The last row
-compares Labels with SourceProp directly. Same fixes the groups
-chosen by Tree. Wins counts positive means. Above and Below count
-paired 95\% intervals entirely above and below zero.}
+\caption{Median test savings (\%) by Tree on mixed streams.
+The last row measures savings by Labels over SourceProp.
+Rows marked \emph{same} fix the groups chosen by Tree. Wins counts
+positive means. Above and Below count paired 95\% intervals
+entirely above and below zero.}
 \label{tab:ablation}
 \resizebox{\columnwidth}{!}{\input{tables/allocation-summary.tex}}
 \end{table}
@@ -256,7 +256,8 @@ while retaining the standard \zstd{} decoder.
 
 \begin{table}[t]
 \centering
-\caption{Validation compression ratios at 128\,KiB, seed 1.}
+\caption{Validation compression ratios for FSST, OnPair and Tree
+at 128\,KiB, seed 1. Higher ratios mean fewer compressed bytes.}
 \label{tab:codecs}
 \input{tables/record-codecs.tex}
 \end{table}
@@ -308,17 +309,17 @@ Each new source starts the test block with an empty probe history.
 
 \begin{table}[t]
 \centering
-\caption{New sources in the test block at 128\,KiB.
-Mean bytes saved (\%) against Single, with paired 95\%
-intervals. Each source's first eight frames count in both columns.}
+\caption{Mean test bytes saved by Tree relative to Single (\%)
+on new sources at 128\,KiB, with paired 95\% intervals.
+Both routing strategies count each source's first eight frames.}
 \label{tab:probe}
 \resizebox{\columnwidth}{!}{\input{tables/probe.tex}}
 \end{table}
 
 \begin{table*}[t]
 \centering
-\caption{Training cost, seed 1. The two time columns compare the
-128\,KiB winner from Table~\ref{tab:main} and Tree.
+\caption{Training cost, seed 1. Times compare training Tree with
+rebuilding the 128\,KiB winner from Table~\ref{tab:main}.
 The remaining columns count trainer calls across all five budgets.
 Labels and Tree reuse cost curves. Sweep includes every baseline
 fit. Distinct estimates the sweep with repeated requests pooled.}
@@ -375,10 +376,10 @@ A writer-only or reader-only process needs just its side of this total.
 
 \begin{table}[t]
   \centering
-  \caption{Validation throughput (decimal MB/s) and resident dictionary
-  objects at 128\,KiB, averaged over three seeds. Tree includes its
-  single-dictionary fallback. Codec contexts and
-  record buffers are excluded from the memory columns.}
+  \caption{Validation throughput (decimal MB/s) and loaded dictionary
+  memory for Tree and Single at 128\,KiB, averaged over three seeds.
+  Tree includes its fallback. Memory excludes codec contexts and
+  record buffers.}
   \label{tab:cost}
   \resizebox{\columnwidth}{!}{\input{tables/cost.tex}}
 \end{table}

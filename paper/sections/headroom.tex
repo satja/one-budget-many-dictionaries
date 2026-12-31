@@ -7,19 +7,20 @@
 
 Given more space, should a store enlarge its dictionary or train
 several smaller ones? Figure~\ref{fig:headroom} compares Single with
-simple splits by source, host or log type, using equal or proportional
-shares. At each budget we select the split with the largest mean
-percentage saving over Single at that budget across three seeds.
-The plot uses Single at 32\,KiB as a common reference so that we can
-also see the benefit of increasing the budget.
+two validation-only methods. Best Simple Split tries equal and
+proportional shares by source, host or log type. At each budget it
+chooses the split with the largest mean percentage saving over
+Single at that budget across three seeds. Hindsight Dictionary
+trains and tunes one dictionary on the very records it compresses.
+All three curves use Single at 32\,KiB as the common reference.
 
 On AIT, expanding one dictionary
 from 32 to 512\,KiB saved 10.2\% on average. At 32\,KiB, splitting by log type
 saved 3.4\% relative to one dictionary at that budget. At 512\,KiB,
 splitting by source saved 16.0\% relative to one 512\,KiB dictionary.
 On RE3-TT the larger single dictionary saved only 3.2\% over the 32\,KiB
-reference, while a simple split saved 14.9\% over one dictionary at 512\,KiB.
-These splits use validation results to choose groups and sizes.
+reference, while Best Simple Split saved 14.9\% over Single at 512\,KiB.
+Best Simple Split uses validation results to choose groups and sizes.
 Tree makes both choices earlier, on the scoring block.
 
 The age of the training records also affects the return from extra

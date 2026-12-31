@@ -53,8 +53,8 @@ def curves(corpus):
 def main():
     plt.rcParams.update({"font.size": 8, "pdf.fonttype": 42, "axes.spines.top": False, "axes.spines.right": False})
     fig, grid = plt.subplots(2, 4, figsize=(7.1, 3.35), sharex=True, sharey=True)
-    styles = [("Single", "#30363b", "o", "-"), ("Best simple split", "#126483", "s", "-"),
-              ("Hindsight dictionary", "#a24a16", "^", "--")]
+    styles = [("Single", "#30363b", "o", "-"), ("Best Simple Split", "#126483", "s", "-"),
+              ("Hindsight Dictionary", "#a24a16", "^", "--")]
     for ax, (corpus, title) in zip(grid.flat, CORPORA.items()):
         for values, (label, color, marker, style) in zip(curves(corpus), styles):
             ax.plot(range(5), values, label=label, color=color, marker=marker, linestyle=style,
