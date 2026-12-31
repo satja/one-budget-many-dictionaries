@@ -1,0 +1,160 @@
+{
+ "run_id": "2026-12-01-unseen-v3-mix-loghub-s1-unseen",
+ "kind": "measurement",
+ "script": "scripts/unseen_test.py",
+ "source_run": "2026-12-01-unseen-v3-mix-loghub-s1",
+ "reference_run": "2026-11-30-v3-mix-loghub-s1",
+ "dataset": {
+  "corpus_id": "mix-loghub",
+  "records_sha256": "656919fbccfcfa4ff9575b2cd808699ff9158f67d63ee6654e827b885165904e",
+  "split_version": "v1"
+ },
+ "seed": 1,
+ "data_scored": {
+  "block": "validation",
+  "start": 1047520,
+  "end": 1257025,
+  "n_records": 209505,
+  "subsets": {
+   "unseen": 53608,
+   "seen": 155897
+  }
+ },
+ "unseen_sources": 3019,
+ "raw_bytes": {
+  "unseen": 5389207,
+  "seen": 20256304
+ },
+ "probe_records": 8,
+ "compression_level": 3,
+ "curve_prefixes": [
+  "2026-12-01-unseen-curve"
+ ],
+ "reference_curve": [
+  "2026-11-26-curve",
+  "2026-11-30-curve"
+ ],
+ "results": [
+  {
+   "budget": 32768,
+   "n_dictionaries": 12,
+   "unseen": {
+    "none": 5218811,
+    "method": 3906246,
+    "single": 3837621,
+    "method-probe": 3846781,
+    "reference-method": 2221432,
+    "reference-single": 2318629
+   },
+   "seen": {
+    "none": 18366467,
+    "method": 8279067,
+    "single": 8884927
+   },
+   "probe_switched_sources": 23
+  },
+  {
+   "budget": 65536,
+   "n_dictionaries": 22,
+   "unseen": {
+    "none": 5218811,
+    "method": 3925974,
+    "single": 3777263,
+    "method-probe": 3874829,
+    "reference-method": 2115835,
+    "reference-single": 2220847
+   },
+   "seen": {
+    "none": 18366467,
+    "method": 7982364,
+    "single": 8513576
+   },
+   "probe_switched_sources": 9
+  },
+  {
+   "budget": 131072,
+   "n_dictionaries": 25,
+   "unseen": {
+    "none": 5218811,
+    "method": 3852428,
+    "single": 3675770,
+    "method-probe": 3784347,
+    "reference-method": 2037031,
+    "reference-single": 2161031
+   },
+   "seen": {
+    "none": 18366467,
+    "method": 7747485,
+    "single": 8513927
+   },
+   "probe_switched_sources": 7
+  },
+  {
+   "budget": 262144,
+   "n_dictionaries": 26,
+   "unseen": {
+    "none": 5218811,
+    "method": 3807382,
+    "single": 3607800,
+    "method-probe": 3719001,
+    "reference-method": 2021129,
+    "reference-single": 2123521
+   },
+   "seen": {
+    "none": 18366467,
+    "method": 7602516,
+    "single": 8057182
+   },
+   "probe_switched_sources": 8
+  },
+  {
+   "budget": 524288,
+   "n_dictionaries": 27,
+   "unseen": {
+    "none": 5218811,
+    "method": 3821410,
+    "single": 3672802,
+    "method-probe": 3732778,
+    "reference-method": 1997733,
+    "reference-single": 2131204
+   },
+   "seen": {
+    "none": 18366467,
+    "method": 7506089,
+    "single": 7997229
+   },
+   "probe_switched_sources": 7
+  }
+ ],
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "load_average": {
+  "start": [
+   4.11,
+   4.73,
+   4.61
+  ],
+  "end": [
+   4.17,
+   4.73,
+   4.61
+  ]
+ },
+ "provenance": {
+  "script": "scripts/unseen_test.py",
+  "git_commit": "a74883764ea6fb9a39da573b84147e749c64cef9",
+  "created_utc": "2026-12-01T13:20:04+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "wall_seconds": 13.7
+}

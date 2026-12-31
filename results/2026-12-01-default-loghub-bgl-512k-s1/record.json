@@ -1,0 +1,3880 @@
+{
+ "run_id": "2026-12-01-default-loghub-bgl-512k-s1",
+ "kind": "diagnostic",
+ "script": "scripts/multidict.py",
+ "dataset": {
+  "corpus_id": "loghub-bgl",
+  "records_sha256": "4406d0df957f37e66766c2c68a629c7a5b0931fc50ae1f0a365fc261c99ee823",
+  "split_version": "v1"
+ },
+ "data_scored": {
+  "block": "validation",
+  "start": 2373975,
+  "end": 2848772,
+  "n_records": 474797
+ },
+ "seed": 1,
+ "development_size": 524288,
+ "sample_multiple": 100,
+ "trainer": "default",
+ "exclude_heldout": false,
+ "protocol_version": "v1-draft.2",
+ "compression_level": 3,
+ "frame_settings": {
+  "format": "zstd1",
+  "magic_number": true,
+  "checksum": false,
+  "content_size": true,
+  "dict_id": true
+ },
+ "zstd": {
+  "libzstd": "1.5.7"
+ },
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "load_average": {
+  "start": [
+   1.15,
+   1.67,
+   2.59
+  ],
+  "end": [
+   1.23,
+   1.61,
+   2.52
+  ]
+ },
+ "provenance": {
+  "script": "scripts/multidict.py",
+  "git_commit": "a74883764ea6fb9a39da573b84147e749c64cef9",
+  "created_utc": "2026-12-01T14:40:59+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "wall_seconds": 49.1,
+ "skipped": [
+  {
+   "training": "mining",
+   "grouping": "source",
+   "budget": "total",
+   "reason": "34115 groups do not fit 524288 bytes with a 1024-byte floor"
+  },
+  {
+   "training": "mining",
+   "grouping": "source",
+   "budget": "equal",
+   "reason": "34115 groups do not fit 524288 bytes with a 1024-byte floor"
+  }
+ ],
+ "results": [
+  {
+   "label": "mining-source1-total",
+   "training": "mining",
+   "grouping": "source:1",
+   "budget": "total",
+   "n_groups": 1,
+   "dict_bytes_total": 524288,
+   "compressed_bytes": 28412214,
+   "raw_bytes": 63522586,
+   "n_records": 474797,
+   "seconds": 5.9,
+   "groups": [
+    {
+     "group": "*rest*",
+     "n_members": 34115,
+     "members": [
+      "R30-M0-N9-C:J16-U01",
+      "R02-M1-N0-C:J12-U11",
+      "R16-M1-N2-C:J17-U01",
+      "R26-M0-NB-C:J07-U01",
+      "R03-M0-NB-C:J10-U11",
+      "UNKNOWN_LOCATION",
+      "R01-M1-ND-C:J15-U11",
+      "R10-M1-N5-C:J04-U11",
+      "R02-M1-N1",
+      "R02-M1-N6",
+      "R06-M1-N6-C:J15-U01",
+      "R02-M1-N4",
+      "R13-M0-NA-C:J14-U01",
+      "R02-M1-N3",
+      "R02-M1-N7",
+      "R02-M1-N8",
+      "R02-M1-N5",
+      "R23-M0-N4-I:J18-U01",
+      "R23-M0-N0-I:J18-U01",
+      "R23-M0-NC-I:J18-U01",
+      "R02-M1-NC",
+      "R23-M0-N8-I:J18-U01",
+      "R02-M1-NE",
+      "R02-M1-N2",
+      "R02-M1-NA",
+      "R02-M1-N9",
+      "R02-M1-N0",
+      "R02-M1-NF",
+      "R35-M0-N0-C:J07-U01",
+      "R22-M0-N0-I:J18-U01",
+      "R22-M0-N8-I:J18-U01",
+      "R02-M1-NB",
+      "R22-M0-N4-I:J18-U01",
+      "R22-M0-NC-I:J18-U01",
+      "R02-M1-ND",
+      "R26-M0-N0-C:J14-U01",
+      "R11-M1-N3-C:J07-U11",
+      "R10-M0-N7-C:J17-U01",
+      "R35-M1-N9-C:J14-U01",
+      "R02-M1-N1-C:J12-U01",
+      "R05-M0-N6",
+      "R05-M0-N7",
+      "R21-M1-N3-C:J03-U11",
+      "R12-M1-NA-C:J16-U11",
+      "R27-M1-L3-U18-C",
+      "R15-M0-NB-C:J09-U11",
+      "R37-M0-NC-C:J02-U11",
+      "R13-M0-NA-C:J05-U11",
+      "R00-M1-NF-C:J13-U11",
+      "R34-M1-N3-C:J11-U01"
+     ],
+     "members_sha256": "f4820cca1f5d14b2a413a211e987a33e57472ece812a1bb4b6763dd66fdc5e1c",
+     "mining_bytes": 256854095,
+     "dict_size": 524288,
+     "train_records": 387660,
+     "train_bytes": 52442921,
+     "feedback_records": 129872,
+     "eval_records": 474797,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 3.629078
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source1-total/g0.dict",
+      "bytes": 524288,
+      "dict_id": 32768,
+      "sha256": "0dc854c3cc1016bcc4e8b89ba17a0fbbfd6f6e8c8fa8218397a4aefa091c1775"
+     },
+     "eval": {
+      "n_records": 474797,
+      "raw_bytes": 63522586,
+      "compressed_bytes": 28412214,
+      "frame_header_bytes": 3799212,
+      "compressed_bytes_excl_header": 24613002,
+      "ratio": 2.2357492450253966,
+      "sections": {
+       "frame_header": 3799212,
+       "block_headers": 1424391,
+       "literals_section": 7140833,
+       "sequences_section": 16047778
+      },
+      "literal_bytes_regenerated": 9886194
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source2-total",
+   "training": "mining",
+   "grouping": "source:2",
+   "budget": "total",
+   "n_groups": 2,
+   "dict_bytes_total": 524288,
+   "compressed_bytes": 27341583,
+   "raw_bytes": 63522586,
+   "n_records": 474797,
+   "seconds": 5.8,
+   "groups": [
+    {
+     "group": "R30-M0-N9-C:J16-U01",
+     "n_members": 1,
+     "members": [
+      "R30-M0-N9-C:J16-U01"
+     ],
+     "members_sha256": "8c4008930d1a385c0b1a6af99486c245c8917ca99bea27008f0d84e384dce32a",
+     "mining_bytes": 19797421,
+     "dict_size": 40410,
+     "train_records": 31084,
+     "train_bytes": 4041196,
+     "feedback_records": 8,
+     "eval_records": 13,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.303154
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source2-total/g0.dict",
+      "bytes": 40410,
+      "dict_id": 32768,
+      "sha256": "eab225c68ae8aeace02698fd38cb7b9c6825b86ab5387d8e8db0aa0fd10c7fa5"
+     },
+     "eval": {
+      "n_records": 13,
+      "raw_bytes": 1679,
+      "compressed_bytes": 1025,
+      "frame_header_bytes": 104,
+      "compressed_bytes_excl_header": 921,
+      "ratio": 1.6380487804878048,
+      "sections": {
+       "frame_header": 104,
+       "block_headers": 39,
+       "literals_section": 644,
+       "sequences_section": 238
+      },
+      "literal_bytes_regenerated": 674
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 34114,
+     "members": [
+      "R02-M1-N0-C:J12-U11",
+      "R16-M1-N2-C:J17-U01",
+      "R26-M0-NB-C:J07-U01",
+      "R03-M0-NB-C:J10-U11",
+      "UNKNOWN_LOCATION",
+      "R01-M1-ND-C:J15-U11",
+      "R10-M1-N5-C:J04-U11",
+      "R02-M1-N1",
+      "R02-M1-N6",
+      "R06-M1-N6-C:J15-U01",
+      "R02-M1-N4",
+      "R13-M0-NA-C:J14-U01",
+      "R02-M1-N3",
+      "R02-M1-N7",
+      "R02-M1-N8",
+      "R02-M1-N5",
+      "R23-M0-N4-I:J18-U01",
+      "R23-M0-N0-I:J18-U01",
+      "R23-M0-NC-I:J18-U01",
+      "R02-M1-NC",
+      "R23-M0-N8-I:J18-U01",
+      "R02-M1-NE",
+      "R02-M1-N2",
+      "R02-M1-NA",
+      "R02-M1-N9",
+      "R02-M1-N0",
+      "R02-M1-NF",
+      "R35-M0-N0-C:J07-U01",
+      "R22-M0-N0-I:J18-U01",
+      "R22-M0-N8-I:J18-U01",
+      "R02-M1-NB",
+      "R22-M0-N4-I:J18-U01",
+      "R22-M0-NC-I:J18-U01",
+      "R02-M1-ND",
+      "R26-M0-N0-C:J14-U01",
+      "R11-M1-N3-C:J07-U11",
+      "R10-M0-N7-C:J17-U01",
+      "R35-M1-N9-C:J14-U01",
+      "R02-M1-N1-C:J12-U01",
+      "R05-M0-N6",
+      "R05-M0-N7",
+      "R21-M1-N3-C:J03-U11",
+      "R12-M1-NA-C:J16-U11",
+      "R27-M1-L3-U18-C",
+      "R15-M0-NB-C:J09-U11",
+      "R37-M0-NC-C:J02-U11",
+      "R13-M0-NA-C:J05-U11",
+      "R00-M1-NF-C:J13-U11",
+      "R34-M1-N3-C:J11-U01",
+      "R25-M1-N8-C:J15-U11"
+     ],
+     "members_sha256": "c441927ba1b220c0a0afc4fca55183b5a36ff5b26b44e864ae7785aefe8148bd",
+     "mining_bytes": 237056674,
+     "dict_size": 483878,
+     "train_records": 356577,
+     "train_bytes": 48406442,
+     "feedback_records": 129864,
+     "eval_records": 474784,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 3.540861
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source2-total/g1.dict",
+      "bytes": 483878,
+      "dict_id": 32769,
+      "sha256": "0cf67df61020a4e0632e3479bd398b1acb78d6045a0d07d686b7a8353d7dc07e"
+     },
+     "eval": {
+      "n_records": 474784,
+      "raw_bytes": 63520907,
+      "compressed_bytes": 27340558,
+      "frame_header_bytes": 3799108,
+      "compressed_bytes_excl_header": 23541450,
+      "ratio": 2.323321528404797,
+      "sections": {
+       "frame_header": 3799108,
+       "block_headers": 1424352,
+       "literals_section": 5977218,
+       "sequences_section": 16139880
+      },
+      "literal_bytes_regenerated": 8909915
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source2-equal",
+   "training": "mining",
+   "grouping": "source:2",
+   "budget": "equal",
+   "n_groups": 2,
+   "dict_bytes_total": 524288,
+   "compressed_bytes": 28468407,
+   "raw_bytes": 63522586,
+   "n_records": 474797,
+   "seconds": 4.5,
+   "groups": [
+    {
+     "group": "R30-M0-N9-C:J16-U01",
+     "n_members": 1,
+     "members": [
+      "R30-M0-N9-C:J16-U01"
+     ],
+     "members_sha256": "8c4008930d1a385c0b1a6af99486c245c8917ca99bea27008f0d84e384dce32a",
+     "mining_bytes": 19797421,
+     "dict_size": 262144,
+     "train_records": 152283,
+     "train_bytes": 19797421,
+     "feedback_records": 8,
+     "eval_records": 13,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 1.471788
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source2-equal/g0.dict",
+      "bytes": 262144,
+      "dict_id": 32768,
+      "sha256": "7618c8385640e6c2e3caa40eb6e4b17b748dc7251a1d9b1dc19521aee162b7c3"
+     },
+     "eval": {
+      "n_records": 13,
+      "raw_bytes": 1679,
+      "compressed_bytes": 791,
+      "frame_header_bytes": 104,
+      "compressed_bytes_excl_header": 687,
+      "ratio": 2.122629582806574,
+      "sections": {
+       "frame_header": 104,
+       "block_headers": 39,
+       "literals_section": 324,
+       "sequences_section": 324
+      },
+      "literal_bytes_regenerated": 379
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 34114,
+     "members": [
+      "R02-M1-N0-C:J12-U11",
+      "R16-M1-N2-C:J17-U01",
+      "R26-M0-NB-C:J07-U01",
+      "R03-M0-NB-C:J10-U11",
+      "UNKNOWN_LOCATION",
+      "R01-M1-ND-C:J15-U11",
+      "R10-M1-N5-C:J04-U11",
+      "R02-M1-N1",
+      "R02-M1-N6",
+      "R06-M1-N6-C:J15-U01",
+      "R02-M1-N4",
+      "R13-M0-NA-C:J14-U01",
+      "R02-M1-N3",
+      "R02-M1-N7",
+      "R02-M1-N8",
+      "R02-M1-N5",
+      "R23-M0-N4-I:J18-U01",
+      "R23-M0-N0-I:J18-U01",
+      "R23-M0-NC-I:J18-U01",
+      "R02-M1-NC",
+      "R23-M0-N8-I:J18-U01",
+      "R02-M1-NE",
+      "R02-M1-N2",
+      "R02-M1-NA",
+      "R02-M1-N9",
+      "R02-M1-N0",
+      "R02-M1-NF",
+      "R35-M0-N0-C:J07-U01",
+      "R22-M0-N0-I:J18-U01",
+      "R22-M0-N8-I:J18-U01",
+      "R02-M1-NB",
+      "R22-M0-N4-I:J18-U01",
+      "R22-M0-NC-I:J18-U01",
+      "R02-M1-ND",
+      "R26-M0-N0-C:J14-U01",
+      "R11-M1-N3-C:J07-U11",
+      "R10-M0-N7-C:J17-U01",
+      "R35-M1-N9-C:J14-U01",
+      "R02-M1-N1-C:J12-U01",
+      "R05-M0-N6",
+      "R05-M0-N7",
+      "R21-M1-N3-C:J03-U11",
+      "R12-M1-NA-C:J16-U11",
+      "R27-M1-L3-U18-C",
+      "R15-M0-NB-C:J09-U11",
+      "R37-M0-NC-C:J02-U11",
+      "R13-M0-NA-C:J05-U11",
+      "R00-M1-NF-C:J13-U11",
+      "R34-M1-N3-C:J11-U01",
+      "R25-M1-N8-C:J15-U11"
+     ],
+     "members_sha256": "c441927ba1b220c0a0afc4fca55183b5a36ff5b26b44e864ae7785aefe8148bd",
+     "mining_bytes": 237056674,
+     "dict_size": 262144,
+     "train_records": 193178,
+     "train_bytes": 26205007,
+     "feedback_records": 129864,
+     "eval_records": 474784,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 2.231784
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source2-equal/g1.dict",
+      "bytes": 262144,
+      "dict_id": 32769,
+      "sha256": "4b433ba8480d81eb3becd4d5de8a5ad63b38991d9c82acf12300806dc4326729"
+     },
+     "eval": {
+      "n_records": 474784,
+      "raw_bytes": 63520907,
+      "compressed_bytes": 28467616,
+      "frame_header_bytes": 3799108,
+      "compressed_bytes_excl_header": 24668508,
+      "ratio": 2.2313391820375825,
+      "sections": {
+       "frame_header": 3799108,
+       "block_headers": 1424352,
+       "literals_section": 6946209,
+       "sequences_section": 16297947
+      },
+      "literal_bytes_regenerated": 10291308
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source4-total",
+   "training": "mining",
+   "grouping": "source:4",
+   "budget": "total",
+   "n_groups": 4,
+   "dict_bytes_total": 524288,
+   "compressed_bytes": 28707840,
+   "raw_bytes": 63522586,
+   "n_records": 474797,
+   "seconds": 5.7,
+   "groups": [
+    {
+     "group": "R30-M0-N9-C:J16-U01",
+     "n_members": 1,
+     "members": [
+      "R30-M0-N9-C:J16-U01"
+     ],
+     "members_sha256": "8c4008930d1a385c0b1a6af99486c245c8917ca99bea27008f0d84e384dce32a",
+     "mining_bytes": 19797421,
+     "dict_size": 40410,
+     "train_records": 31084,
+     "train_bytes": 4041196,
+     "feedback_records": 8,
+     "eval_records": 13,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.335948
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source4-total/g0.dict",
+      "bytes": 40410,
+      "dict_id": 32770,
+      "sha256": "70c921a4a289f89ed93a4f94a4270263522eca0df6b9f0fd94bcd25b8ef0692e"
+     },
+     "eval": {
+      "n_records": 13,
+      "raw_bytes": 1679,
+      "compressed_bytes": 1025,
+      "frame_header_bytes": 104,
+      "compressed_bytes_excl_header": 921,
+      "ratio": 1.6380487804878048,
+      "sections": {
+       "frame_header": 104,
+       "block_headers": 39,
+       "literals_section": 644,
+       "sequences_section": 238
+      },
+      "literal_bytes_regenerated": 674
+     }
+    },
+    {
+     "group": "R02-M1-N0-C:J12-U11",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N0-C:J12-U11"
+     ],
+     "members_sha256": "b3d357e18567b9d4fe367af8e7f11c6d0a58761ff0c4f9fc973b40a4d6f99e07",
+     "mining_bytes": 9370141,
+     "dict_size": 19126,
+     "train_records": 13191,
+     "train_bytes": 1912633,
+     "feedback_records": 2,
+     "eval_records": 6,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.151847
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source4-total/g1.dict",
+      "bytes": 19126,
+      "dict_id": 32769,
+      "sha256": "4dbf0c1f548e1c577146c3ab693294971817cc8316bc75ea6b724cc231bcd7a3"
+     },
+     "eval": {
+      "n_records": 6,
+      "raw_bytes": 766,
+      "compressed_bytes": 426,
+      "frame_header_bytes": 48,
+      "compressed_bytes_excl_header": 378,
+      "ratio": 1.7981220657276995,
+      "sections": {
+       "frame_header": 48,
+       "block_headers": 18,
+       "literals_section": 272,
+       "sequences_section": 88
+      },
+      "literal_bytes_regenerated": 299
+     }
+    },
+    {
+     "group": "R16-M1-N2-C:J17-U01",
+     "n_members": 1,
+     "members": [
+      "R16-M1-N2-C:J17-U01"
+     ],
+     "members_sha256": "7d4b8a5a9b8b0ba56c435a2f73106cff6ece37b59a6cf151f62392062530871e",
+     "mining_bytes": 2383347,
+     "dict_size": 4864,
+     "train_records": 3446,
+     "train_bytes": 486873,
+     "feedback_records": 1,
+     "eval_records": 27,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.054915
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source4-total/g2.dict",
+      "bytes": 4864,
+      "dict_id": 32768,
+      "sha256": "2d4ebad483a779395de661de0842bcd2f6352d480733bf16c39c1be17019bbae"
+     },
+     "eval": {
+      "n_records": 27,
+      "raw_bytes": 3644,
+      "compressed_bytes": 2048,
+      "frame_header_bytes": 216,
+      "compressed_bytes_excl_header": 1832,
+      "ratio": 1.779296875,
+      "sections": {
+       "frame_header": 216,
+       "block_headers": 81,
+       "literals_section": 1335,
+       "sequences_section": 416
+      },
+      "literal_bytes_regenerated": 1521
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 34112,
+     "members": [
+      "R26-M0-NB-C:J07-U01",
+      "R03-M0-NB-C:J10-U11",
+      "UNKNOWN_LOCATION",
+      "R01-M1-ND-C:J15-U11",
+      "R10-M1-N5-C:J04-U11",
+      "R02-M1-N1",
+      "R02-M1-N6",
+      "R06-M1-N6-C:J15-U01",
+      "R02-M1-N4",
+      "R13-M0-NA-C:J14-U01",
+      "R02-M1-N3",
+      "R02-M1-N7",
+      "R02-M1-N8",
+      "R02-M1-N5",
+      "R23-M0-N4-I:J18-U01",
+      "R23-M0-N0-I:J18-U01",
+      "R23-M0-NC-I:J18-U01",
+      "R02-M1-NC",
+      "R23-M0-N8-I:J18-U01",
+      "R02-M1-NE",
+      "R02-M1-N2",
+      "R02-M1-NA",
+      "R02-M1-N9",
+      "R02-M1-N0",
+      "R02-M1-NF",
+      "R35-M0-N0-C:J07-U01",
+      "R22-M0-N0-I:J18-U01",
+      "R22-M0-N8-I:J18-U01",
+      "R02-M1-NB",
+      "R22-M0-N4-I:J18-U01",
+      "R22-M0-NC-I:J18-U01",
+      "R02-M1-ND",
+      "R26-M0-N0-C:J14-U01",
+      "R11-M1-N3-C:J07-U11",
+      "R10-M0-N7-C:J17-U01",
+      "R35-M1-N9-C:J14-U01",
+      "R02-M1-N1-C:J12-U01",
+      "R05-M0-N6",
+      "R05-M0-N7",
+      "R21-M1-N3-C:J03-U11",
+      "R12-M1-NA-C:J16-U11",
+      "R27-M1-L3-U18-C",
+      "R15-M0-NB-C:J09-U11",
+      "R37-M0-NC-C:J02-U11",
+      "R13-M0-NA-C:J05-U11",
+      "R00-M1-NF-C:J13-U11",
+      "R34-M1-N3-C:J11-U01",
+      "R25-M1-N8-C:J15-U11",
+      "R35-M1-NA-C:J09-U01",
+      "R03-M1-N2-C:J13-U01"
+     ],
+     "members_sha256": "024cede95df5522e1c0414e13262d21881f15b3b6d1668cb6d0e5585094eaf40",
+     "mining_bytes": 225303186,
+     "dict_size": 459888,
+     "train_records": 339940,
+     "train_bytes": 45992329,
+     "feedback_records": 129861,
+     "eval_records": 474751,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 3.363194
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source4-total/g3.dict",
+      "bytes": 459888,
+      "dict_id": 32771,
+      "sha256": "4c9716c374bb50a019a0a3af23afc58380c2ac5d6ea3a0f26df2d68bc3ee7121"
+     },
+     "eval": {
+      "n_records": 474751,
+      "raw_bytes": 63516497,
+      "compressed_bytes": 28704341,
+      "frame_header_bytes": 3798844,
+      "compressed_bytes_excl_header": 24905497,
+      "ratio": 2.2127836692018117,
+      "sections": {
+       "frame_header": 3798844,
+       "block_headers": 1424253,
+       "literals_section": 6726520,
+       "sequences_section": 16754724
+      },
+      "literal_bytes_regenerated": 9834836
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source4-equal",
+   "training": "mining",
+   "grouping": "source:4",
+   "budget": "equal",
+   "n_groups": 4,
+   "dict_bytes_total": 524288,
+   "compressed_bytes": 29181778,
+   "raw_bytes": 63522586,
+   "n_records": 474797,
+   "seconds": 3.7,
+   "groups": [
+    {
+     "group": "R30-M0-N9-C:J16-U01",
+     "n_members": 1,
+     "members": [
+      "R30-M0-N9-C:J16-U01"
+     ],
+     "members_sha256": "8c4008930d1a385c0b1a6af99486c245c8917ca99bea27008f0d84e384dce32a",
+     "mining_bytes": 19797421,
+     "dict_size": 131072,
+     "train_records": 100822,
+     "train_bytes": 13107114,
+     "feedback_records": 8,
+     "eval_records": 13,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 1.130236
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source4-equal/g0.dict",
+      "bytes": 131072,
+      "dict_id": 32770,
+      "sha256": "fcf7fb37a1bd75c8d3b982a08abccf5068d2f63d17227ed4ddc183486c87cc9d"
+     },
+     "eval": {
+      "n_records": 13,
+      "raw_bytes": 1679,
+      "compressed_bytes": 1005,
+      "frame_header_bytes": 104,
+      "compressed_bytes_excl_header": 901,
+      "ratio": 1.6706467661691542,
+      "sections": {
+       "frame_header": 104,
+       "block_headers": 39,
+       "literals_section": 564,
+       "sequences_section": 298
+      },
+      "literal_bytes_regenerated": 558
+     }
+    },
+    {
+     "group": "R02-M1-N0-C:J12-U11",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N0-C:J12-U11"
+     ],
+     "members_sha256": "b3d357e18567b9d4fe367af8e7f11c6d0a58761ff0c4f9fc973b40a4d6f99e07",
+     "mining_bytes": 9370141,
+     "dict_size": 131072,
+     "train_records": 64624,
+     "train_bytes": 9370141,
+     "feedback_records": 2,
+     "eval_records": 6,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.763071
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source4-equal/g1.dict",
+      "bytes": 131072,
+      "dict_id": 32769,
+      "sha256": "3419fba1d43682fbcf962bf9bafff79d8e4a495bd97cf61db8684b80badaa7e6"
+     },
+     "eval": {
+      "n_records": 6,
+      "raw_bytes": 766,
+      "compressed_bytes": 436,
+      "frame_header_bytes": 48,
+      "compressed_bytes_excl_header": 388,
+      "ratio": 1.7568807339449541,
+      "sections": {
+       "frame_header": 48,
+       "block_headers": 18,
+       "literals_section": 234,
+       "sequences_section": 136
+      },
+      "literal_bytes_regenerated": 232
+     }
+    },
+    {
+     "group": "R16-M1-N2-C:J17-U01",
+     "n_members": 1,
+     "members": [
+      "R16-M1-N2-C:J17-U01"
+     ],
+     "members_sha256": "7d4b8a5a9b8b0ba56c435a2f73106cff6ece37b59a6cf151f62392062530871e",
+     "mining_bytes": 2383347,
+     "dict_size": 131072,
+     "train_records": 16883,
+     "train_bytes": 2383347,
+     "feedback_records": 1,
+     "eval_records": 27,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.230723
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source4-equal/g2.dict",
+      "bytes": 131072,
+      "dict_id": 32768,
+      "sha256": "26866afa64abc5d6f49096d7e2eb177388eeb379b93b03f05c512f02d46de68c"
+     },
+     "eval": {
+      "n_records": 27,
+      "raw_bytes": 3644,
+      "compressed_bytes": 2007,
+      "frame_header_bytes": 216,
+      "compressed_bytes_excl_header": 1791,
+      "ratio": 1.8156452416542104,
+      "sections": {
+       "frame_header": 216,
+       "block_headers": 81,
+       "literals_section": 957,
+       "sequences_section": 753
+      },
+      "literal_bytes_regenerated": 983
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 34112,
+     "members": [
+      "R26-M0-NB-C:J07-U01",
+      "R03-M0-NB-C:J10-U11",
+      "UNKNOWN_LOCATION",
+      "R01-M1-ND-C:J15-U11",
+      "R10-M1-N5-C:J04-U11",
+      "R02-M1-N1",
+      "R02-M1-N6",
+      "R06-M1-N6-C:J15-U01",
+      "R02-M1-N4",
+      "R13-M0-NA-C:J14-U01",
+      "R02-M1-N3",
+      "R02-M1-N7",
+      "R02-M1-N8",
+      "R02-M1-N5",
+      "R23-M0-N4-I:J18-U01",
+      "R23-M0-N0-I:J18-U01",
+      "R23-M0-NC-I:J18-U01",
+      "R02-M1-NC",
+      "R23-M0-N8-I:J18-U01",
+      "R02-M1-NE",
+      "R02-M1-N2",
+      "R02-M1-NA",
+      "R02-M1-N9",
+      "R02-M1-N0",
+      "R02-M1-NF",
+      "R35-M0-N0-C:J07-U01",
+      "R22-M0-N0-I:J18-U01",
+      "R22-M0-N8-I:J18-U01",
+      "R02-M1-NB",
+      "R22-M0-N4-I:J18-U01",
+      "R22-M0-NC-I:J18-U01",
+      "R02-M1-ND",
+      "R26-M0-N0-C:J14-U01",
+      "R11-M1-N3-C:J07-U11",
+      "R10-M0-N7-C:J17-U01",
+      "R35-M1-N9-C:J14-U01",
+      "R02-M1-N1-C:J12-U01",
+      "R05-M0-N6",
+      "R05-M0-N7",
+      "R21-M1-N3-C:J03-U11",
+      "R12-M1-NA-C:J16-U11",
+      "R27-M1-L3-U18-C",
+      "R15-M0-NB-C:J09-U11",
+      "R37-M0-NC-C:J02-U11",
+      "R13-M0-NA-C:J05-U11",
+      "R00-M1-NF-C:J13-U11",
+      "R34-M1-N3-C:J11-U01",
+      "R25-M1-N8-C:J15-U11",
+      "R35-M1-NA-C:J09-U01",
+      "R03-M1-N2-C:J13-U01"
+     ],
+     "members_sha256": "024cede95df5522e1c0414e13262d21881f15b3b6d1668cb6d0e5585094eaf40",
+     "mining_bytes": 225303186,
+     "dict_size": 131072,
+     "train_records": 96886,
+     "train_bytes": 13104324,
+     "feedback_records": 129861,
+     "eval_records": 474751,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 1.345101
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source4-equal/g3.dict",
+      "bytes": 131072,
+      "dict_id": 32771,
+      "sha256": "60678201a6839e6a672e8ef08e40fd046e53834b2cb3b2634fc6aeeba70edb82"
+     },
+     "eval": {
+      "n_records": 474751,
+      "raw_bytes": 63516497,
+      "compressed_bytes": 29178330,
+      "frame_header_bytes": 3798844,
+      "compressed_bytes_excl_header": 25379486,
+      "ratio": 2.1768379821600483,
+      "sections": {
+       "frame_header": 3798844,
+       "block_headers": 1424253,
+       "literals_section": 6431549,
+       "sequences_section": 17523684
+      },
+      "literal_bytes_regenerated": 8878252
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source8-total",
+   "training": "mining",
+   "grouping": "source:8",
+   "budget": "total",
+   "n_groups": 8,
+   "dict_bytes_total": 524288,
+   "compressed_bytes": 28859637,
+   "raw_bytes": 63522586,
+   "n_records": 474797,
+   "seconds": 5.8,
+   "groups": [
+    {
+     "group": "R30-M0-N9-C:J16-U01",
+     "n_members": 1,
+     "members": [
+      "R30-M0-N9-C:J16-U01"
+     ],
+     "members_sha256": "8c4008930d1a385c0b1a6af99486c245c8917ca99bea27008f0d84e384dce32a",
+     "mining_bytes": 19797421,
+     "dict_size": 40323,
+     "train_records": 31017,
+     "train_bytes": 4032333,
+     "feedback_records": 8,
+     "eval_records": 13,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.321831
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-total/g0.dict",
+      "bytes": 40323,
+      "dict_id": 32772,
+      "sha256": "d1f084de28dd55d05d520d62806189c1b6bffe0a80dd0f951c030f7d9a47e72d"
+     },
+     "eval": {
+      "n_records": 13,
+      "raw_bytes": 1679,
+      "compressed_bytes": 1024,
+      "frame_header_bytes": 104,
+      "compressed_bytes_excl_header": 920,
+      "ratio": 1.6396484375,
+      "sections": {
+       "frame_header": 104,
+       "block_headers": 39,
+       "literals_section": 648,
+       "sequences_section": 233
+      },
+      "literal_bytes_regenerated": 679
+     }
+    },
+    {
+     "group": "R02-M1-N0-C:J12-U11",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N0-C:J12-U11"
+     ],
+     "members_sha256": "b3d357e18567b9d4fe367af8e7f11c6d0a58761ff0c4f9fc973b40a4d6f99e07",
+     "mining_bytes": 9370141,
+     "dict_size": 19085,
+     "train_records": 13163,
+     "train_bytes": 1908601,
+     "feedback_records": 2,
+     "eval_records": 6,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.151645
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-total/g1.dict",
+      "bytes": 19085,
+      "dict_id": 32771,
+      "sha256": "efe60f038bf7033eaae6fbde005f1e3b9105191712c77f0f9d7a1cb1fa1fa5c4"
+     },
+     "eval": {
+      "n_records": 6,
+      "raw_bytes": 766,
+      "compressed_bytes": 427,
+      "frame_header_bytes": 48,
+      "compressed_bytes_excl_header": 379,
+      "ratio": 1.7939110070257611,
+      "sections": {
+       "frame_header": 48,
+       "block_headers": 18,
+       "literals_section": 270,
+       "sequences_section": 91
+      },
+      "literal_bytes_regenerated": 285
+     }
+    },
+    {
+     "group": "R16-M1-N2-C:J17-U01",
+     "n_members": 1,
+     "members": [
+      "R16-M1-N2-C:J17-U01"
+     ],
+     "members_sha256": "7d4b8a5a9b8b0ba56c435a2f73106cff6ece37b59a6cf151f62392062530871e",
+     "mining_bytes": 2383347,
+     "dict_size": 4854,
+     "train_records": 3439,
+     "train_bytes": 486084,
+     "feedback_records": 1,
+     "eval_records": 27,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.053969
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-total/g2.dict",
+      "bytes": 4854,
+      "dict_id": 32769,
+      "sha256": "e30ecbf458950d47ad3d195b549c1588bef1100712fd4ecb0b2c099a0c7ceaf0"
+     },
+     "eval": {
+      "n_records": 27,
+      "raw_bytes": 3644,
+      "compressed_bytes": 1917,
+      "frame_header_bytes": 216,
+      "compressed_bytes_excl_header": 1701,
+      "ratio": 1.900886802295253,
+      "sections": {
+       "frame_header": 216,
+       "block_headers": 81,
+       "literals_section": 1153,
+       "sequences_section": 467
+      },
+      "literal_bytes_regenerated": 1298
+     }
+    },
+    {
+     "group": "R26-M0-NB-C:J07-U01",
+     "n_members": 1,
+     "members": [
+      "R26-M0-NB-C:J07-U01"
+     ],
+     "members_sha256": "b08b178dcbaf922b8f210a22ec634529a951671c1b172ea96cf80f72f64cbf6b",
+     "mining_bytes": 658575,
+     "dict_size": 1341,
+     "train_records": 952,
+     "train_bytes": 134314,
+     "feedback_records": 5,
+     "eval_records": 16,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.018968
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-total/g3.dict",
+      "bytes": 1341,
+      "dict_id": 32768,
+      "sha256": "227d451a75a944a20e594ba0c61cc27ec66f153f0cf4e34656ef16f610639ef6"
+     },
+     "eval": {
+      "n_records": 16,
+      "raw_bytes": 2064,
+      "compressed_bytes": 866,
+      "frame_header_bytes": 128,
+      "compressed_bytes_excl_header": 738,
+      "ratio": 2.3833718244803697,
+      "sections": {
+       "frame_header": 128,
+       "block_headers": 48,
+       "literals_section": 447,
+       "sequences_section": 243
+      },
+      "literal_bytes_regenerated": 647
+     }
+    },
+    {
+     "group": "R03-M0-NB-C:J10-U11",
+     "n_members": 1,
+     "members": [
+      "R03-M0-NB-C:J10-U11"
+     ],
+     "members_sha256": "e522a0fed11b9ddbdf5432f1d42f6458833d1ac60dbd76f15d21199ceb70af78",
+     "mining_bytes": 577338,
+     "dict_size": 1175,
+     "train_records": 820,
+     "train_bytes": 117439,
+     "feedback_records": 2,
+     "eval_records": 6,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.013761
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-total/g4.dict",
+      "bytes": 1175,
+      "dict_id": 32770,
+      "sha256": "58597f729807929213047c63216cad9e81ce4dcea34816cd4dbdc5c24fac107f"
+     },
+     "eval": {
+      "n_records": 6,
+      "raw_bytes": 788,
+      "compressed_bytes": 399,
+      "frame_header_bytes": 48,
+      "compressed_bytes_excl_header": 351,
+      "ratio": 1.9749373433583959,
+      "sections": {
+       "frame_header": 48,
+       "block_headers": 18,
+       "literals_section": 259,
+       "sequences_section": 74
+      },
+      "literal_bytes_regenerated": 314
+     }
+    },
+    {
+     "group": "UNKNOWN_LOCATION",
+     "n_members": 1,
+     "members": [
+      "UNKNOWN_LOCATION"
+     ],
+     "members_sha256": "5ac4a42e6ec8190a124a6df78561b9b81c0c1854352221022af25ba2e056e3ff",
+     "mining_bytes": 263811,
+     "dict_size": 1024,
+     "train_records": 436,
+     "train_bytes": 100754,
+     "feedback_records": 7,
+     "eval_records": 33,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.012649
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-total/g5.dict",
+      "bytes": 1024,
+      "dict_id": 32773,
+      "sha256": "b8de39dd807e5595245b084183be8cb3609272e1582e7c83a2261f169f821816"
+     },
+     "eval": {
+      "n_records": 33,
+      "raw_bytes": 6890,
+      "compressed_bytes": 3653,
+      "frame_header_bytes": 265,
+      "compressed_bytes_excl_header": 3388,
+      "ratio": 1.886120996441281,
+      "sections": {
+       "frame_header": 265,
+       "block_headers": 99,
+       "literals_section": 2437,
+       "sequences_section": 852
+      },
+      "literal_bytes_regenerated": 3302
+     }
+    },
+    {
+     "group": "R01-M1-ND-C:J15-U11",
+     "n_members": 1,
+     "members": [
+      "R01-M1-ND-C:J15-U11"
+     ],
+     "members_sha256": "4cae21cddc615fdea0cce7209c6c61e02dc07732c1407baa6728aa3a3ea82713",
+     "mining_bytes": 190962,
+     "dict_size": 1024,
+     "train_records": 732,
+     "train_bytes": 102672,
+     "feedback_records": 35,
+     "eval_records": 105,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.012146
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-total/g6.dict",
+      "bytes": 1024,
+      "dict_id": 32774,
+      "sha256": "1de4b6e8f0a585a8c17b43b9496f20eb43b5d5c821ef7b55ae97a4fae0b4e7d3"
+     },
+     "eval": {
+      "n_records": 105,
+      "raw_bytes": 15225,
+      "compressed_bytes": 6083,
+      "frame_header_bytes": 840,
+      "compressed_bytes_excl_header": 5243,
+      "ratio": 2.5028768699654775,
+      "sections": {
+       "frame_header": 840,
+       "block_headers": 315,
+       "literals_section": 2976,
+       "sequences_section": 1952
+      },
+      "literal_bytes_regenerated": 4502
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 34108,
+     "members": [
+      "R10-M1-N5-C:J04-U11",
+      "R02-M1-N1",
+      "R02-M1-N6",
+      "R06-M1-N6-C:J15-U01",
+      "R02-M1-N4",
+      "R13-M0-NA-C:J14-U01",
+      "R02-M1-N3",
+      "R02-M1-N7",
+      "R02-M1-N8",
+      "R02-M1-N5",
+      "R23-M0-N4-I:J18-U01",
+      "R23-M0-N0-I:J18-U01",
+      "R23-M0-NC-I:J18-U01",
+      "R02-M1-NC",
+      "R23-M0-N8-I:J18-U01",
+      "R02-M1-NE",
+      "R02-M1-N2",
+      "R02-M1-NA",
+      "R02-M1-N9",
+      "R02-M1-N0",
+      "R02-M1-NF",
+      "R35-M0-N0-C:J07-U01",
+      "R22-M0-N0-I:J18-U01",
+      "R22-M0-N8-I:J18-U01",
+      "R02-M1-NB",
+      "R22-M0-N4-I:J18-U01",
+      "R22-M0-NC-I:J18-U01",
+      "R02-M1-ND",
+      "R26-M0-N0-C:J14-U01",
+      "R11-M1-N3-C:J07-U11",
+      "R10-M0-N7-C:J17-U01",
+      "R35-M1-N9-C:J14-U01",
+      "R02-M1-N1-C:J12-U01",
+      "R05-M0-N6",
+      "R05-M0-N7",
+      "R21-M1-N3-C:J03-U11",
+      "R12-M1-NA-C:J16-U11",
+      "R27-M1-L3-U18-C",
+      "R15-M0-NB-C:J09-U11",
+      "R37-M0-NC-C:J02-U11",
+      "R13-M0-NA-C:J05-U11",
+      "R00-M1-NF-C:J13-U11",
+      "R34-M1-N3-C:J11-U01",
+      "R25-M1-N8-C:J15-U11",
+      "R35-M1-NA-C:J09-U01",
+      "R03-M1-N2-C:J13-U01",
+      "R34-M1-N6-C:J10-U01",
+      "R30-M0-N7-C:J09-U01",
+      "R07-M0-N6-C:J11-U01",
+      "R05-M0-NF"
+     ],
+     "members_sha256": "2a2fd4ae1ef9bbb6d9caf74ce18bd3955d122a2b6686f168ac0f6148d455e1db",
+     "mining_bytes": 223612500,
+     "dict_size": 455462,
+     "train_records": 336935,
+     "train_bytes": 45550380,
+     "feedback_records": 129812,
+     "eval_records": 474591,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 3.329039
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-total/g7.dict",
+      "bytes": 455462,
+      "dict_id": 32775,
+      "sha256": "fdff350cd7204a629d02cbe269e3e0bfe69f32ba04bb5002714dc5f5b9226dfe"
+     },
+     "eval": {
+      "n_records": 474591,
+      "raw_bytes": 63491530,
+      "compressed_bytes": 28845268,
+      "frame_header_bytes": 3797563,
+      "compressed_bytes_excl_header": 25047705,
+      "ratio": 2.2011073012044817,
+      "sections": {
+       "frame_header": 3797563,
+       "block_headers": 1423773,
+       "literals_section": 6532062,
+       "sequences_section": 17091870
+      },
+      "literal_bytes_regenerated": 9421845
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source8-equal",
+   "training": "mining",
+   "grouping": "source:8",
+   "budget": "equal",
+   "n_groups": 8,
+   "dict_bytes_total": 513676,
+   "compressed_bytes": 26337293,
+   "raw_bytes": 63522586,
+   "n_records": 474797,
+   "seconds": 3.1,
+   "groups": [
+    {
+     "group": "R30-M0-N9-C:J16-U01",
+     "n_members": 1,
+     "members": [
+      "R30-M0-N9-C:J16-U01"
+     ],
+     "members_sha256": "8c4008930d1a385c0b1a6af99486c245c8917ca99bea27008f0d84e384dce32a",
+     "mining_bytes": 19797421,
+     "dict_size": 65536,
+     "train_records": 50411,
+     "train_bytes": 6553613,
+     "feedback_records": 8,
+     "eval_records": 13,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.57145
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-equal/g0.dict",
+      "bytes": 65536,
+      "dict_id": 32771,
+      "sha256": "7c76ee3c49740c3e29fbcc8f27dfd104041a2d8e159831346dbaec5b37e60bdd"
+     },
+     "eval": {
+      "n_records": 13,
+      "raw_bytes": 1679,
+      "compressed_bytes": 1032,
+      "frame_header_bytes": 104,
+      "compressed_bytes_excl_header": 928,
+      "ratio": 1.626937984496124,
+      "sections": {
+       "frame_header": 104,
+       "block_headers": 39,
+       "literals_section": 642,
+       "sequences_section": 247
+      },
+      "literal_bytes_regenerated": 661
+     }
+    },
+    {
+     "group": "R02-M1-N0-C:J12-U11",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N0-C:J12-U11"
+     ],
+     "members_sha256": "b3d357e18567b9d4fe367af8e7f11c6d0a58761ff0c4f9fc973b40a4d6f99e07",
+     "mining_bytes": 9370141,
+     "dict_size": 65536,
+     "train_records": 45199,
+     "train_bytes": 6553632,
+     "feedback_records": 2,
+     "eval_records": 6,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.525231
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-equal/g1.dict",
+      "bytes": 65536,
+      "dict_id": 32770,
+      "sha256": "65415ec97108ff144cc935d6184b84c3f8ad86e62769e2538569580fc8bf217a"
+     },
+     "eval": {
+      "n_records": 6,
+      "raw_bytes": 766,
+      "compressed_bytes": 419,
+      "frame_header_bytes": 48,
+      "compressed_bytes_excl_header": 371,
+      "ratio": 1.828162291169451,
+      "sections": {
+       "frame_header": 48,
+       "block_headers": 18,
+       "literals_section": 245,
+       "sequences_section": 108
+      },
+      "literal_bytes_regenerated": 266
+     }
+    },
+    {
+     "group": "R16-M1-N2-C:J17-U01",
+     "n_members": 1,
+     "members": [
+      "R16-M1-N2-C:J17-U01"
+     ],
+     "members_sha256": "7d4b8a5a9b8b0ba56c435a2f73106cff6ece37b59a6cf151f62392062530871e",
+     "mining_bytes": 2383347,
+     "dict_size": 65536,
+     "train_records": 16883,
+     "train_bytes": 2383347,
+     "feedback_records": 1,
+     "eval_records": 27,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.206583
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-equal/g2.dict",
+      "bytes": 65536,
+      "dict_id": 32769,
+      "sha256": "349807b8c4ff00dd0ed08d215674c24ae61a0cc28f8d11cafdd36c310d100fcb"
+     },
+     "eval": {
+      "n_records": 27,
+      "raw_bytes": 3644,
+      "compressed_bytes": 2046,
+      "frame_header_bytes": 216,
+      "compressed_bytes_excl_header": 1830,
+      "ratio": 1.7810361681329423,
+      "sections": {
+       "frame_header": 216,
+       "block_headers": 81,
+       "literals_section": 1208,
+       "sequences_section": 541
+      },
+      "literal_bytes_regenerated": 1331
+     }
+    },
+    {
+     "group": "R26-M0-NB-C:J07-U01",
+     "n_members": 1,
+     "members": [
+      "R26-M0-NB-C:J07-U01"
+     ],
+     "members_sha256": "b08b178dcbaf922b8f210a22ec634529a951671c1b172ea96cf80f72f64cbf6b",
+     "mining_bytes": 658575,
+     "dict_size": 65536,
+     "train_records": 4671,
+     "train_bytes": 658575,
+     "feedback_records": 5,
+     "eval_records": 16,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.068454
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-equal/g3.dict",
+      "bytes": 65536,
+      "dict_id": 32768,
+      "sha256": "ed58705aa797f5a2d8fa9da86d914576e476e8aaa76dfdd51f39902e7a1308c0"
+     },
+     "eval": {
+      "n_records": 16,
+      "raw_bytes": 2064,
+      "compressed_bytes": 792,
+      "frame_header_bytes": 128,
+      "compressed_bytes_excl_header": 664,
+      "ratio": 2.606060606060606,
+      "sections": {
+       "frame_header": 128,
+       "block_headers": 48,
+       "literals_section": 267,
+       "sequences_section": 349
+      },
+      "literal_bytes_regenerated": 396
+     }
+    },
+    {
+     "group": "R03-M0-NB-C:J10-U11",
+     "n_members": 1,
+     "members": [
+      "R03-M0-NB-C:J10-U11"
+     ],
+     "members_sha256": "e522a0fed11b9ddbdf5432f1d42f6458833d1ac60dbd76f15d21199ceb70af78",
+     "mining_bytes": 577338,
+     "dict_size": 65536,
+     "train_records": 4029,
+     "train_bytes": 577338,
+     "feedback_records": 2,
+     "eval_records": 6,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.062781
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-equal/g4.dict",
+      "bytes": 65536,
+      "dict_id": 32772,
+      "sha256": "2d9db9eca77bc0272a88b705a7c3353fb14e346a0825262581c06078821b4fa5"
+     },
+     "eval": {
+      "n_records": 6,
+      "raw_bytes": 788,
+      "compressed_bytes": 344,
+      "frame_header_bytes": 48,
+      "compressed_bytes_excl_header": 296,
+      "ratio": 2.2906976744186047,
+      "sections": {
+       "frame_header": 48,
+       "block_headers": 18,
+       "literals_section": 145,
+       "sequences_section": 133
+      },
+      "literal_bytes_regenerated": 180
+     }
+    },
+    {
+     "group": "UNKNOWN_LOCATION",
+     "n_members": 1,
+     "members": [
+      "UNKNOWN_LOCATION"
+     ],
+     "members_sha256": "5ac4a42e6ec8190a124a6df78561b9b81c0c1854352221022af25ba2e056e3ff",
+     "mining_bytes": 263811,
+     "dict_size": 65536,
+     "train_records": 1123,
+     "train_bytes": 263811,
+     "feedback_records": 7,
+     "eval_records": 33,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.03986
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-equal/g5.dict",
+      "bytes": 59378,
+      "dict_id": 32773,
+      "sha256": "c2de32636e45a5a7fd3f6dd226661dd966faf6a8e12f98730d8dd344862fe1c4"
+     },
+     "eval": {
+      "n_records": 33,
+      "raw_bytes": 6890,
+      "compressed_bytes": 3692,
+      "frame_header_bytes": 265,
+      "compressed_bytes_excl_header": 3427,
+      "ratio": 1.8661971830985915,
+      "sections": {
+       "frame_header": 265,
+       "block_headers": 99,
+       "literals_section": 2080,
+       "sequences_section": 1248
+      },
+      "literal_bytes_regenerated": 2415
+     }
+    },
+    {
+     "group": "R01-M1-ND-C:J15-U11",
+     "n_members": 1,
+     "members": [
+      "R01-M1-ND-C:J15-U11"
+     ],
+     "members_sha256": "4cae21cddc615fdea0cce7209c6c61e02dc07732c1407baa6728aa3a3ea82713",
+     "mining_bytes": 190962,
+     "dict_size": 65536,
+     "train_records": 1365,
+     "train_bytes": 190962,
+     "feedback_records": 35,
+     "eval_records": 105,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.039902
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-equal/g6.dict",
+      "bytes": 61082,
+      "dict_id": 32774,
+      "sha256": "2ae81b1e3288a5c8d5e3d5e2d178b00504061cb5d45a6f89aa75fb5ed77a6a86"
+     },
+     "eval": {
+      "n_records": 105,
+      "raw_bytes": 15225,
+      "compressed_bytes": 6402,
+      "frame_header_bytes": 840,
+      "compressed_bytes_excl_header": 5562,
+      "ratio": 2.378163074039363,
+      "sections": {
+       "frame_header": 840,
+       "block_headers": 315,
+       "literals_section": 2224,
+       "sequences_section": 3023
+      },
+      "literal_bytes_regenerated": 2886
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 34108,
+     "members": [
+      "R10-M1-N5-C:J04-U11",
+      "R02-M1-N1",
+      "R02-M1-N6",
+      "R06-M1-N6-C:J15-U01",
+      "R02-M1-N4",
+      "R13-M0-NA-C:J14-U01",
+      "R02-M1-N3",
+      "R02-M1-N7",
+      "R02-M1-N8",
+      "R02-M1-N5",
+      "R23-M0-N4-I:J18-U01",
+      "R23-M0-N0-I:J18-U01",
+      "R23-M0-NC-I:J18-U01",
+      "R02-M1-NC",
+      "R23-M0-N8-I:J18-U01",
+      "R02-M1-NE",
+      "R02-M1-N2",
+      "R02-M1-NA",
+      "R02-M1-N9",
+      "R02-M1-N0",
+      "R02-M1-NF",
+      "R35-M0-N0-C:J07-U01",
+      "R22-M0-N0-I:J18-U01",
+      "R22-M0-N8-I:J18-U01",
+      "R02-M1-NB",
+      "R22-M0-N4-I:J18-U01",
+      "R22-M0-NC-I:J18-U01",
+      "R02-M1-ND",
+      "R26-M0-N0-C:J14-U01",
+      "R11-M1-N3-C:J07-U11",
+      "R10-M0-N7-C:J17-U01",
+      "R35-M1-N9-C:J14-U01",
+      "R02-M1-N1-C:J12-U01",
+      "R05-M0-N6",
+      "R05-M0-N7",
+      "R21-M1-N3-C:J03-U11",
+      "R12-M1-NA-C:J16-U11",
+      "R27-M1-L3-U18-C",
+      "R15-M0-NB-C:J09-U11",
+      "R37-M0-NC-C:J02-U11",
+      "R13-M0-NA-C:J05-U11",
+      "R00-M1-NF-C:J13-U11",
+      "R34-M1-N3-C:J11-U01",
+      "R25-M1-N8-C:J15-U11",
+      "R35-M1-NA-C:J09-U01",
+      "R03-M1-N2-C:J13-U01",
+      "R34-M1-N6-C:J10-U01",
+      "R30-M0-N7-C:J09-U01",
+      "R07-M0-N6-C:J11-U01",
+      "R05-M0-NF"
+     ],
+     "members_sha256": "2a2fd4ae1ef9bbb6d9caf74ce18bd3955d122a2b6686f168ac0f6148d455e1db",
+     "mining_bytes": 223612500,
+     "dict_size": 65536,
+     "train_records": 48482,
+     "train_bytes": 6548721,
+     "feedback_records": 129812,
+     "eval_records": 474591,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.65724
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source8-equal/g7.dict",
+      "bytes": 65536,
+      "dict_id": 32775,
+      "sha256": "3e6519cc29039819bb22522339382643ece0fde5d8c5b805c0f42a16658ee9cc"
+     },
+     "eval": {
+      "n_records": 474591,
+      "raw_bytes": 63491530,
+      "compressed_bytes": 26322566,
+      "frame_header_bytes": 3797563,
+      "compressed_bytes_excl_header": 22525003,
+      "ratio": 2.4120570160219184,
+      "sections": {
+       "frame_header": 3797563,
+       "block_headers": 1423773,
+       "literals_section": 7690523,
+       "sequences_section": 13410707
+      },
+      "literal_bytes_regenerated": 12172107
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source16-total",
+   "training": "mining",
+   "grouping": "source:16",
+   "budget": "total",
+   "n_groups": 16,
+   "dict_bytes_total": 524288,
+   "compressed_bytes": 27576087,
+   "raw_bytes": 63522586,
+   "n_records": 474797,
+   "seconds": 5.7,
+   "groups": [
+    {
+     "group": "R30-M0-N9-C:J16-U01",
+     "n_members": 1,
+     "members": [
+      "R30-M0-N9-C:J16-U01"
+     ],
+     "members_sha256": "8c4008930d1a385c0b1a6af99486c245c8917ca99bea27008f0d84e384dce32a",
+     "mining_bytes": 19797421,
+     "dict_size": 39833,
+     "train_records": 30640,
+     "train_bytes": 3983323,
+     "feedback_records": 8,
+     "eval_records": 13,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.359991
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g0.dict",
+      "bytes": 39833,
+      "dict_id": 32772,
+      "sha256": "d72f36e4b90857f830386919c7d88e8447c3afccb807f2894c33a63c0f10e3a8"
+     },
+     "eval": {
+      "n_records": 13,
+      "raw_bytes": 1679,
+      "compressed_bytes": 1032,
+      "frame_header_bytes": 104,
+      "compressed_bytes_excl_header": 928,
+      "ratio": 1.626937984496124,
+      "sections": {
+       "frame_header": 104,
+       "block_headers": 39,
+       "literals_section": 654,
+       "sequences_section": 235
+      },
+      "literal_bytes_regenerated": 673
+     }
+    },
+    {
+     "group": "R02-M1-N0-C:J12-U11",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N0-C:J12-U11"
+     ],
+     "members_sha256": "b3d357e18567b9d4fe367af8e7f11c6d0a58761ff0c4f9fc973b40a4d6f99e07",
+     "mining_bytes": 9370141,
+     "dict_size": 18853,
+     "train_records": 13003,
+     "train_bytes": 1885318,
+     "feedback_records": 2,
+     "eval_records": 6,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.155982
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g1.dict",
+      "bytes": 18853,
+      "dict_id": 32771,
+      "sha256": "1b4efaf6cedf535d40d59ace65024e41aacc23df7e5d78883b81893f3b8e5fe7"
+     },
+     "eval": {
+      "n_records": 6,
+      "raw_bytes": 766,
+      "compressed_bytes": 428,
+      "frame_header_bytes": 48,
+      "compressed_bytes_excl_header": 380,
+      "ratio": 1.7897196261682242,
+      "sections": {
+       "frame_header": 48,
+       "block_headers": 18,
+       "literals_section": 265,
+       "sequences_section": 97
+      },
+      "literal_bytes_regenerated": 300
+     }
+    },
+    {
+     "group": "R16-M1-N2-C:J17-U01",
+     "n_members": 1,
+     "members": [
+      "R16-M1-N2-C:J17-U01"
+     ],
+     "members_sha256": "7d4b8a5a9b8b0ba56c435a2f73106cff6ece37b59a6cf151f62392062530871e",
+     "mining_bytes": 2383347,
+     "dict_size": 4795,
+     "train_records": 3397,
+     "train_bytes": 479185,
+     "feedback_records": 1,
+     "eval_records": 27,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.055172
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g2.dict",
+      "bytes": 4795,
+      "dict_id": 32769,
+      "sha256": "041bff7f73b1e7edf626fc3e63dfb9eb76327eaecf2c74d24336ac00e1258703"
+     },
+     "eval": {
+      "n_records": 27,
+      "raw_bytes": 3644,
+      "compressed_bytes": 2061,
+      "frame_header_bytes": 216,
+      "compressed_bytes_excl_header": 1845,
+      "ratio": 1.7680737506065016,
+      "sections": {
+       "frame_header": 216,
+       "block_headers": 81,
+       "literals_section": 1365,
+       "sequences_section": 399
+      },
+      "literal_bytes_regenerated": 1535
+     }
+    },
+    {
+     "group": "R26-M0-NB-C:J07-U01",
+     "n_members": 1,
+     "members": [
+      "R26-M0-NB-C:J07-U01"
+     ],
+     "members_sha256": "b08b178dcbaf922b8f210a22ec634529a951671c1b172ea96cf80f72f64cbf6b",
+     "mining_bytes": 658575,
+     "dict_size": 1325,
+     "train_records": 940,
+     "train_bytes": 132617,
+     "feedback_records": 5,
+     "eval_records": 16,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.015143
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g3.dict",
+      "bytes": 1325,
+      "dict_id": 32768,
+      "sha256": "01257bf9ba094af4f6cb8c146ba4c9cf2827656e7361892c186bcee620aa4c4a"
+     },
+     "eval": {
+      "n_records": 16,
+      "raw_bytes": 2064,
+      "compressed_bytes": 1065,
+      "frame_header_bytes": 128,
+      "compressed_bytes_excl_header": 937,
+      "ratio": 1.9380281690140846,
+      "sections": {
+       "frame_header": 128,
+       "block_headers": 48,
+       "literals_section": 651,
+       "sequences_section": 238
+      },
+      "literal_bytes_regenerated": 801
+     }
+    },
+    {
+     "group": "R03-M0-NB-C:J10-U11",
+     "n_members": 1,
+     "members": [
+      "R03-M0-NB-C:J10-U11"
+     ],
+     "members_sha256": "e522a0fed11b9ddbdf5432f1d42f6458833d1ac60dbd76f15d21199ceb70af78",
+     "mining_bytes": 577338,
+     "dict_size": 1161,
+     "train_records": 811,
+     "train_bytes": 116064,
+     "feedback_records": 2,
+     "eval_records": 6,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.013736
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g4.dict",
+      "bytes": 1161,
+      "dict_id": 32770,
+      "sha256": "66096a87c89fa8c5a56e8492f53dc3b71eebd0810632a08ee4bd353192de4e03"
+     },
+     "eval": {
+      "n_records": 6,
+      "raw_bytes": 788,
+      "compressed_bytes": 405,
+      "frame_header_bytes": 48,
+      "compressed_bytes_excl_header": 357,
+      "ratio": 1.945679012345679,
+      "sections": {
+       "frame_header": 48,
+       "block_headers": 18,
+       "literals_section": 266,
+       "sequences_section": 73
+      },
+      "literal_bytes_regenerated": 335
+     }
+    },
+    {
+     "group": "UNKNOWN_LOCATION",
+     "n_members": 1,
+     "members": [
+      "UNKNOWN_LOCATION"
+     ],
+     "members_sha256": "5ac4a42e6ec8190a124a6df78561b9b81c0c1854352221022af25ba2e056e3ff",
+     "mining_bytes": 263811,
+     "dict_size": 1024,
+     "train_records": 436,
+     "train_bytes": 100754,
+     "feedback_records": 7,
+     "eval_records": 33,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.012423
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g5.dict",
+      "bytes": 1024,
+      "dict_id": 32773,
+      "sha256": "b8de39dd807e5595245b084183be8cb3609272e1582e7c83a2261f169f821816"
+     },
+     "eval": {
+      "n_records": 33,
+      "raw_bytes": 6890,
+      "compressed_bytes": 3653,
+      "frame_header_bytes": 265,
+      "compressed_bytes_excl_header": 3388,
+      "ratio": 1.886120996441281,
+      "sections": {
+       "frame_header": 265,
+       "block_headers": 99,
+       "literals_section": 2437,
+       "sequences_section": 852
+      },
+      "literal_bytes_regenerated": 3302
+     }
+    },
+    {
+     "group": "R01-M1-ND-C:J15-U11",
+     "n_members": 1,
+     "members": [
+      "R01-M1-ND-C:J15-U11"
+     ],
+     "members_sha256": "4cae21cddc615fdea0cce7209c6c61e02dc07732c1407baa6728aa3a3ea82713",
+     "mining_bytes": 190962,
+     "dict_size": 1024,
+     "train_records": 732,
+     "train_bytes": 102672,
+     "feedback_records": 35,
+     "eval_records": 105,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.012316
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g6.dict",
+      "bytes": 1024,
+      "dict_id": 32774,
+      "sha256": "1de4b6e8f0a585a8c17b43b9496f20eb43b5d5c821ef7b55ae97a4fae0b4e7d3"
+     },
+     "eval": {
+      "n_records": 105,
+      "raw_bytes": 15225,
+      "compressed_bytes": 6083,
+      "frame_header_bytes": 840,
+      "compressed_bytes_excl_header": 5243,
+      "ratio": 2.5028768699654775,
+      "sections": {
+       "frame_header": 840,
+       "block_headers": 315,
+       "literals_section": 2976,
+       "sequences_section": 1952
+      },
+      "literal_bytes_regenerated": 4502
+     }
+    },
+    {
+     "group": "R10-M1-N5-C:J04-U11",
+     "n_members": 1,
+     "members": [
+      "R10-M1-N5-C:J04-U11"
+     ],
+     "members_sha256": "7d4a71f9902340089988aaa0086b071ff3f71e22342aae65c5d842c9a38719d7",
+     "mining_bytes": 132305,
+     "dict_size": 1024,
+     "train_records": 696,
+     "train_bytes": 102403,
+     "feedback_records": 3,
+     "eval_records": 78,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.012179
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g7.dict",
+      "bytes": 1024,
+      "dict_id": 32775,
+      "sha256": "f8ce817f7a9a4979204f167ff38c7fc99af6de519cfab0b8f6251c54d8df3217"
+     },
+     "eval": {
+      "n_records": 78,
+      "raw_bytes": 11131,
+      "compressed_bytes": 4169,
+      "frame_header_bytes": 624,
+      "compressed_bytes_excl_header": 3545,
+      "ratio": 2.669944830894699,
+      "sections": {
+       "frame_header": 624,
+       "block_headers": 234,
+       "literals_section": 2189,
+       "sequences_section": 1122
+      },
+      "literal_bytes_regenerated": 2921
+     }
+    },
+    {
+     "group": "R02-M1-N1",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N1"
+     ],
+     "members_sha256": "90c41e5e97162c8f4acd7306f10bf185a2602754020e5da98e907234f831a1c1",
+     "mining_bytes": 116242,
+     "dict_size": 1024,
+     "train_records": 417,
+     "train_bytes": 101589,
+     "feedback_records": 0,
+     "eval_records": 0,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32776,
+       "train_seconds": 0.010886
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g8.dict",
+      "bytes": 1024,
+      "dict_id": 32776,
+      "sha256": "dc14f3c5d95893c538d97c948d9d5433c98db9e4b6ecbd298a2eed28898120af"
+     },
+     "eval": {
+      "n_records": 0,
+      "raw_bytes": 0,
+      "compressed_bytes": 0,
+      "frame_header_bytes": 0,
+      "compressed_bytes_excl_header": 0,
+      "ratio": null,
+      "sections": {
+       "frame_header": 0,
+       "block_headers": 0,
+       "literals_section": 0,
+       "sequences_section": 0
+      },
+      "literal_bytes_regenerated": 0
+     }
+    },
+    {
+     "group": "R02-M1-N6",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N6"
+     ],
+     "members_sha256": "4f7e51cf39938943b48d494ed097092bb5a0c5df5ee54db1b2b2cc1b62906071",
+     "mining_bytes": 114545,
+     "dict_size": 1024,
+     "train_records": 417,
+     "train_bytes": 101755,
+     "feedback_records": 0,
+     "eval_records": 0,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32777,
+       "train_seconds": 0.010455
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g9.dict",
+      "bytes": 1024,
+      "dict_id": 32777,
+      "sha256": "59db911ab7629e11ecc13cb8a88cef7d28e22ddeb41c0eee2a148d0c61f41496"
+     },
+     "eval": {
+      "n_records": 0,
+      "raw_bytes": 0,
+      "compressed_bytes": 0,
+      "frame_header_bytes": 0,
+      "compressed_bytes_excl_header": 0,
+      "ratio": null,
+      "sections": {
+       "frame_header": 0,
+       "block_headers": 0,
+       "literals_section": 0,
+       "sequences_section": 0
+      },
+      "literal_bytes_regenerated": 0
+     }
+    },
+    {
+     "group": "R06-M1-N6-C:J15-U01",
+     "n_members": 1,
+     "members": [
+      "R06-M1-N6-C:J15-U01"
+     ],
+     "members_sha256": "8305f82ca2049b3ceca9e0968b48e48a0477f5708d3bd7a020dcce2830f5972f",
+     "mining_bytes": 112106,
+     "dict_size": 1024,
+     "train_records": 589,
+     "train_bytes": 102546,
+     "feedback_records": 43,
+     "eval_records": 291,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32778,
+       "train_seconds": 0.011827
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g10.dict",
+      "bytes": 1024,
+      "dict_id": 32778,
+      "sha256": "e1ae4da5fc1780cba3fa56ea86a22ed4082943101469b0e1147463f2160ccae0"
+     },
+     "eval": {
+      "n_records": 291,
+      "raw_bytes": 51269,
+      "compressed_bytes": 14826,
+      "frame_header_bytes": 2328,
+      "compressed_bytes_excl_header": 12498,
+      "ratio": 3.458046674760556,
+      "sections": {
+       "frame_header": 2328,
+       "block_headers": 873,
+       "literals_section": 6281,
+       "sequences_section": 5344
+      },
+      "literal_bytes_regenerated": 10251
+     }
+    },
+    {
+     "group": "R02-M1-N4",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N4"
+     ],
+     "members_sha256": "397d9f302fc1e7703fec74b804ec653c453d87eb6c28e172a6c361933e0baa42",
+     "mining_bytes": 110860,
+     "dict_size": 1024,
+     "train_records": 417,
+     "train_bytes": 100938,
+     "feedback_records": 0,
+     "eval_records": 0,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32779,
+       "train_seconds": 0.010675
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g11.dict",
+      "bytes": 1024,
+      "dict_id": 32779,
+      "sha256": "8f6bf19e23e34adf34150f59de76bd0dafb35535d93c3b8d170b486b0a19bf66"
+     },
+     "eval": {
+      "n_records": 0,
+      "raw_bytes": 0,
+      "compressed_bytes": 0,
+      "frame_header_bytes": 0,
+      "compressed_bytes_excl_header": 0,
+      "ratio": null,
+      "sections": {
+       "frame_header": 0,
+       "block_headers": 0,
+       "literals_section": 0,
+       "sequences_section": 0
+      },
+      "literal_bytes_regenerated": 0
+     }
+    },
+    {
+     "group": "R13-M0-NA-C:J14-U01",
+     "n_members": 1,
+     "members": [
+      "R13-M0-NA-C:J14-U01"
+     ],
+     "members_sha256": "ca64889fed6b52ae3a2db38000fa8ac7c0190fa62662c62eda8df4fb17f41d70",
+     "mining_bytes": 110181,
+     "dict_size": 1024,
+     "train_records": 630,
+     "train_bytes": 102525,
+     "feedback_records": 1,
+     "eval_records": 23,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32780,
+       "train_seconds": 0.012542
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g12.dict",
+      "bytes": 1024,
+      "dict_id": 32780,
+      "sha256": "b611be5f8dfccbda8a51618ebd05e92b4a2cd04629ba8fb22ce592fabd471315"
+     },
+     "eval": {
+      "n_records": 23,
+      "raw_bytes": 3082,
+      "compressed_bytes": 1800,
+      "frame_header_bytes": 184,
+      "compressed_bytes_excl_header": 1616,
+      "ratio": 1.7122222222222223,
+      "sections": {
+       "frame_header": 184,
+       "block_headers": 69,
+       "literals_section": 1208,
+       "sequences_section": 339
+      },
+      "literal_bytes_regenerated": 1347
+     }
+    },
+    {
+     "group": "R02-M1-N3",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N3"
+     ],
+     "members_sha256": "518607a6f98c5af8171ecf5613a941331e2387dc4a02cdb482bd33589d13f9bc",
+     "mining_bytes": 110123,
+     "dict_size": 1024,
+     "train_records": 417,
+     "train_bytes": 102954,
+     "feedback_records": 0,
+     "eval_records": 0,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32781,
+       "train_seconds": 0.010865
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g13.dict",
+      "bytes": 1024,
+      "dict_id": 32781,
+      "sha256": "44c4fdf8aaee4191cc00c0b8d7c9e4830243f59c347e5c193556de6a64abdfce"
+     },
+     "eval": {
+      "n_records": 0,
+      "raw_bytes": 0,
+      "compressed_bytes": 0,
+      "frame_header_bytes": 0,
+      "compressed_bytes_excl_header": 0,
+      "ratio": null,
+      "sections": {
+       "frame_header": 0,
+       "block_headers": 0,
+       "literals_section": 0,
+       "sequences_section": 0
+      },
+      "literal_bytes_regenerated": 0
+     }
+    },
+    {
+     "group": "R02-M1-N7",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N7"
+     ],
+     "members_sha256": "874fb0e4197790600817a4f89780b4f86714466bcc41b24eb657f6abf5f91473",
+     "mining_bytes": 110123,
+     "dict_size": 1024,
+     "train_records": 417,
+     "train_bytes": 102954,
+     "feedback_records": 0,
+     "eval_records": 0,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32782,
+       "train_seconds": 0.010973
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g14.dict",
+      "bytes": 1024,
+      "dict_id": 32782,
+      "sha256": "1ed1fdaec1dfacb8a281f1d4137460f94491b90de3169dcc2fc740d506a1156f"
+     },
+     "eval": {
+      "n_records": 0,
+      "raw_bytes": 0,
+      "compressed_bytes": 0,
+      "frame_header_bytes": 0,
+      "compressed_bytes_excl_header": 0,
+      "ratio": null,
+      "sections": {
+       "frame_header": 0,
+       "block_headers": 0,
+       "literals_section": 0,
+       "sequences_section": 0
+      },
+      "literal_bytes_regenerated": 0
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 34100,
+     "members": [
+      "R02-M1-N8",
+      "R02-M1-N5",
+      "R23-M0-N4-I:J18-U01",
+      "R23-M0-N0-I:J18-U01",
+      "R23-M0-NC-I:J18-U01",
+      "R02-M1-NC",
+      "R23-M0-N8-I:J18-U01",
+      "R02-M1-NE",
+      "R02-M1-N2",
+      "R02-M1-NA",
+      "R02-M1-N9",
+      "R02-M1-N0",
+      "R02-M1-NF",
+      "R35-M0-N0-C:J07-U01",
+      "R22-M0-N0-I:J18-U01",
+      "R22-M0-N8-I:J18-U01",
+      "R02-M1-NB",
+      "R22-M0-N4-I:J18-U01",
+      "R22-M0-NC-I:J18-U01",
+      "R02-M1-ND",
+      "R26-M0-N0-C:J14-U01",
+      "R11-M1-N3-C:J07-U11",
+      "R10-M0-N7-C:J17-U01",
+      "R35-M1-N9-C:J14-U01",
+      "R02-M1-N1-C:J12-U01",
+      "R05-M0-N6",
+      "R05-M0-N7",
+      "R21-M1-N3-C:J03-U11",
+      "R12-M1-NA-C:J16-U11",
+      "R27-M1-L3-U18-C",
+      "R15-M0-NB-C:J09-U11",
+      "R37-M0-NC-C:J02-U11",
+      "R13-M0-NA-C:J05-U11",
+      "R00-M1-NF-C:J13-U11",
+      "R34-M1-N3-C:J11-U01",
+      "R25-M1-N8-C:J15-U11",
+      "R35-M1-NA-C:J09-U01",
+      "R03-M1-N2-C:J13-U01",
+      "R34-M1-N6-C:J10-U01",
+      "R30-M0-N7-C:J09-U01",
+      "R07-M0-N6-C:J11-U01",
+      "R05-M0-NF",
+      "R22-M0-N7-C:J04-U01",
+      "R22-M0-N7-C:J09-U01",
+      "R14-M1-NA-C:J07-U01",
+      "R20-M1-N6-C:J07-U11",
+      "R25-M0-N2-C:J11-U11",
+      "R22-M0-N3-C:J07-U01",
+      "R31-M1-NF-C:J15-U11",
+      "R25-M1-N3-C:J12-U11"
+     ],
+     "members_sha256": "4c3daee8fd0eaf5b7bb53bbeda66011f8a5bb2eed45b5605fda28d71d0bfaaef",
+     "mining_bytes": 222696015,
+     "dict_size": 448081,
+     "train_records": 331933,
+     "train_bytes": 44783860,
+     "feedback_records": 129765,
+     "eval_records": 474199,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32783,
+       "train_seconds": 3.277277
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-total/g15.dict",
+      "bytes": 448081,
+      "dict_id": 32783,
+      "sha256": "ceb787ff5cccfab3b0e9f704351931c25f311f1f7f88a513e824c6723886e73b"
+     },
+     "eval": {
+      "n_records": 474199,
+      "raw_bytes": 63426048,
+      "compressed_bytes": 27540565,
+      "frame_header_bytes": 3794427,
+      "compressed_bytes_excl_header": 23746138,
+      "ratio": 2.3030046042991494,
+      "sections": {
+       "frame_header": 3794427,
+       "block_headers": 1422597,
+       "literals_section": 6571317,
+       "sequences_section": 15752224
+      },
+      "literal_bytes_regenerated": 9696523
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source16-equal",
+   "training": "mining",
+   "grouping": "source:16",
+   "budget": "equal",
+   "n_groups": 16,
+   "dict_bytes_total": 477796,
+   "compressed_bytes": 26252321,
+   "raw_bytes": 63522586,
+   "n_records": 474797,
+   "seconds": 2.7,
+   "groups": [
+    {
+     "group": "R30-M0-N9-C:J16-U01",
+     "n_members": 1,
+     "members": [
+      "R30-M0-N9-C:J16-U01"
+     ],
+     "members_sha256": "8c4008930d1a385c0b1a6af99486c245c8917ca99bea27008f0d84e384dce32a",
+     "mining_bytes": 19797421,
+     "dict_size": 32768,
+     "train_records": 25206,
+     "train_bytes": 3276833,
+     "feedback_records": 8,
+     "eval_records": 13,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.28865
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g0.dict",
+      "bytes": 32768,
+      "dict_id": 32771,
+      "sha256": "26a90cd99897336a43ea6c63ed6b347d41abc2256b590188963a5f86f9d5ede7"
+     },
+     "eval": {
+      "n_records": 13,
+      "raw_bytes": 1679,
+      "compressed_bytes": 1027,
+      "frame_header_bytes": 104,
+      "compressed_bytes_excl_header": 923,
+      "ratio": 1.634858812074002,
+      "sections": {
+       "frame_header": 104,
+       "block_headers": 39,
+       "literals_section": 649,
+       "sequences_section": 235
+      },
+      "literal_bytes_regenerated": 676
+     }
+    },
+    {
+     "group": "R02-M1-N0-C:J12-U11",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N0-C:J12-U11"
+     ],
+     "members_sha256": "b3d357e18567b9d4fe367af8e7f11c6d0a58761ff0c4f9fc973b40a4d6f99e07",
+     "mining_bytes": 9370141,
+     "dict_size": 32768,
+     "train_records": 22600,
+     "train_bytes": 3276748,
+     "feedback_records": 2,
+     "eval_records": 6,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.268412
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g1.dict",
+      "bytes": 32768,
+      "dict_id": 32770,
+      "sha256": "27e24b45bdc19ced8981efaf1dbacfbd39e1b5d7e81d82ea59def08e45141c81"
+     },
+     "eval": {
+      "n_records": 6,
+      "raw_bytes": 766,
+      "compressed_bytes": 429,
+      "frame_header_bytes": 48,
+      "compressed_bytes_excl_header": 381,
+      "ratio": 1.7855477855477855,
+      "sections": {
+       "frame_header": 48,
+       "block_headers": 18,
+       "literals_section": 262,
+       "sequences_section": 101
+      },
+      "literal_bytes_regenerated": 294
+     }
+    },
+    {
+     "group": "R16-M1-N2-C:J17-U01",
+     "n_members": 1,
+     "members": [
+      "R16-M1-N2-C:J17-U01"
+     ],
+     "members_sha256": "7d4b8a5a9b8b0ba56c435a2f73106cff6ece37b59a6cf151f62392062530871e",
+     "mining_bytes": 2383347,
+     "dict_size": 32768,
+     "train_records": 16883,
+     "train_bytes": 2383347,
+     "feedback_records": 1,
+     "eval_records": 27,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.20655
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g2.dict",
+      "bytes": 32768,
+      "dict_id": 32769,
+      "sha256": "c81046ca1e0e46bea3438e9af750c2d2f92c139ecd7f0a46eb4f5d17a3cf3952"
+     },
+     "eval": {
+      "n_records": 27,
+      "raw_bytes": 3644,
+      "compressed_bytes": 2002,
+      "frame_header_bytes": 216,
+      "compressed_bytes_excl_header": 1786,
+      "ratio": 1.8201798201798203,
+      "sections": {
+       "frame_header": 216,
+       "block_headers": 81,
+       "literals_section": 1262,
+       "sequences_section": 443
+      },
+      "literal_bytes_regenerated": 1436
+     }
+    },
+    {
+     "group": "R26-M0-NB-C:J07-U01",
+     "n_members": 1,
+     "members": [
+      "R26-M0-NB-C:J07-U01"
+     ],
+     "members_sha256": "b08b178dcbaf922b8f210a22ec634529a951671c1b172ea96cf80f72f64cbf6b",
+     "mining_bytes": 658575,
+     "dict_size": 32768,
+     "train_records": 4671,
+     "train_bytes": 658575,
+     "feedback_records": 5,
+     "eval_records": 16,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.062106
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g3.dict",
+      "bytes": 32768,
+      "dict_id": 32768,
+      "sha256": "309b67d56d051e6f55600b41eb5df88af679d8aafa5f77a9308523a522cc090c"
+     },
+     "eval": {
+      "n_records": 16,
+      "raw_bytes": 2064,
+      "compressed_bytes": 822,
+      "frame_header_bytes": 128,
+      "compressed_bytes_excl_header": 694,
+      "ratio": 2.510948905109489,
+      "sections": {
+       "frame_header": 128,
+       "block_headers": 48,
+       "literals_section": 323,
+       "sequences_section": 323
+      },
+      "literal_bytes_regenerated": 462
+     }
+    },
+    {
+     "group": "R03-M0-NB-C:J10-U11",
+     "n_members": 1,
+     "members": [
+      "R03-M0-NB-C:J10-U11"
+     ],
+     "members_sha256": "e522a0fed11b9ddbdf5432f1d42f6458833d1ac60dbd76f15d21199ceb70af78",
+     "mining_bytes": 577338,
+     "dict_size": 32768,
+     "train_records": 4029,
+     "train_bytes": 577338,
+     "feedback_records": 2,
+     "eval_records": 6,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.053732
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g4.dict",
+      "bytes": 32768,
+      "dict_id": 32772,
+      "sha256": "1e453433dfb444d7a832b032432ee386f09c931df9cb6968d763582898f9a983"
+     },
+     "eval": {
+      "n_records": 6,
+      "raw_bytes": 788,
+      "compressed_bytes": 424,
+      "frame_header_bytes": 48,
+      "compressed_bytes_excl_header": 376,
+      "ratio": 1.8584905660377358,
+      "sections": {
+       "frame_header": 48,
+       "block_headers": 18,
+       "literals_section": 256,
+       "sequences_section": 102
+      },
+      "literal_bytes_regenerated": 285
+     }
+    },
+    {
+     "group": "UNKNOWN_LOCATION",
+     "n_members": 1,
+     "members": [
+      "UNKNOWN_LOCATION"
+     ],
+     "members_sha256": "5ac4a42e6ec8190a124a6df78561b9b81c0c1854352221022af25ba2e056e3ff",
+     "mining_bytes": 263811,
+     "dict_size": 32768,
+     "train_records": 1123,
+     "train_bytes": 263811,
+     "feedback_records": 7,
+     "eval_records": 33,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.029582
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g5.dict",
+      "bytes": 32768,
+      "dict_id": 32773,
+      "sha256": "94827f5f954664595aabecccc30e6ba4bf13808c15feafcb22e5b57b2bc86e0e"
+     },
+     "eval": {
+      "n_records": 33,
+      "raw_bytes": 6890,
+      "compressed_bytes": 3303,
+      "frame_header_bytes": 265,
+      "compressed_bytes_excl_header": 3038,
+      "ratio": 2.0859824402058735,
+      "sections": {
+       "frame_header": 265,
+       "block_headers": 99,
+       "literals_section": 1851,
+       "sequences_section": 1088
+      },
+      "literal_bytes_regenerated": 2220
+     }
+    },
+    {
+     "group": "R01-M1-ND-C:J15-U11",
+     "n_members": 1,
+     "members": [
+      "R01-M1-ND-C:J15-U11"
+     ],
+     "members_sha256": "4cae21cddc615fdea0cce7209c6c61e02dc07732c1407baa6728aa3a3ea82713",
+     "mining_bytes": 190962,
+     "dict_size": 32768,
+     "train_records": 1365,
+     "train_bytes": 190962,
+     "feedback_records": 35,
+     "eval_records": 105,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.028757
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g6.dict",
+      "bytes": 32768,
+      "dict_id": 32774,
+      "sha256": "850254117cff161bc4774c1b04fd57300ecc6bff46e1f9b8f7dc7552410f415a"
+     },
+     "eval": {
+      "n_records": 105,
+      "raw_bytes": 15225,
+      "compressed_bytes": 5586,
+      "frame_header_bytes": 840,
+      "compressed_bytes_excl_header": 4746,
+      "ratio": 2.725563909774436,
+      "sections": {
+       "frame_header": 840,
+       "block_headers": 315,
+       "literals_section": 2218,
+       "sequences_section": 2213
+      },
+      "literal_bytes_regenerated": 3187
+     }
+    },
+    {
+     "group": "R10-M1-N5-C:J04-U11",
+     "n_members": 1,
+     "members": [
+      "R10-M1-N5-C:J04-U11"
+     ],
+     "members_sha256": "7d4a71f9902340089988aaa0086b071ff3f71e22342aae65c5d842c9a38719d7",
+     "mining_bytes": 132305,
+     "dict_size": 32768,
+     "train_records": 898,
+     "train_bytes": 132305,
+     "feedback_records": 3,
+     "eval_records": 78,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.027203
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g7.dict",
+      "bytes": 32768,
+      "dict_id": 32775,
+      "sha256": "f72558da5b26b5b7d50698457dc07b80db836b77ee6075a32e455502e22f6633"
+     },
+     "eval": {
+      "n_records": 78,
+      "raw_bytes": 11131,
+      "compressed_bytes": 3760,
+      "frame_header_bytes": 624,
+      "compressed_bytes_excl_header": 3136,
+      "ratio": 2.9603723404255318,
+      "sections": {
+       "frame_header": 624,
+       "block_headers": 234,
+       "literals_section": 1270,
+       "sequences_section": 1632
+      },
+      "literal_bytes_regenerated": 1741
+     }
+    },
+    {
+     "group": "R02-M1-N1",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N1"
+     ],
+     "members_sha256": "90c41e5e97162c8f4acd7306f10bf185a2602754020e5da98e907234f831a1c1",
+     "mining_bytes": 116242,
+     "dict_size": 32768,
+     "train_records": 473,
+     "train_bytes": 116242,
+     "feedback_records": 0,
+     "eval_records": 0,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32776,
+       "train_seconds": 0.022654
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g8.dict",
+      "bytes": 24658,
+      "dict_id": 32776,
+      "sha256": "6174c729dd446cdeca398c9ac9c56fb42e83a3f586de44440ec905bfe49e20ba"
+     },
+     "eval": {
+      "n_records": 0,
+      "raw_bytes": 0,
+      "compressed_bytes": 0,
+      "frame_header_bytes": 0,
+      "compressed_bytes_excl_header": 0,
+      "ratio": null,
+      "sections": {
+       "frame_header": 0,
+       "block_headers": 0,
+       "literals_section": 0,
+       "sequences_section": 0
+      },
+      "literal_bytes_regenerated": 0
+     }
+    },
+    {
+     "group": "R02-M1-N6",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N6"
+     ],
+     "members_sha256": "4f7e51cf39938943b48d494ed097092bb5a0c5df5ee54db1b2b2cc1b62906071",
+     "mining_bytes": 114545,
+     "dict_size": 32768,
+     "train_records": 466,
+     "train_bytes": 114545,
+     "feedback_records": 0,
+     "eval_records": 0,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32777,
+       "train_seconds": 0.02392
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g9.dict",
+      "bytes": 23824,
+      "dict_id": 32777,
+      "sha256": "91898ee889423208cfc18f8f552495a9fc56a6936e8a8b846d166cfe0039c6e1"
+     },
+     "eval": {
+      "n_records": 0,
+      "raw_bytes": 0,
+      "compressed_bytes": 0,
+      "frame_header_bytes": 0,
+      "compressed_bytes_excl_header": 0,
+      "ratio": null,
+      "sections": {
+       "frame_header": 0,
+       "block_headers": 0,
+       "literals_section": 0,
+       "sequences_section": 0
+      },
+      "literal_bytes_regenerated": 0
+     }
+    },
+    {
+     "group": "R06-M1-N6-C:J15-U01",
+     "n_members": 1,
+     "members": [
+      "R06-M1-N6-C:J15-U01"
+     ],
+     "members_sha256": "8305f82ca2049b3ceca9e0968b48e48a0477f5708d3bd7a020dcce2830f5972f",
+     "mining_bytes": 112106,
+     "dict_size": 32768,
+     "train_records": 644,
+     "train_bytes": 112106,
+     "feedback_records": 43,
+     "eval_records": 291,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32778,
+       "train_seconds": 0.027271
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g10.dict",
+      "bytes": 32768,
+      "dict_id": 32778,
+      "sha256": "1fcaa40e6e8858d39051838fec8fe30d3e2a099cabf9d994353d3f758dc6571a"
+     },
+     "eval": {
+      "n_records": 291,
+      "raw_bytes": 51269,
+      "compressed_bytes": 13397,
+      "frame_header_bytes": 2328,
+      "compressed_bytes_excl_header": 11069,
+      "ratio": 3.826901545122042,
+      "sections": {
+       "frame_header": 2328,
+       "block_headers": 873,
+       "literals_section": 3963,
+       "sequences_section": 6233
+      },
+      "literal_bytes_regenerated": 6298
+     }
+    },
+    {
+     "group": "R02-M1-N4",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N4"
+     ],
+     "members_sha256": "397d9f302fc1e7703fec74b804ec653c453d87eb6c28e172a6c361933e0baa42",
+     "mining_bytes": 110860,
+     "dict_size": 32768,
+     "train_records": 451,
+     "train_bytes": 110860,
+     "feedback_records": 0,
+     "eval_records": 0,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32779,
+       "train_seconds": 0.025879
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g11.dict",
+      "bytes": 23002,
+      "dict_id": 32779,
+      "sha256": "5f72603e3b2ab65c0fe0729dcaa4808a7021401bbdd3b66536185c90d02c9960"
+     },
+     "eval": {
+      "n_records": 0,
+      "raw_bytes": 0,
+      "compressed_bytes": 0,
+      "frame_header_bytes": 0,
+      "compressed_bytes_excl_header": 0,
+      "ratio": null,
+      "sections": {
+       "frame_header": 0,
+       "block_headers": 0,
+       "literals_section": 0,
+       "sequences_section": 0
+      },
+      "literal_bytes_regenerated": 0
+     }
+    },
+    {
+     "group": "R13-M0-NA-C:J14-U01",
+     "n_members": 1,
+     "members": [
+      "R13-M0-NA-C:J14-U01"
+     ],
+     "members_sha256": "ca64889fed6b52ae3a2db38000fa8ac7c0190fa62662c62eda8df4fb17f41d70",
+     "mining_bytes": 110181,
+     "dict_size": 32768,
+     "train_records": 677,
+     "train_bytes": 110181,
+     "feedback_records": 1,
+     "eval_records": 23,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32780,
+       "train_seconds": 0.028316
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g12.dict",
+      "bytes": 32768,
+      "dict_id": 32780,
+      "sha256": "027241ad8a558b4afbeb31d5b3cc64709633b092505befd30fe61c26e9fe69f5"
+     },
+     "eval": {
+      "n_records": 23,
+      "raw_bytes": 3082,
+      "compressed_bytes": 1520,
+      "frame_header_bytes": 184,
+      "compressed_bytes_excl_header": 1336,
+      "ratio": 2.0276315789473682,
+      "sections": {
+       "frame_header": 184,
+       "block_headers": 69,
+       "literals_section": 780,
+       "sequences_section": 487
+      },
+      "literal_bytes_regenerated": 876
+     }
+    },
+    {
+     "group": "R02-M1-N3",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N3"
+     ],
+     "members_sha256": "518607a6f98c5af8171ecf5613a941331e2387dc4a02cdb482bd33589d13f9bc",
+     "mining_bytes": 110123,
+     "dict_size": 32768,
+     "train_records": 448,
+     "train_bytes": 110123,
+     "feedback_records": 0,
+     "eval_records": 0,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32781,
+       "train_seconds": 0.02704
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g13.dict",
+      "bytes": 22957,
+      "dict_id": 32781,
+      "sha256": "4364cc782dc6523c82b1933fc30e1d22575c9b07085b822b93256fae7fb69673"
+     },
+     "eval": {
+      "n_records": 0,
+      "raw_bytes": 0,
+      "compressed_bytes": 0,
+      "frame_header_bytes": 0,
+      "compressed_bytes_excl_header": 0,
+      "ratio": null,
+      "sections": {
+       "frame_header": 0,
+       "block_headers": 0,
+       "literals_section": 0,
+       "sequences_section": 0
+      },
+      "literal_bytes_regenerated": 0
+     }
+    },
+    {
+     "group": "R02-M1-N7",
+     "n_members": 1,
+     "members": [
+      "R02-M1-N7"
+     ],
+     "members_sha256": "874fb0e4197790600817a4f89780b4f86714466bcc41b24eb657f6abf5f91473",
+     "mining_bytes": 110123,
+     "dict_size": 32768,
+     "train_records": 448,
+     "train_bytes": 110123,
+     "feedback_records": 0,
+     "eval_records": 0,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32782,
+       "train_seconds": 0.023289
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g14.dict",
+      "bytes": 22907,
+      "dict_id": 32782,
+      "sha256": "dc25d386167ea9177391055dba7062637eeb2fd7212001e96da0ec4033fc3491"
+     },
+     "eval": {
+      "n_records": 0,
+      "raw_bytes": 0,
+      "compressed_bytes": 0,
+      "frame_header_bytes": 0,
+      "compressed_bytes_excl_header": 0,
+      "ratio": null,
+      "sections": {
+       "frame_header": 0,
+       "block_headers": 0,
+       "literals_section": 0,
+       "sequences_section": 0
+      },
+      "literal_bytes_regenerated": 0
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 34100,
+     "members": [
+      "R02-M1-N8",
+      "R02-M1-N5",
+      "R23-M0-N4-I:J18-U01",
+      "R23-M0-N0-I:J18-U01",
+      "R23-M0-NC-I:J18-U01",
+      "R02-M1-NC",
+      "R23-M0-N8-I:J18-U01",
+      "R02-M1-NE",
+      "R02-M1-N2",
+      "R02-M1-NA",
+      "R02-M1-N9",
+      "R02-M1-N0",
+      "R02-M1-NF",
+      "R35-M0-N0-C:J07-U01",
+      "R22-M0-N0-I:J18-U01",
+      "R22-M0-N8-I:J18-U01",
+      "R02-M1-NB",
+      "R22-M0-N4-I:J18-U01",
+      "R22-M0-NC-I:J18-U01",
+      "R02-M1-ND",
+      "R26-M0-N0-C:J14-U01",
+      "R11-M1-N3-C:J07-U11",
+      "R10-M0-N7-C:J17-U01",
+      "R35-M1-N9-C:J14-U01",
+      "R02-M1-N1-C:J12-U01",
+      "R05-M0-N6",
+      "R05-M0-N7",
+      "R21-M1-N3-C:J03-U11",
+      "R12-M1-NA-C:J16-U11",
+      "R27-M1-L3-U18-C",
+      "R15-M0-NB-C:J09-U11",
+      "R37-M0-NC-C:J02-U11",
+      "R13-M0-NA-C:J05-U11",
+      "R00-M1-NF-C:J13-U11",
+      "R34-M1-N3-C:J11-U01",
+      "R25-M1-N8-C:J15-U11",
+      "R35-M1-NA-C:J09-U01",
+      "R03-M1-N2-C:J13-U01",
+      "R34-M1-N6-C:J10-U01",
+      "R30-M0-N7-C:J09-U01",
+      "R07-M0-N6-C:J11-U01",
+      "R05-M0-NF",
+      "R22-M0-N7-C:J04-U01",
+      "R22-M0-N7-C:J09-U01",
+      "R14-M1-NA-C:J07-U01",
+      "R20-M1-N6-C:J07-U11",
+      "R25-M0-N2-C:J11-U11",
+      "R22-M0-N3-C:J07-U01",
+      "R31-M1-NF-C:J15-U11",
+      "R25-M1-N3-C:J12-U11"
+     ],
+     "members_sha256": "4c3daee8fd0eaf5b7bb53bbeda66011f8a5bb2eed45b5605fda28d71d0bfaaef",
+     "mining_bytes": 222696015,
+     "dict_size": 32768,
+     "train_records": 24275,
+     "train_bytes": 3272212,
+     "feedback_records": 129765,
+     "eval_records": 474199,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32783,
+       "train_seconds": 0.31242
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-loghub-bgl-512k-s1/dicts/mining-source16-equal/g15.dict",
+      "bytes": 32768,
+      "dict_id": 32783,
+      "sha256": "513af4869b5452ace893beb9ef89e1b4f72092197a8cb832d0d72db6d5c96380"
+     },
+     "eval": {
+      "n_records": 474199,
+      "raw_bytes": 63426048,
+      "compressed_bytes": 26220051,
+      "frame_header_bytes": 3794427,
+      "compressed_bytes_excl_header": 22425624,
+      "ratio": 2.41899026054526,
+      "sections": {
+       "frame_header": 3794427,
+       "block_headers": 1422597,
+       "literals_section": 9074175,
+       "sequences_section": 11928852
+      },
+      "literal_bytes_regenerated": 14409970
+     }
+    }
+   ]
+  }
+ ]
+}

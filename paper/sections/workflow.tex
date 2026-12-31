@@ -1,0 +1,45 @@
+\definecolor{flowblue}{HTML}{135D77}
+\definecolor{flowrust}{HTML}{A24A16}
+\begin{tikzpicture}[
+  x=1pt,y=1pt,font=\small\sffamily,align=center,
+  stagebox/.style={draw=flowblue,fill=flowblue!5,rounded corners=2pt,
+                   minimum height=26pt,inner sep=3pt},
+  data/.style={stagebox,fill=flowblue!12},
+  route/.style={draw=black!75,line width=.65pt,-{Stealth[length=4pt]}},
+  branch/.style={stagebox,minimum height=18pt,minimum width=63pt}
+]
+  \node[data,minimum width=75pt] (input) at (38,0)
+      {Training records,\\source labels,\\budget $B$};
+  \node[stagebox,minimum width=74pt] (tree) at (127,0)
+      {Build the source\\similarity tree};
+  \node[stagebox,minimum width=76pt] (cost) at (216,0)
+      {Measure costs\\at each size};
+  \node[stagebox,minimum width=76pt] (dp) at (306,0)
+      {Optimize groups\\and sizes};
+  \node[diamond,aspect=1.8,draw=flowrust,fill=flowrust!6,inner sep=1pt]
+      (guard) at (385,0) {Saving\\$\geq 1\%$?};
+  \node[branch] (split) at (463,19) {Keep the split};
+  \node[branch] (root) at (463,-19) {Use one group};
+  \draw[route] (input) -- (tree);
+  \draw[route] (tree) -- (cost);
+  \draw[route] (cost) -- (dp);
+  \draw[route] (dp) -- (guard);
+  \draw[route] (guard.north) |- (split.west);
+  \draw[route] (guard.south) |- (root.west);
+  \node[fill=white,inner sep=2pt] at (408,19) {Yes};
+  \node[fill=white,inner sep=2pt] at (408,-19) {No};
+
+  \node[stagebox,minimum width=108pt] (train) at (439,-48)
+      {Select one of six candidates\\per active group};
+  \node[data,minimum width=115pt] (output) at (309,-48)
+      {Trained dictionaries and\\source-to-dictionary map};
+  \node[stagebox,minimum width=112pt] (write) at (176,-48)
+      {Compress each record in\\its own Zstandard frame};
+  \node[stagebox,minimum width=101pt] (read) at (51,-48)
+      {Decode any frame with\\its dictionary};
+  \draw[draw=black!75,line width=.65pt] (split.east) -- (504,19) -- (504,-19) -- (root.east);
+  \draw[route] (504,-19) |- (train.east);
+  \draw[route] (train) -- (output);
+  \draw[route] (output) -- (write);
+  \draw[route] (write) -- (read);
+\end{tikzpicture}

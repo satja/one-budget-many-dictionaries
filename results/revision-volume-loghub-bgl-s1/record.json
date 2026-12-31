@@ -1,0 +1,54 @@
+{
+ "seed": 1,
+ "target_bytes": 13107200,
+ "training_records": 96915,
+ "training_bytes": 13108589,
+ "sample_sha256": "e77999a68da5f167d87c9f0acd8941915116ec794132bf73063f9e7b7ccfb604",
+ "records_sha256": "4406d0df957f37e66766c2c68a629c7a5b0931fc50ae1f0a365fc261c99ee823",
+ "n_records": 474797,
+ "raw_bytes": 63522586,
+ "data_scored": {
+  "block": "validation",
+  "start": 2373975,
+  "end": 2848772
+ },
+ "dataset": "loghub-bgl",
+ "run_id": "revision-volume-loghub-bgl-s1",
+ "provenance": {
+  "script": "paper/codecs/volume.py",
+  "git_commit": "df57ffb0e8c1b3b6a056377f6909651e2f694b6f",
+  "created_utc": "2026-12-24T12:16:38+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "budget": 131072,
+ "onpair_bits": 12,
+ "onpair_sample_fraction": 1.0,
+ "results": [
+  {
+   "codec": "onpair",
+   "revision": "f8ecc64fa7786cfa6fc46d46564135ee99a8ba49",
+   "binary_sha256": "cbf86d6a3d27bc4f03e6c106927459c077145a902569e50a57cab71cfabe253f",
+   "model_bytes": 44294,
+   "compressed_bytes": 19754156,
+   "roundtrip": true,
+   "fits": true,
+   "boundary_index_bytes": 1899196
+  },
+  {
+   "codec": "fsst",
+   "revision": "e638d4cf8c26129d73c242a4127b42b975de5b63",
+   "binary_sha256": "d9b95dba830465a6c472152783f24370ba70e6c5067486a1f880defe26767b02",
+   "model_bytes": 783,
+   "compressed_bytes": 25606869,
+   "roundtrip": true,
+   "fits": true,
+   "boundary_index_bytes": null
+  }
+ ]
+}

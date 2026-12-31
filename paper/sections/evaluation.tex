@@ -1,0 +1,421 @@
+\section{Evaluation}
+\label{sec:evaluation}
+
+\input{sections/headroom}
+
+\subsection{Comparing allocation strategies}
+\label{sec:eval-main}
+
+The single-dictionary pool contains default and tuned FastCOVER, tuned
+COVER on the same $k,d$ grid, and tuned FastCOVER on the most recent
+mining records up to the sample target. We also include frames without
+a dictionary. The split baselines use default or tuned FastCOVER for
+each group.
+
+A source key is the full label. A host key is its first path component,
+and a log-type key is its last component. With cap $q$, we rank keys by
+decreasing mining bytes, breaking ties lexicographically. If there are
+more than $q$ keys, the first $q-1$ have individual groups and the rest
+share one group. Thus a cap of 16 permits 15 individual groups and one
+pool. Without a cap, each key has a group. An unknown key goes to the
+pool if present and otherwise to the largest group.
+
+AIT uses source caps 2, 4, 8 and 16, uncapped hosts and log-type caps
+4 and 16. Mix uses source caps 4 and 16 and uncapped hosts. The other
+streams use source caps 2, 4, 8 and 16 and an uncapped source partition
+where feasible. Each partition divides the budget either evenly or in
+proportion to mining bytes. We fix groups below 1\,KiB at that floor,
+redistribute the remainder among the others, and repeat until all
+groups fit. Integer rounding leaves any spare bytes with the largest
+weight, with ties going to the first group. We omit partitions whose
+floors exceed the budget.
+
+For each layout we retain the original dictionaries and also build
+a version with the six-sample search and re-finalization from
+\S\ref{sec:method}. We keep the original trainer parameters for
+each group. For example, the recent-window baseline tunes $k,d$ on
+a contiguous mining suffix, then tries those parameters on the same
+six sample types as the tree. A group for which training produces
+no dictionary uses plain frames.
+
+For each stream and nominal budget, we select the configuration with the fewest
+total validation bytes across the three seeds. We use its name for
+all seeds, breaking ties lexicographically. Every selected configuration
+uses the six-sample search. This comparison gives even simple rules
+access to the same recent records as the learned partition.
+
+\begin{table*}[t]
+\centering
+\caption{Baseline selected at each nominal budget and mean percentage of validation
+bytes saved by the tree. T and D indicate tuned and default FastCOVER
+parameters. S, H and L denote source, host and log type. The optional
+number is the group cap. The suffix p or e denotes proportional or even
+allocation. R uses a single dictionary with parameters tuned on a recent
+mining window. All winners use the six-sample search.}
+\label{tab:main}
+\input{tables/matched.tex}
+\end{table*}
+
+Matching the training procedure changes the size of the gain
+(Table~\ref{tab:main}). At 128\,KiB on RE3-OB the saving falls
+from 8.26\% against conventional training to 2.73\% against matched
+training. On AIT the corresponding change is from 3.88\% to 0.16\%.
+At 32\,KiB on AIT, by contrast, the tree retains a 5.12\% advantage
+over the best log-type rule. The same 32\,KiB budget gives the
+largest loss on RE3-TT, where the tree uses 4.04\% more
+bytes than a proportional source split.
+
+\subsection{Held-out compression}
+\label{sec:heldout}
+
+\begin{table*}[t]
+\centering
+\caption{Held-out compression under a common budget ceiling.
+Each cell gives the baseline size selected on validation (KiB) /
+mean frame bytes saved by the tree (\%) with a paired 95\% interval.
+All uses the rule in Table~\ref{tab:main} at the selected size.
+One allows a conventional single dictionary or none, without the
+six-sample search. Positive values favor the tree.}
+\label{tab:reserve}
+\resizebox{\textwidth}{!}{\input{tables/cap-reserve.tex}}
+\end{table*}
+
+\paragraph{A common budget ceiling.}
+An operator with space for 512\,KiB of dictionaries can keep a
+64\,KiB configuration if it compresses better. For each ceiling $B$
+we select the rule and size $b\le B$ with the fewest total validation
+bytes across seeds, breaking ties toward smaller sizes. Equivalently,
+we take the best of the winners in Table~\ref{tab:main} up to $B$.
+We apply the same procedure separately to conventional single
+dictionaries. The tree makes its allocation at $B$ using the scoring
+sample alone.
+
+Against the full pool the tree saves a median 0.85\% on the test
+block and wins 20 of 30 mixed-stream cases (Table~\ref{tab:reserve}).
+Eleven intervals lie above zero and five below. All five losses
+with intervals below zero occur on RE3-OB. On AIT the tree saves
+4.80\% at 64\,KiB. The largest mean saving, 7.04\% on RE3-TT at
+64\,KiB, has a wide interval spanning a 1.0\% loss to a 19.0\% gain.
+
+\paragraph{Matching nominal sizes.}
+Restricting each rule to $b=B$ gives a median saving of 1.09\%
+and positive means in 23 of 30 cases. Thirteen intervals lie above
+zero, three below and fourteen span zero. The two comparisons use
+the same archived configurations and test records.
+
+\paragraph{Starting from one dictionary.}
+At 128\,KiB the tree saves 6.9--16.7\% on five mixed streams against
+the conventional pool. Four of these references use smaller sizes,
+including a 32\,KiB dictionary on RE2-TT. On Mix the tree costs
+2.8\% more. Although host grouping wins on validation, one dictionary
+generalizes better on this later block. Using a single trainer rule
+everywhere, tuned FastCOVER with validation-selected size, gives
+a median tree saving of 8.85\% over the 30 cases. Both comparisons
+include the benefit of the tree's six-sample search.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/allocation.pdf}
+\caption{Online Boutique on the held-out block. Each point averages
+three training seeds. The same per-service rule wins validation at
+every nominal budget. Full requests equal shares of the entire
+budget. Capped gives the same rule its validation-selected size.}
+\Description{Frame bytes for the tree remain near 48 per record.
+Full equal shares grow from 47 to over 49 bytes per record. The
+capped rule stays near 47 after 64 KiB. The tree uses less than half
+the largest budget.}
+\label{fig:allocation}
+\end{figure}
+
+\paragraph{When a smaller baseline wins.}
+On RE3-OB the reference gives each of ten services an equal share.
+Its frame size rises from about 47 bytes per record at 64\,KiB to
+49.5 at 512\,KiB (Figure~\ref{fig:allocation}). At the latter
+budget the tree allocates 50, 179 and 149\,KiB across the three
+seeds. For seed~1, for example, it gives the cart and checkout
+services a shared 32\,KiB dictionary, while the much higher-volume
+currency service receives just 2\,KiB. The tree's frame size stays
+near 48 bytes. Relative to the 512\,KiB equal split it saves
+3.63\%. Validation selects the 64\,KiB equal split at the same
+ceiling, reversing that gain to a 1.40\% loss.
+
+\subsection{Ablation}
+\label{sec:eval-ablation}
+
+\paragraph{Four ways to spend the same budget.}
+Even and Volume start from the tree frontier at a given size.
+They divide that budget equally or in proportion to mining bytes
+among groups with active dictionaries. Groups assigned zero keep
+that choice. Labels applies the size optimizer directly to source
+labels capped at 16, except on Mix where it uses hosts. Each group
+has its own cost curve, including zero, and the recurrence combines
+the curves without merging groups. The fourth alternative, TS16p,
+applies a single rule everywhere. It divides space among up to
+16 source groups in proportion to mining bytes. All four use the
+full final parameter grid and six training samples per active group.
+
+We select each alternative's size on validation up to the ceiling.
+A smaller size can change the frontier used by Even and Volume.
+To isolate allocation on exactly the same groups, we also compare
+them at the tree's nominal budget.
+
+\begin{table}[t]
+\centering
+\caption{Ablation on held-out records from mixed streams.
+Median gives the percentage of frame bytes saved by the tree against
+each reference. The last row compares optimized and proportional
+sizes directly on the same source labels. Same fixes the learned
+frontier. Wins counts positive means. Above and Below count paired
+95\% intervals entirely above and below zero.}
+\label{tab:ablation}
+\resizebox{\columnwidth}{!}{\input{tables/allocation-summary.tex}}
+\end{table}
+
+\paragraph{Where allocation matters.}
+At a common ceiling the tree saves a median 5.70\% against Even
+and 1.37\% against Volume on the test block
+(Table~\ref{tab:ablation}). The corresponding validation medians
+are 3.76\% and 1.57\%. Holding the groups identical gives the
+cleanest test of sizing. The tree then saves bytes in 28 cases
+against Even and 27 against Volume. The median gain over Volume
+rises to 1.68\%. On AIT at 32\,KiB, seed~1 assigns 16\,KiB to
+a group with 826\,MB of mining data and just 2\,KiB to another
+with 673\,MB. Across seeds, the tree saves 38.64\% over Even
+and 2.82\% over Volume at that budget.
+
+\paragraph{Sizing plain source labels.}
+The learned groups may favor the optimizer that picked them.
+To remove this dependence, we compare Labels directly with TS16p
+on five mixed streams. They use identical source groups and each
+selects its own nominal size on validation. We exclude Mix because
+Labels uses hosts there. Optimized sizes win 21 of 25 validation
+cases with a median saving of 1.68\%. On the test block they win
+19 of 25 with a median saving of 1.36\%. Fifteen intervals lie
+above zero and two below (Table~\ref{tab:plain}). On AIT,
+optimizing sizes saves 15.88\% at 32\,KiB and 15.10\% at 64\,KiB. On RE3-OB proportional
+allocation wins at all five budgets by less than 0.72\%.
+
+\begin{table}[t]
+\centering
+\caption{Held-out frame bytes saved (\%) by optimizing sizes on
+fixed source labels instead of dividing space in proportion to
+input volume. Bold entries have paired 95\% intervals excluding
+zero. Adjacent ceilings can select the same two configurations.}
+\label{tab:plain}
+\resizebox{\columnwidth}{!}{\input{tables/allocation-labels.tex}}
+\end{table}
+
+\paragraph{When to learn groups.}
+Compared with TS16p, the hierarchy saves a median 1.50\% across
+all six mixed streams. Optimizing the label sizes closes much of
+the gap. The median tree saving against Labels is 0.18\%.
+On OTel the two solutions differ by at most 0.04\% at every
+budget. On AIT the hierarchy saves 37.51\% and 8.32\% over
+Labels at 32 and 64\,KiB. Here the key matters. At the same
+budgets a proportional split by log type brings the tree's
+advantage down to 2.79\% and 4.80\%, respectively
+(Table~\ref{tab:reserve}).
+
+\paragraph{Sensitivity.}
+On AIT and RE3-TT, selecting among six training samples per group
+saves 0.8--3.4\% on validation with the frontier, sizes and trainer
+parameters fixed. The 1\% guard saves 2.3\% on BGL at every budget,
+but costs 2.1\% on RE3-TT at 32\,KiB. The artifact gives the
+sample, guard and unit-cap results by budget.
+
+\paragraph{An independent control.}
+We chose the guard threshold on BGL and tested it separately on
+HDFS-v2. A root-only search uses the same cost curves, size ladder
+and final training procedure as the tree. Through 256\,KiB it selects
+2 or 4\,KiB and the tree saves 6.95--8.29\% on validation.
+At 512\,KiB the root takes the full budget and the tree costs
+9.20\% more. The coarse curves favor splitting by 4.9--7.0\%,
+but after final training the root wins on the judge sample for
+every seed. Comparing both finalists there could catch this reversal.
+
+\subsection{Alternatives}
+\label{sec:eval-alternatives}
+
+\paragraph{Trainer and level.}
+At 128\,KiB, tuning FastCOVER saves 0.8--15.2\% over the default trainer
+on validation for one dictionary and 1.0--20.6\% for a proportional
+source split capped at 16 groups. Keeping the
+level-3 dictionaries and encoding at level~9, the tree saves
+3.7--9.5\% over one tuned dictionary on the six mixed streams
+but costs 3.1\% more on BGL.
+
+\paragraph{Independent record codecs.}
+FSST and OnPair train on the same uniform sample of about 13.1\,MB
+per stream, matching the training target for one 128\,KiB dictionary.
+The tree samples each group separately (\S\ref{sec:benchmark}).
+We charge the FSST symbol table and the OnPair header, tokens and
+token offsets against the budget. OnPair uses 12-bit tokens.
+We exclude external record offsets and verify every decoded record.
+
+Increasing the sample from 256 records cuts OnPair's payload by
+5.9--21.6\% across the seven streams. OnPair wins on BGL and Mix
+(Table~\ref{tab:codecs}). The tree leads on the other five streams
+while retaining the standard \zstd{} decoder.
+
+\begin{table}[t]
+\centering
+\caption{Validation compression ratios at 128\,KiB, seed 1.}
+\label{tab:codecs}
+\input{tables/record-codecs.tex}
+\end{table}
+
+\paragraph{Pattern-based compression.}
+On BGL, PBC patterns matched 233 of the 256 training records and
+none of the 474,797 validation records. Even at this sample size,
+training exceeded 600 seconds on AIT and OTel. We use the published
+PBC results for context (\S\ref{sec:related}).
+
+\paragraph{Batching and point reads.}
+With one record per frame and a 128\,KiB dictionary budget,
+median savings over dictionary-free \zstd{} across the seven
+validation streams are 72.9\% with one tuned dictionary and
+78.3\% with the tree (Table~\ref{tab:batch}).
+
+We join consecutive records with newline separators, stopping at the
+batch limit or a dictionary change. At a limit of 64, the dictionary-free
+encoder achieves a higher compression ratio than the individually framed tree on every
+stream. On Mix the change is small, from 2.63 to 2.67. On BGL it is
+much larger, from 2.36 to 10.39.
+
+For a uniformly selected record and a reader that decodes its entire
+frame, a batch containing $n_j$ records is selected with probability
+$n_j/\sum_i n_i$. The expected number of decoded records is therefore
+$\sum_j n_j^2/\sum_j n_j$. A 64-record limit with one route requires
+decoding nearly 64 records per lookup, versus one with independent
+frames. This counts decoder work in records and assumes a known frame
+offset. The ratios exclude the offset index and the read model excludes
+cache hits and early termination.
+
+\begin{table}[t]
+\centering
+\caption{Validation compression ratios in arrival order, seed 1.
+N uses no dictionary. One and Tree use a 128\,KiB budget for one
+tuned dictionary and the learned allocation, respectively.
+Numbers indicate the batch limit. Read is the
+expected records per point lookup for N64.}
+\label{tab:batch}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{\input{tables/batch.tex}}
+\end{table}
+
+\subsection{Sources unseen in training}
+\label{sec:eval-unseen}
+
+We exclude the hashed subset of sources from both training arms.
+Each unseen source starts the test block with an empty probe history.
+The reference is one tuned 128\,KiB dictionary trained on the same
+permitted sources.
+
+\begin{table}[t]
+\centering
+\caption{Held-out sources in the final test block at 128\,KiB.
+Mean bytes saved (\%) against one dictionary, with paired 95\%
+intervals. Each source's first eight frames count in both columns.}
+\label{tab:probe}
+\resizebox{\columnwidth}{!}{\input{tables/probe.tex}}
+\end{table}
+
+The probe reduces the mean penalty on every stream
+(Table~\ref{tab:probe}). On AIT the excess over one dictionary
+falls from 114.1\% to 10.7\%, and on RE2-TT from 17.7\% to 1.3\%.
+The remaining AIT loss reverses a 2.8\% validation gain. A service
+expecting many new sources may benefit from a general dictionary.
+
+\subsection{Cost}
+\label{sec:eval-cost}
+
+Table~\ref{tab:cost} compares the learned allocation and a full-budget tuned
+FastCOVER dictionary on validation. A single thread on an Intel Core
+i7-10510U compresses and decompresses one frame per record using libzstd
+1.5.7. The harness preloads dictionaries, resolves routing in advance, times
+three passes and reports the fastest pass separately for each direction.
+It then checks every decoded record and verifies total compressed bytes
+against the archived scores. Throughput counts raw input bytes. Loaded
+memory is the sum of the prepared compression and decompression dictionaries.
+A writer-only or reader-only process needs just its side of this total.
+
+\begin{table}[t]
+  \centering
+  \caption{Validation throughput (decimal MB/s) and resident dictionary
+  objects at 128\,KiB, averaged over three seeds. Split denotes the learned
+  allocation including its single-dictionary fallback. Codec contexts and
+  record buffers are excluded from the memory columns.}
+  \label{tab:cost}
+  \resizebox{\columnwidth}{!}{\input{tables/cost.tex}}
+\end{table}
+
+At this budget the learned allocation encodes faster on all seven corpora.
+On all six mixed streams it decodes more slowly and consumes more
+loaded memory than a single dictionary. The largest gap is on RE2-TT,
+where prepared dictionaries occupy 4.04\,MiB versus 0.79\,MiB,
+a factor of 5.1. On BGL the guard
+retains a single smaller dictionary, which uses less memory and decodes faster.
+
+\paragraph{Training cost.}
+A known rule is cheap to rebuild. At 128\,KiB the tree takes
+31.0--126.5 seconds of trainer time, compared with 6.6--10.8
+seconds for the winning rule at that size (Table~\ref{tab:sweep}).
+The serial replay includes process startup and all trainer calls,
+including the tree's cost curves. It excludes sampling, scoring
+and the search for the winning rule.
+
+\begin{table*}[t]
+\centering
+\caption{Training cost, seed 1. The two time columns compare the
+128\,KiB winner from Table~\ref{tab:main} and the tree.
+The remaining columns count trainer calls across all five budgets.
+Labels and Tree reuse cost curves. Sweep includes every baseline
+fit. Distinct estimates the sweep with repeated requests pooled.}
+\label{tab:sweep}
+\input{tables/training-summary.tex}
+\end{table*}
+
+Across all five budgets the fixed TS16p rule takes fewer calls than
+the hierarchy on every stream. Searching all rules takes more,
+even with reuse. On AIT, pooling requests with the same grouping
+key, members, size, trainer, parameters and sampling rule including
+seed offset reduces 17,043 calls to 12,990. This assumes dictionary
+identifiers can be reassigned. Calls vary in cost, so these counts
+cannot establish a speedup. The artifact gives the complete grid.
+
+\paragraph{Amortization.}
+In a separate AIT build at 128\,KiB, training and validation took
+156.9 seconds for the tree and 12.0 seconds for one tuned dictionary.
+At $10^9$ records per day for 30 days, the observed validation
+difference of 17.7 bytes per record would save 530\,GB. Encoding
+and decoding each record once would save 2.4 single-core hours on
+writes and add 0.1 hours on reads, excluding routing and I/O.
+
+\subsection{Equal loaded-memory limits}
+\label{sec:memory}
+
+We separately cap the memory used by prepared compression and
+decompression dictionaries at the footprint of a single 512\,KiB
+dictionary on the same library build. For each family we consider its
+five trained configurations, require the cap to hold for every seed,
+and choose the feasible budget with the fewest total validation bytes
+across seeds. This measures the best observed trade-off on this grid.
+A method optimized directly for loaded memory could choose a different
+frontier.
+
+\begin{table}[t]
+\centering
+\caption{Validation under common limits of 1{,}325{,}632 bytes for
+compression (C) and 551{,}640 bytes for decompression (D). Tree and One
+give the selected serialized budgets in KiB. $\Delta$ gives mean frame
+bytes saved (\%) against tuned single-dictionary FastCOVER.}
+\label{tab:memory}
+\resizebox{\columnwidth}{!}{\input{tables/memory.tex}}
+\end{table}
+
+Under either memory limit the tree loses to one dictionary on
+AIT and Mix, using 1.2\% and 4.5\% more frame bytes respectively.
+Only the smallest tree budget fits across seeds on these streams.
+On OTel the reader can afford a 128\,KiB tree, while
+the writer can afford only 32\,KiB. This changes the observed saving
+from 8.9\% to 3.1\% (Table~\ref{tab:memory}).

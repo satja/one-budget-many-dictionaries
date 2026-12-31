@@ -1,0 +1,36 @@
+{
+ "run_id": "revision-onpair-loghub-bgl-s1",
+ "dataset": "loghub-bgl",
+ "records_sha256": "4406d0df957f37e66766c2c68a629c7a5b0931fc50ae1f0a365fc261c99ee823",
+ "seed": 1,
+ "n_records": 474797,
+ "training_records": 256,
+ "sample_sha256": "5d9e8718d388af2a41ad3dd798beec4adc31b0d2f0749d97493d918cf339910a",
+ "raw_bytes": 63522586,
+ "data_scored": {
+  "block": "validation",
+  "start": 2373975,
+  "end": 2848772
+ },
+ "provenance": {
+  "script": "paper/codecs/onpair.py",
+  "git_commit": "dc3512fc2f07363e1e09640661f9e262dcb2fd4c",
+  "created_utc": "2026-12-24T06:56:33+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "revision": "f8ecc64fa7786cfa6fc46d46564135ee99a8ba49",
+ "bits": 12,
+ "sample_fraction": 1.0,
+ "budget": 131072,
+ "roundtrip": true,
+ "binary_sha256": "cbf86d6a3d27bc4f03e6c106927459c077145a902569e50a57cab71cfabe253f",
+ "model_bytes": 15445,
+ "compressed_bytes": 20981916,
+ "boundary_index_bytes": 1899196
+}

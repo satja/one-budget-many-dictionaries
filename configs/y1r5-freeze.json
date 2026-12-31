@@ -1,0 +1,4430 @@
+{
+ "paper": "Y1-R5",
+ "split": "v1",
+ "method": "v3 with 1% guard",
+ "selection": "minimum sum of validation frame bytes over seeds 1\u20133; lexical tie break",
+ "bootstrap": {
+  "seed": 20261201,
+  "resamples": 10000,
+  "confidence": 0.95
+ },
+ "cells": [
+  {
+   "corpus": "ait-russellmitchell",
+   "kib": 32,
+   "validation_totals": {
+    "tuned/mining-source1-total": 154560784,
+    "tuned/mining-source2-total": 149516191,
+    "tuned/mining-source2-equal": 154533513,
+    "tuned/mining-source4-total": 162521801,
+    "tuned/mining-source4-equal": 170101671,
+    "tuned/mining-source8-total": 240956333,
+    "tuned/mining-source8-equal": 215924310,
+    "tuned/mining-source16-total": 262021091,
+    "tuned/mining-source16-equal": 263255666,
+    "tuned/mining-host-total": 262759420,
+    "tuned/mining-host-equal": 245423397,
+    "tuned/mining-type4-total": 149235947,
+    "tuned/mining-type4-equal": 153739270,
+    "tuned/mining-type16-total": 149436977,
+    "tuned/mining-type16-equal": 270350837,
+    "default/mining-source1-total": 155573039,
+    "default/mining-source2-total": 152333443,
+    "default/mining-source2-equal": 158115561,
+    "default/mining-source4-total": 164239461,
+    "default/mining-source4-equal": 175830656,
+    "default/mining-source8-total": 244970782,
+    "default/mining-source8-equal": 220233290,
+    "default/mining-source16-total": 262398670,
+    "default/mining-source16-equal": 263451063,
+    "default/mining-host-total": 266504457,
+    "default/mining-host-equal": 252279335,
+    "default/mining-type4-total": 152027879,
+    "default/mining-type4-equal": 156862754,
+    "default/mining-type16-total": 153571340,
+    "default/mining-type16-equal": 271864026,
+    "cover-tuned/uniform": 153958194,
+    "fastcover-tuned/recent": 154527243,
+    "none": 644885943
+   },
+   "strongest": "tuned/mining-type4-total",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s1",
+      "row": 0,
+      "record_sha256": "bbaecc63861fd2a884e1e6461d2d309ef4e07d17be05117109f61782101216cd",
+      "validation_bytes": 46424005,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s2",
+      "row": 0,
+      "record_sha256": "35ffc8061d8115fbbe3eb761e2929283800aac021364cc0aed4ed13b8ffc9ba7",
+      "validation_bytes": 46226025,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s3",
+      "row": 0,
+      "record_sha256": "dcf7bd32af115b53779cb340716941263f389c6179debe03c1472fae41c2d707",
+      "validation_bytes": 46974907,
+      "budget": 32768
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-32k-s1",
+      "row": 11,
+      "record_sha256": "3d504477eab45fa08b6fa7e2631904452ae0b824bddb63ff14a281ab8217097f",
+      "validation_bytes": 49955167,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-32k-s2",
+      "row": 11,
+      "record_sha256": "d1809d8045f0857c2fa8776f352e781100cb52011d2c4b6e98671b8505f139c5",
+      "validation_bytes": 49488543,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-32k-s3",
+      "row": 11,
+      "record_sha256": "6929dde1744d34fba048965483c598dd5dcd46f1d452579008e2bd45f7ba2ca6",
+      "validation_bytes": 49792237,
+      "budget": 32768
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-11-25-headroom-ait-russellmitchell-volume-100x",
+      "row": 1,
+      "record_sha256": "b63fdd51cd86b7b09fc0d2e3a2925e0256455dc4916de562f97b1d5f7d277a09",
+      "validation_bytes": 51583706,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-03-y1r5-ait-russellmitchell-cover-tuned-uniform-s2",
+      "row": 0,
+      "record_sha256": "b2c83dae4c0b513a58b6d35503b0404198fca5376f7d5fb9f0294b2c9d5f6768",
+      "validation_bytes": 51618109,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-03-y1r5-ait-russellmitchell-cover-tuned-uniform-s3",
+      "row": 0,
+      "record_sha256": "6610a4faf2d2fba87c2b2f89c71742bec4f6fd0e0c79f7331407db6d30e50db6",
+      "validation_bytes": 50756379,
+      "budget": 32768
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-32k-s1",
+      "row": 0,
+      "record_sha256": "3d504477eab45fa08b6fa7e2631904452ae0b824bddb63ff14a281ab8217097f",
+      "validation_bytes": 51199394,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-32k-s2",
+      "row": 0,
+      "record_sha256": "d1809d8045f0857c2fa8776f352e781100cb52011d2c4b6e98671b8505f139c5",
+      "validation_bytes": 51512190,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-32k-s3",
+      "row": 0,
+      "record_sha256": "6929dde1744d34fba048965483c598dd5dcd46f1d452579008e2bd45f7ba2ca6",
+      "validation_bytes": 51849200,
+      "budget": 32768
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "ait-russellmitchell",
+   "kib": 64,
+   "validation_totals": {
+    "tuned/mining-source1-total": 147183730,
+    "tuned/mining-source2-total": 143147409,
+    "tuned/mining-source2-equal": 144891834,
+    "tuned/mining-source4-total": 141709607,
+    "tuned/mining-source4-equal": 144101258,
+    "tuned/mining-source8-total": 164487072,
+    "tuned/mining-source8-equal": 152861280,
+    "tuned/mining-source16-total": 171457936,
+    "tuned/mining-source16-equal": 185314945,
+    "tuned/mining-host-total": 177974570,
+    "tuned/mining-host-equal": 169494770,
+    "tuned/mining-type4-total": 139276333,
+    "tuned/mining-type4-equal": 139654855,
+    "tuned/mining-type16-total": 138169858,
+    "tuned/mining-type16-equal": 201179631,
+    "default/mining-source1-total": 148882343,
+    "default/mining-source2-total": 144701525,
+    "default/mining-source2-equal": 147545346,
+    "default/mining-source4-total": 144310874,
+    "default/mining-source4-equal": 146439502,
+    "default/mining-source8-total": 170269983,
+    "default/mining-source8-equal": 156143233,
+    "default/mining-source16-total": 172355873,
+    "default/mining-source16-equal": 189601562,
+    "default/mining-host-total": 183607582,
+    "default/mining-host-equal": 176617329,
+    "default/mining-type4-total": 142456785,
+    "default/mining-type4-equal": 140120535,
+    "default/mining-type16-total": 140791409,
+    "default/mining-type16-equal": 206463440,
+    "cover-tuned/uniform": 146239865,
+    "fastcover-tuned/recent": 151107633,
+    "none": 644885943
+   },
+   "strongest": "tuned/mining-type16-total",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s1",
+      "row": 1,
+      "record_sha256": "bbaecc63861fd2a884e1e6461d2d309ef4e07d17be05117109f61782101216cd",
+      "validation_bytes": 42799162,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s2",
+      "row": 1,
+      "record_sha256": "35ffc8061d8115fbbe3eb761e2929283800aac021364cc0aed4ed13b8ffc9ba7",
+      "validation_bytes": 43249227,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s3",
+      "row": 1,
+      "record_sha256": "dcf7bd32af115b53779cb340716941263f389c6179debe03c1472fae41c2d707",
+      "validation_bytes": 43371626,
+      "budget": 65536
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-64k-s1",
+      "row": 13,
+      "record_sha256": "1646d3242c6341a4a971e685299cdb5921b2d52f5cf7d2a8339934398dcb5c58",
+      "validation_bytes": 46475580,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-64k-s2",
+      "row": 13,
+      "record_sha256": "4506d6ae842b91bfd7dd69f4b527d543071d756df856347b3ca3fcf8750ad79d",
+      "validation_bytes": 46091252,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-64k-s3",
+      "row": 13,
+      "record_sha256": "6e4ee0aa4f1ca7ddd9e353166c560e69f1da0ed94a8bc46389e523bc9f8196e6",
+      "validation_bytes": 45603026,
+      "budget": 65536
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-ait-russellmitchell-cover-tuned-uniform-s1",
+      "row": 0,
+      "record_sha256": "5285ffad717aac627108e91035a0e8c7512d2141d71dabde0261a35a149ecd1f",
+      "validation_bytes": 48238622,
+      "budget": 65536
+     },
+     {
+      "run": "2026-12-03-y1r5-ait-russellmitchell-cover-tuned-uniform-s2",
+      "row": 1,
+      "record_sha256": "b2c83dae4c0b513a58b6d35503b0404198fca5376f7d5fb9f0294b2c9d5f6768",
+      "validation_bytes": 49138557,
+      "budget": 65536
+     },
+     {
+      "run": "2026-12-03-y1r5-ait-russellmitchell-cover-tuned-uniform-s3",
+      "row": 1,
+      "record_sha256": "6610a4faf2d2fba87c2b2f89c71742bec4f6fd0e0c79f7331407db6d30e50db6",
+      "validation_bytes": 48862686,
+      "budget": 65536
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-64k-s1",
+      "row": 0,
+      "record_sha256": "1646d3242c6341a4a971e685299cdb5921b2d52f5cf7d2a8339934398dcb5c58",
+      "validation_bytes": 48628417,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-64k-s2",
+      "row": 0,
+      "record_sha256": "4506d6ae842b91bfd7dd69f4b527d543071d756df856347b3ca3fcf8750ad79d",
+      "validation_bytes": 48944141,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-64k-s3",
+      "row": 0,
+      "record_sha256": "6e4ee0aa4f1ca7ddd9e353166c560e69f1da0ed94a8bc46389e523bc9f8196e6",
+      "validation_bytes": 49611172,
+      "budget": 65536
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "ait-russellmitchell",
+   "kib": 128,
+   "validation_totals": {
+    "tuned/mining-source1-total": 147006576,
+    "tuned/mining-source2-total": 137180911,
+    "tuned/mining-source2-equal": 138675894,
+    "tuned/mining-source4-total": 132259967,
+    "tuned/mining-source4-equal": 133923397,
+    "tuned/mining-source8-total": 131368999,
+    "tuned/mining-source8-equal": 133748195,
+    "tuned/mining-source16-total": 128327615,
+    "tuned/mining-source16-equal": 131132864,
+    "tuned/mining-host-total": 135733390,
+    "tuned/mining-host-equal": 138834681,
+    "tuned/mining-type4-total": 132598088,
+    "tuned/mining-type4-equal": 133002142,
+    "tuned/mining-type16-total": 134701788,
+    "tuned/mining-type16-equal": 148108685,
+    "default/mining-source1-total": 148184524,
+    "default/mining-source2-total": 139237215,
+    "default/mining-source2-equal": 139366609,
+    "default/mining-source4-total": 133218781,
+    "default/mining-source4-equal": 135362938,
+    "default/mining-source8-total": 132852375,
+    "default/mining-source8-equal": 136363913,
+    "default/mining-source16-total": 131279015,
+    "default/mining-source16-equal": 134469854,
+    "default/mining-host-total": 138222981,
+    "default/mining-host-equal": 142266005,
+    "default/mining-type4-total": 135986489,
+    "default/mining-type4-equal": 134124508,
+    "default/mining-type16-total": 136395903,
+    "default/mining-type16-equal": 151502162,
+    "cover-tuned/uniform": 145800530,
+    "fastcover-tuned/recent": 147316821,
+    "none": 644885943
+   },
+   "strongest": "tuned/mining-source16-total",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s1",
+      "row": 2,
+      "record_sha256": "bbaecc63861fd2a884e1e6461d2d309ef4e07d17be05117109f61782101216cd",
+      "validation_bytes": 40756788,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s2",
+      "row": 2,
+      "record_sha256": "35ffc8061d8115fbbe3eb761e2929283800aac021364cc0aed4ed13b8ffc9ba7",
+      "validation_bytes": 41297763,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s3",
+      "row": 2,
+      "record_sha256": "dcf7bd32af115b53779cb340716941263f389c6179debe03c1472fae41c2d707",
+      "validation_bytes": 41288293,
+      "budget": 131072
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-128k-s1",
+      "row": 7,
+      "record_sha256": "8346b35f649f604d2900e96928242f35a442c77a051586dcd8f2acdd17c46c62",
+      "validation_bytes": 42454813,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-128k-s2",
+      "row": 7,
+      "record_sha256": "ca6b5a011f1b9f97e5a2d7110cf2d3bbb0e3da55101af43c7b9b94166b87ea6d",
+      "validation_bytes": 42884191,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-128k-s3",
+      "row": 7,
+      "record_sha256": "78bbba4fbee40843c8672bb1358379fddcc34857a85cca4f2a4796ef610810b0",
+      "validation_bytes": 42988611,
+      "budget": 131072
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-ait-russellmitchell-cover-tuned-uniform-s1",
+      "row": 1,
+      "record_sha256": "5285ffad717aac627108e91035a0e8c7512d2141d71dabde0261a35a149ecd1f",
+      "validation_bytes": 48948721,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-03-y1r5-ait-russellmitchell-cover-tuned-uniform-s2",
+      "row": 2,
+      "record_sha256": "b2c83dae4c0b513a58b6d35503b0404198fca5376f7d5fb9f0294b2c9d5f6768",
+      "validation_bytes": 48419580,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-03-y1r5-ait-russellmitchell-cover-tuned-uniform-s3",
+      "row": 2,
+      "record_sha256": "6610a4faf2d2fba87c2b2f89c71742bec4f6fd0e0c79f7331407db6d30e50db6",
+      "validation_bytes": 48432229,
+      "budget": 131072
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-128k-s1",
+      "row": 0,
+      "record_sha256": "8346b35f649f604d2900e96928242f35a442c77a051586dcd8f2acdd17c46c62",
+      "validation_bytes": 48755558,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-128k-s2",
+      "row": 0,
+      "record_sha256": "ca6b5a011f1b9f97e5a2d7110cf2d3bbb0e3da55101af43c7b9b94166b87ea6d",
+      "validation_bytes": 48857938,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-128k-s3",
+      "row": 0,
+      "record_sha256": "78bbba4fbee40843c8672bb1358379fddcc34857a85cca4f2a4796ef610810b0",
+      "validation_bytes": 49393080,
+      "budget": 131072
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "ait-russellmitchell",
+   "kib": 256,
+   "validation_totals": {
+    "tuned/mining-source1-total": 137930084,
+    "tuned/mining-source2-total": 137687324,
+    "tuned/mining-source2-equal": 138276687,
+    "tuned/mining-source4-total": 130337989,
+    "tuned/mining-source4-equal": 127429083,
+    "tuned/mining-source8-total": 122985999,
+    "tuned/mining-source8-equal": 126200472,
+    "tuned/mining-source16-total": 119424602,
+    "tuned/mining-source16-equal": 121878765,
+    "tuned/mining-host-total": 126612598,
+    "tuned/mining-host-equal": 133160824,
+    "tuned/mining-type4-total": 132693349,
+    "tuned/mining-type4-equal": 128846478,
+    "tuned/mining-type16-total": 132305137,
+    "tuned/mining-type16-equal": 135287208,
+    "default/mining-source1-total": 143558212,
+    "default/mining-source2-total": 140406920,
+    "default/mining-source2-equal": 140189100,
+    "default/mining-source4-total": 131970975,
+    "default/mining-source4-equal": 129443012,
+    "default/mining-source8-total": 125453611,
+    "default/mining-source8-equal": 128929711,
+    "default/mining-source16-total": 122467810,
+    "default/mining-source16-equal": 125231180,
+    "default/mining-host-total": 131387517,
+    "default/mining-host-equal": 134688552,
+    "default/mining-type4-total": 135703324,
+    "default/mining-type4-equal": 131177236,
+    "default/mining-type16-total": 135942354,
+    "default/mining-type16-equal": 136091861,
+    "cover-tuned/uniform": 137864408,
+    "fastcover-tuned/recent": 138804570,
+    "none": 644885943
+   },
+   "strongest": "tuned/mining-source16-total",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s1",
+      "row": 3,
+      "record_sha256": "bbaecc63861fd2a884e1e6461d2d309ef4e07d17be05117109f61782101216cd",
+      "validation_bytes": 38079278,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s2",
+      "row": 3,
+      "record_sha256": "35ffc8061d8115fbbe3eb761e2929283800aac021364cc0aed4ed13b8ffc9ba7",
+      "validation_bytes": 38393107,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s3",
+      "row": 3,
+      "record_sha256": "dcf7bd32af115b53779cb340716941263f389c6179debe03c1472fae41c2d707",
+      "validation_bytes": 37860214,
+      "budget": 262144
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-256k-s1",
+      "row": 7,
+      "record_sha256": "a3ebaa6bf2a95034c85e1c9ca86b018949799a9cab036cab425e3eeef1d74ca3",
+      "validation_bytes": 39626549,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-256k-s2",
+      "row": 7,
+      "record_sha256": "c7ee5d2913001f98793e71d518f5858075a92a9b3353f327e79585639c14af86",
+      "validation_bytes": 40060741,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-256k-s3",
+      "row": 7,
+      "record_sha256": "19c2ea8d23e1279e0bc44e080637266000c9c20a5e4a4ded95067111c58d71cf",
+      "validation_bytes": 39737312,
+      "budget": 262144
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-ait-russellmitchell-cover-tuned-uniform-s1",
+      "row": 2,
+      "record_sha256": "5285ffad717aac627108e91035a0e8c7512d2141d71dabde0261a35a149ecd1f",
+      "validation_bytes": 45884006,
+      "budget": 262144
+     },
+     {
+      "run": "2026-12-03-y1r5-ait-russellmitchell-cover-tuned-uniform-s2",
+      "row": 3,
+      "record_sha256": "b2c83dae4c0b513a58b6d35503b0404198fca5376f7d5fb9f0294b2c9d5f6768",
+      "validation_bytes": 45665030,
+      "budget": 262144
+     },
+     {
+      "run": "2026-12-03-y1r5-ait-russellmitchell-cover-tuned-uniform-s3",
+      "row": 3,
+      "record_sha256": "6610a4faf2d2fba87c2b2f89c71742bec4f6fd0e0c79f7331407db6d30e50db6",
+      "validation_bytes": 46315372,
+      "budget": 262144
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-256k-s1",
+      "row": 0,
+      "record_sha256": "a3ebaa6bf2a95034c85e1c9ca86b018949799a9cab036cab425e3eeef1d74ca3",
+      "validation_bytes": 46184000,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-256k-s2",
+      "row": 0,
+      "record_sha256": "c7ee5d2913001f98793e71d518f5858075a92a9b3353f327e79585639c14af86",
+      "validation_bytes": 45500388,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-256k-s3",
+      "row": 0,
+      "record_sha256": "19c2ea8d23e1279e0bc44e080637266000c9c20a5e4a4ded95067111c58d71cf",
+      "validation_bytes": 46245696,
+      "budget": 262144
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "ait-russellmitchell",
+   "kib": 512,
+   "validation_totals": {
+    "tuned/mining-source1-total": 138771706,
+    "tuned/mining-source2-total": 131494214,
+    "tuned/mining-source2-equal": 132032596,
+    "tuned/mining-source4-total": 125277790,
+    "tuned/mining-source4-equal": 129382526,
+    "tuned/mining-source8-total": 120904995,
+    "tuned/mining-source8-equal": 122194707,
+    "tuned/mining-source16-total": 116484977,
+    "tuned/mining-source16-equal": 118197772,
+    "tuned/mining-host-total": 126355608,
+    "tuned/mining-host-equal": 130637658,
+    "tuned/mining-type4-total": 130193072,
+    "tuned/mining-type4-equal": 130939361,
+    "tuned/mining-type16-total": 127944301,
+    "tuned/mining-type16-equal": 129639382,
+    "default/mining-source1-total": 141140080,
+    "default/mining-source2-total": 135837258,
+    "default/mining-source2-equal": 134607257,
+    "default/mining-source4-total": 128278075,
+    "default/mining-source4-equal": 132253670,
+    "default/mining-source8-total": 124184295,
+    "default/mining-source8-equal": 125509139,
+    "default/mining-source16-total": 120270034,
+    "default/mining-source16-equal": 121803894,
+    "default/mining-host-total": 131859257,
+    "default/mining-host-equal": 131146106,
+    "default/mining-type4-total": 133724208,
+    "default/mining-type4-equal": 133392814,
+    "default/mining-type16-total": 131579333,
+    "default/mining-type16-equal": 130953790,
+    "cover-tuned/uniform": 137484162,
+    "fastcover-tuned/recent": 139932768,
+    "none": 644885943
+   },
+   "strongest": "tuned/mining-source16-total",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s1",
+      "row": 4,
+      "record_sha256": "bbaecc63861fd2a884e1e6461d2d309ef4e07d17be05117109f61782101216cd",
+      "validation_bytes": 36771060,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s2",
+      "row": 4,
+      "record_sha256": "35ffc8061d8115fbbe3eb761e2929283800aac021364cc0aed4ed13b8ffc9ba7",
+      "validation_bytes": 37203723,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-v3-ait-russellmitchell-s3",
+      "row": 4,
+      "record_sha256": "dcf7bd32af115b53779cb340716941263f389c6179debe03c1472fae41c2d707",
+      "validation_bytes": 36780982,
+      "budget": 524288
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-512k-s1",
+      "row": 7,
+      "record_sha256": "49d287b0fdd92274b3a957bd04c24130b75033e92d5df61bc3f2d92d1f87c65a",
+      "validation_bytes": 38901289,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-512k-s2",
+      "row": 7,
+      "record_sha256": "c295d36d67c2f3133090c55d3a483be2d6704af38f2a26701715ad2d7a963ed3",
+      "validation_bytes": 38846905,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-512k-s3",
+      "row": 7,
+      "record_sha256": "328c792928400a200d3cefecf12d074583671aa2e3ff4691ca9d87949b8b2436",
+      "validation_bytes": 38736783,
+      "budget": 524288
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-ait-russellmitchell-cover-tuned-uniform-s1",
+      "row": 3,
+      "record_sha256": "5285ffad717aac627108e91035a0e8c7512d2141d71dabde0261a35a149ecd1f",
+      "validation_bytes": 46038824,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-03-y1r5-ait-russellmitchell-cover-tuned-uniform-s2",
+      "row": 4,
+      "record_sha256": "b2c83dae4c0b513a58b6d35503b0404198fca5376f7d5fb9f0294b2c9d5f6768",
+      "validation_bytes": 46141067,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-03-y1r5-ait-russellmitchell-cover-tuned-uniform-s3",
+      "row": 4,
+      "record_sha256": "6610a4faf2d2fba87c2b2f89c71742bec4f6fd0e0c79f7331407db6d30e50db6",
+      "validation_bytes": 45304271,
+      "budget": 524288
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-512k-s1",
+      "row": 0,
+      "record_sha256": "49d287b0fdd92274b3a957bd04c24130b75033e92d5df61bc3f2d92d1f87c65a",
+      "validation_bytes": 46570908,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-512k-s2",
+      "row": 0,
+      "record_sha256": "c295d36d67c2f3133090c55d3a483be2d6704af38f2a26701715ad2d7a963ed3",
+      "validation_bytes": 45276981,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-26-curve-ait-russellmitchell-512k-s3",
+      "row": 0,
+      "record_sha256": "328c792928400a200d3cefecf12d074583671aa2e3ff4691ca9d87949b8b2436",
+      "validation_bytes": 46923817,
+      "budget": 524288
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "loghub-bgl",
+   "kib": 32,
+   "validation_totals": {
+    "tuned/mining-source1-total": 78784560,
+    "tuned/mining-source2-total": 79729720,
+    "tuned/mining-source2-equal": 78832388,
+    "tuned/mining-source4-total": 80526951,
+    "tuned/mining-source4-equal": 80699837,
+    "tuned/mining-source8-total": 79159319,
+    "tuned/mining-source8-equal": 77648362,
+    "tuned/mining-source16-total": 79787044,
+    "tuned/mining-source16-equal": 81179968,
+    "default/mining-source1-total": 80599630,
+    "default/mining-source2-total": 82602603,
+    "default/mining-source2-equal": 80434589,
+    "default/mining-source4-total": 79459778,
+    "default/mining-source4-equal": 80625135,
+    "default/mining-source8-total": 80442199,
+    "default/mining-source8-equal": 82342942,
+    "default/mining-source16-total": 79322631,
+    "default/mining-source16-equal": 82450799,
+    "cover-tuned/uniform": 78332109,
+    "fastcover-tuned/recent": 84037269,
+    "none": 162391311
+   },
+   "strongest": "tuned/mining-source8-equal",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s1",
+      "row": 0,
+      "record_sha256": "94cbb1c1ec367b311187f7ade1342e5d4c9bf424ea448a3fac4ce81f5eb8326c",
+      "validation_bytes": 26949876,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s2",
+      "row": 0,
+      "record_sha256": "02224870c9d50cb9775e61764d45b02d964d9642fed7807ebd8c19c7fe354825",
+      "validation_bytes": 26202286,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s3",
+      "row": 0,
+      "record_sha256": "aa591f2c75b2300e67f5de66f305c824e8f11d36cb6228f6826fedaf6764d423",
+      "validation_bytes": 25405798,
+      "budget": 32768
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-loghub-bgl-32k-s1",
+      "row": 6,
+      "record_sha256": "066421dff61e77b0d52e8121fd0759ee7718b6ba3562e4c611c8770e62972669",
+      "validation_bytes": 25911236,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-32k-s2",
+      "row": 6,
+      "record_sha256": "038e883ecd42403a69381b37e625c873a54d5496ae891a3c3cc7e6191df08929",
+      "validation_bytes": 25930037,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-32k-s3",
+      "row": 6,
+      "record_sha256": "0ba54817cb78bfc9a770dc08df2b8fc2dba46e2c987972e5209c821d1436eb80",
+      "validation_bytes": 25807089,
+      "budget": 32768
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-11-24-headroom-loghub-bgl-volume-100x",
+      "row": 1,
+      "record_sha256": "9d13e5d12b68254b47ae54589c1f13c57c8086d496eb03b7677a252dadad9748",
+      "validation_bytes": 26414732,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-03-y1r5-loghub-bgl-cover-tuned-uniform-s2",
+      "row": 0,
+      "record_sha256": "ee4319381a04d95be6d0cf60d3cdd8b7b95b14b2bffcd91617781d3c781ba92b",
+      "validation_bytes": 25707970,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-03-y1r5-loghub-bgl-cover-tuned-uniform-s3",
+      "row": 0,
+      "record_sha256": "b6681fab79f0605ae22faeaadb15bf3226fd341f6623c20c020eadd10439868f",
+      "validation_bytes": 26209407,
+      "budget": 32768
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-loghub-bgl-32k-s1",
+      "row": 0,
+      "record_sha256": "066421dff61e77b0d52e8121fd0759ee7718b6ba3562e4c611c8770e62972669",
+      "validation_bytes": 26063196,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-32k-s2",
+      "row": 0,
+      "record_sha256": "038e883ecd42403a69381b37e625c873a54d5496ae891a3c3cc7e6191df08929",
+      "validation_bytes": 26098173,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-32k-s3",
+      "row": 0,
+      "record_sha256": "0ba54817cb78bfc9a770dc08df2b8fc2dba46e2c987972e5209c821d1436eb80",
+      "validation_bytes": 26623191,
+      "budget": 32768
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "loghub-bgl",
+   "kib": 64,
+   "validation_totals": {
+    "tuned/mining-source1-total": 80105899,
+    "tuned/mining-source2-total": 79020682,
+    "tuned/mining-source2-equal": 79483076,
+    "tuned/mining-source4-total": 79455084,
+    "tuned/mining-source4-equal": 77702504,
+    "tuned/mining-source8-total": 80152588,
+    "tuned/mining-source8-equal": 78658101,
+    "tuned/mining-source16-total": 79705364,
+    "tuned/mining-source16-equal": 80020462,
+    "default/mining-source1-total": 81070903,
+    "default/mining-source2-total": 80691330,
+    "default/mining-source2-equal": 79208271,
+    "default/mining-source4-total": 81297580,
+    "default/mining-source4-equal": 79923851,
+    "default/mining-source8-total": 80956828,
+    "default/mining-source8-equal": 79516371,
+    "default/mining-source16-total": 82342722,
+    "default/mining-source16-equal": 83093150,
+    "cover-tuned/uniform": 80144461,
+    "fastcover-tuned/recent": 84633747,
+    "none": 162391311
+   },
+   "strongest": "tuned/mining-source4-equal",
+   "builtin": "tuned/mining-source1-total",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s1",
+      "row": 1,
+      "record_sha256": "94cbb1c1ec367b311187f7ade1342e5d4c9bf424ea448a3fac4ce81f5eb8326c",
+      "validation_bytes": 26949876,
+      "budget": 65536
+     },
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s2",
+      "row": 1,
+      "record_sha256": "02224870c9d50cb9775e61764d45b02d964d9642fed7807ebd8c19c7fe354825",
+      "validation_bytes": 26202286,
+      "budget": 65536
+     },
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s3",
+      "row": 1,
+      "record_sha256": "aa591f2c75b2300e67f5de66f305c824e8f11d36cb6228f6826fedaf6764d423",
+      "validation_bytes": 25405798,
+      "budget": 65536
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-loghub-bgl-64k-s1",
+      "row": 4,
+      "record_sha256": "2cafeddbb05a0b3b00dcb9028b141ebda43030def2441951fed6ab20a7a689c3",
+      "validation_bytes": 25820404,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-64k-s2",
+      "row": 4,
+      "record_sha256": "7fdd8995013b0bc61f4b348d3832f92ef4e30bacb84fe249c4b6f19084a5915f",
+      "validation_bytes": 26526991,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-64k-s3",
+      "row": 4,
+      "record_sha256": "4eec651bdd54300331faa6680cb82a0610569fcd08d78c268fbe0a382e294ece",
+      "validation_bytes": 25355109,
+      "budget": 65536
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-11-30-curve-loghub-bgl-64k-s1",
+      "row": 0,
+      "record_sha256": "2cafeddbb05a0b3b00dcb9028b141ebda43030def2441951fed6ab20a7a689c3",
+      "validation_bytes": 26494676,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-64k-s2",
+      "row": 0,
+      "record_sha256": "7fdd8995013b0bc61f4b348d3832f92ef4e30bacb84fe249c4b6f19084a5915f",
+      "validation_bytes": 27013926,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-64k-s3",
+      "row": 0,
+      "record_sha256": "4eec651bdd54300331faa6680cb82a0610569fcd08d78c268fbe0a382e294ece",
+      "validation_bytes": 26597297,
+      "budget": 65536
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-loghub-bgl-64k-s1",
+      "row": 0,
+      "record_sha256": "2cafeddbb05a0b3b00dcb9028b141ebda43030def2441951fed6ab20a7a689c3",
+      "validation_bytes": 26494676,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-64k-s2",
+      "row": 0,
+      "record_sha256": "7fdd8995013b0bc61f4b348d3832f92ef4e30bacb84fe249c4b6f19084a5915f",
+      "validation_bytes": 27013926,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-64k-s3",
+      "row": 0,
+      "record_sha256": "4eec651bdd54300331faa6680cb82a0610569fcd08d78c268fbe0a382e294ece",
+      "validation_bytes": 26597297,
+      "budget": 65536
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "loghub-bgl",
+   "kib": 128,
+   "validation_totals": {
+    "tuned/mining-source1-total": 83544683,
+    "tuned/mining-source2-total": 80674423,
+    "tuned/mining-source2-equal": 79966133,
+    "tuned/mining-source4-total": 80605959,
+    "tuned/mining-source4-equal": 79279152,
+    "tuned/mining-source8-total": 81444926,
+    "tuned/mining-source8-equal": 80684957,
+    "tuned/mining-source16-total": 80052726,
+    "tuned/mining-source16-equal": 80743904,
+    "default/mining-source1-total": 86181350,
+    "default/mining-source2-total": 81179327,
+    "default/mining-source2-equal": 81598634,
+    "default/mining-source4-total": 83150399,
+    "default/mining-source4-equal": 80915892,
+    "default/mining-source8-total": 81277025,
+    "default/mining-source8-equal": 79267775,
+    "default/mining-source16-total": 82493702,
+    "default/mining-source16-equal": 80625609,
+    "cover-tuned/uniform": 85077012,
+    "fastcover-tuned/recent": 87380637,
+    "none": 162391311
+   },
+   "strongest": "default/mining-source8-equal",
+   "builtin": "tuned/mining-source1-total",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s1",
+      "row": 2,
+      "record_sha256": "94cbb1c1ec367b311187f7ade1342e5d4c9bf424ea448a3fac4ce81f5eb8326c",
+      "validation_bytes": 26949876,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s2",
+      "row": 2,
+      "record_sha256": "02224870c9d50cb9775e61764d45b02d964d9642fed7807ebd8c19c7fe354825",
+      "validation_bytes": 26202286,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s3",
+      "row": 2,
+      "record_sha256": "aa591f2c75b2300e67f5de66f305c824e8f11d36cb6228f6826fedaf6764d423",
+      "validation_bytes": 25405798,
+      "budget": 131072
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-12-01-default-loghub-bgl-128k-s1",
+      "row": 6,
+      "record_sha256": "f6ec1a77fca48e6f75e7569411c518309fad0a5912ac96dad57ee3d4951c2d57",
+      "validation_bytes": 26630875,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-01-default-loghub-bgl-128k-s2",
+      "row": 6,
+      "record_sha256": "b2fea9d300118262bfe6223d58a61ab27d5e53a82a5acc8bbf7040c79f3d85da",
+      "validation_bytes": 25940004,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-01-default-loghub-bgl-128k-s3",
+      "row": 6,
+      "record_sha256": "42dd2a9705cec57810852d4ebebb45f75a119e13bb1c99aff3de813221f141f4",
+      "validation_bytes": 26696896,
+      "budget": 131072
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-11-30-curve-loghub-bgl-128k-s1",
+      "row": 0,
+      "record_sha256": "2f234d248f62cd4222d93c5f0da408a784272be6c39a739439e9a3eca99b7f33",
+      "validation_bytes": 27202106,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-128k-s2",
+      "row": 0,
+      "record_sha256": "10c51b1a1935bd079619eb40f29f4ea2a3d1dfcdc296a4cf99a6ad936bee52d2",
+      "validation_bytes": 28075579,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-128k-s3",
+      "row": 0,
+      "record_sha256": "710d9f1beb29e0fe291bbefc0dde4539b1fdd6f3fe3545ab3889e2a98f5d4734",
+      "validation_bytes": 28266998,
+      "budget": 131072
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-loghub-bgl-128k-s1",
+      "row": 0,
+      "record_sha256": "2f234d248f62cd4222d93c5f0da408a784272be6c39a739439e9a3eca99b7f33",
+      "validation_bytes": 27202106,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-128k-s2",
+      "row": 0,
+      "record_sha256": "10c51b1a1935bd079619eb40f29f4ea2a3d1dfcdc296a4cf99a6ad936bee52d2",
+      "validation_bytes": 28075579,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-128k-s3",
+      "row": 0,
+      "record_sha256": "710d9f1beb29e0fe291bbefc0dde4539b1fdd6f3fe3545ab3889e2a98f5d4734",
+      "validation_bytes": 28266998,
+      "budget": 131072
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "loghub-bgl",
+   "kib": 256,
+   "validation_totals": {
+    "tuned/mining-source1-total": 80012540,
+    "tuned/mining-source2-total": 85404254,
+    "tuned/mining-source2-equal": 83229684,
+    "tuned/mining-source4-total": 86567480,
+    "tuned/mining-source4-equal": 80013204,
+    "tuned/mining-source8-total": 85917508,
+    "tuned/mining-source8-equal": 77980630,
+    "tuned/mining-source16-total": 85327613,
+    "tuned/mining-source16-equal": 79357598,
+    "default/mining-source1-total": 81527990,
+    "default/mining-source2-total": 86880447,
+    "default/mining-source2-equal": 82979535,
+    "default/mining-source4-total": 86490271,
+    "default/mining-source4-equal": 80030225,
+    "default/mining-source8-total": 85414503,
+    "default/mining-source8-equal": 79296389,
+    "default/mining-source16-total": 85110966,
+    "default/mining-source16-equal": 79324356,
+    "cover-tuned/uniform": 81955977,
+    "fastcover-tuned/recent": 86308101,
+    "none": 162391311
+   },
+   "strongest": "tuned/mining-source8-equal",
+   "builtin": "tuned/mining-source1-total",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s1",
+      "row": 3,
+      "record_sha256": "94cbb1c1ec367b311187f7ade1342e5d4c9bf424ea448a3fac4ce81f5eb8326c",
+      "validation_bytes": 26949876,
+      "budget": 262144
+     },
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s2",
+      "row": 3,
+      "record_sha256": "02224870c9d50cb9775e61764d45b02d964d9642fed7807ebd8c19c7fe354825",
+      "validation_bytes": 26202286,
+      "budget": 262144
+     },
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s3",
+      "row": 3,
+      "record_sha256": "aa591f2c75b2300e67f5de66f305c824e8f11d36cb6228f6826fedaf6764d423",
+      "validation_bytes": 25405798,
+      "budget": 262144
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-loghub-bgl-256k-s1",
+      "row": 6,
+      "record_sha256": "c46490199b4ed060fa2cec91931de4413498bd06329ee05599acc288af1e5fca",
+      "validation_bytes": 25861582,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-256k-s2",
+      "row": 6,
+      "record_sha256": "a52e1aceebf0d081e0da11c660e97d3196bd63caf30d545ecc4c9140435b37ce",
+      "validation_bytes": 26077918,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-256k-s3",
+      "row": 6,
+      "record_sha256": "60a080dbfbcdb6c85ffcfd45cee56075cd7528e3716275bf9ef8b1a0a5ece16b",
+      "validation_bytes": 26041130,
+      "budget": 262144
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-11-30-curve-loghub-bgl-256k-s1",
+      "row": 0,
+      "record_sha256": "c46490199b4ed060fa2cec91931de4413498bd06329ee05599acc288af1e5fca",
+      "validation_bytes": 26451242,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-256k-s2",
+      "row": 0,
+      "record_sha256": "a52e1aceebf0d081e0da11c660e97d3196bd63caf30d545ecc4c9140435b37ce",
+      "validation_bytes": 26815814,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-256k-s3",
+      "row": 0,
+      "record_sha256": "60a080dbfbcdb6c85ffcfd45cee56075cd7528e3716275bf9ef8b1a0a5ece16b",
+      "validation_bytes": 26745484,
+      "budget": 262144
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-loghub-bgl-256k-s1",
+      "row": 0,
+      "record_sha256": "c46490199b4ed060fa2cec91931de4413498bd06329ee05599acc288af1e5fca",
+      "validation_bytes": 26451242,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-256k-s2",
+      "row": 0,
+      "record_sha256": "a52e1aceebf0d081e0da11c660e97d3196bd63caf30d545ecc4c9140435b37ce",
+      "validation_bytes": 26815814,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-256k-s3",
+      "row": 0,
+      "record_sha256": "60a080dbfbcdb6c85ffcfd45cee56075cd7528e3716275bf9ef8b1a0a5ece16b",
+      "validation_bytes": 26745484,
+      "budget": 262144
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "loghub-bgl",
+   "kib": 512,
+   "validation_totals": {
+    "tuned/mining-source1-total": 84725477,
+    "tuned/mining-source2-total": 82447837,
+    "tuned/mining-source2-equal": 81084839,
+    "tuned/mining-source4-total": 81935076,
+    "tuned/mining-source4-equal": 84704752,
+    "tuned/mining-source8-total": 82485415,
+    "tuned/mining-source8-equal": 80067489,
+    "tuned/mining-source16-total": 81791797,
+    "tuned/mining-source16-equal": 79149900,
+    "default/mining-source1-total": 84659151,
+    "default/mining-source2-total": 82167471,
+    "default/mining-source2-equal": 82698836,
+    "default/mining-source4-total": 83444351,
+    "default/mining-source4-equal": 85733723,
+    "default/mining-source8-total": 85663617,
+    "default/mining-source8-equal": 80848326,
+    "default/mining-source16-total": 82184744,
+    "default/mining-source16-equal": 80217676,
+    "cover-tuned/uniform": 82422929,
+    "fastcover-tuned/recent": 84558756,
+    "none": 162391311
+   },
+   "strongest": "tuned/mining-source16-equal",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s1",
+      "row": 4,
+      "record_sha256": "94cbb1c1ec367b311187f7ade1342e5d4c9bf424ea448a3fac4ce81f5eb8326c",
+      "validation_bytes": 26949876,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s2",
+      "row": 4,
+      "record_sha256": "02224870c9d50cb9775e61764d45b02d964d9642fed7807ebd8c19c7fe354825",
+      "validation_bytes": 26202286,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-01-v3g-loghub-bgl-s3",
+      "row": 4,
+      "record_sha256": "aa591f2c75b2300e67f5de66f305c824e8f11d36cb6228f6826fedaf6764d423",
+      "validation_bytes": 25405798,
+      "budget": 524288
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-loghub-bgl-512k-s1",
+      "row": 8,
+      "record_sha256": "4cd6dda6d86b1ea8c12b27e9d78871ea3b27901e767f898dbde00cfa38bdfa31",
+      "validation_bytes": 26011167,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-512k-s2",
+      "row": 8,
+      "record_sha256": "44e48f2de60ff686f19e60626e34ea89c70bb60dce84c32618d103384eb46463",
+      "validation_bytes": 26573377,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-512k-s3",
+      "row": 8,
+      "record_sha256": "f5cf5a8c97477029727d8b26698553be7b403566ddb410439b1f05d231389597",
+      "validation_bytes": 26565356,
+      "budget": 524288
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-loghub-bgl-cover-tuned-uniform-s1",
+      "row": 3,
+      "record_sha256": "e727e312db0280a80cb884576f5cc0d8add3dd9d38a583e03b6ba31e8fc96e9a",
+      "validation_bytes": 28202054,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-03-y1r5-loghub-bgl-cover-tuned-uniform-s2",
+      "row": 4,
+      "record_sha256": "ee4319381a04d95be6d0cf60d3cdd8b7b95b14b2bffcd91617781d3c781ba92b",
+      "validation_bytes": 27085936,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-03-y1r5-loghub-bgl-cover-tuned-uniform-s3",
+      "row": 4,
+      "record_sha256": "b6681fab79f0605ae22faeaadb15bf3226fd341f6623c20c020eadd10439868f",
+      "validation_bytes": 27134939,
+      "budget": 524288
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-loghub-bgl-512k-s1",
+      "row": 0,
+      "record_sha256": "4cd6dda6d86b1ea8c12b27e9d78871ea3b27901e767f898dbde00cfa38bdfa31",
+      "validation_bytes": 28583960,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-512k-s2",
+      "row": 0,
+      "record_sha256": "44e48f2de60ff686f19e60626e34ea89c70bb60dce84c32618d103384eb46463",
+      "validation_bytes": 28504530,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-loghub-bgl-512k-s3",
+      "row": 0,
+      "record_sha256": "f5cf5a8c97477029727d8b26698553be7b403566ddb410439b1f05d231389597",
+      "validation_bytes": 27636987,
+      "budget": 524288
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "mix-loghub",
+   "kib": 32,
+   "validation_totals": {
+    "tuned/mining-source1-total": 33711982,
+    "tuned/mining-source4-total": 33408476,
+    "tuned/mining-source4-equal": 35118326,
+    "tuned/mining-source16-total": 33037982,
+    "tuned/mining-source16-equal": 37365076,
+    "tuned/mining-host-total": 32705288,
+    "tuned/mining-host-equal": 33210840,
+    "default/mining-source1-total": 36522573,
+    "default/mining-source4-total": 35973673,
+    "default/mining-source4-equal": 37982003,
+    "default/mining-source16-total": 36032582,
+    "default/mining-source16-equal": 39916647,
+    "default/mining-host-total": 35619246,
+    "default/mining-host-equal": 36293590,
+    "cover-tuned/uniform": 33819874,
+    "fastcover-tuned/recent": 34107393,
+    "none": 70755834
+   },
+   "strongest": "tuned/mining-host-total",
+   "builtin": "tuned/mining-source1-total",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-mix-loghub-s1",
+      "row": 0,
+      "record_sha256": "d85a7340137b7c41a322571f46410a7a2355f22406d73eec5ac60f954ff307d3",
+      "validation_bytes": 10682601,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-v3-mix-loghub-s2",
+      "row": 0,
+      "record_sha256": "e66f0fee3bb07ccca87282eefe9059b8f7eaae1b8bb8e9e9ffd5fa714bc9a0f8",
+      "validation_bytes": 10718586,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-v3-mix-loghub-s3",
+      "row": 0,
+      "record_sha256": "276248a6713dfb17a061f4843d948cc0c6f422d00b9a8666c817b108236b20ae",
+      "validation_bytes": 10635019,
+      "budget": 32768
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-mix-loghub-32k-s1",
+      "row": 5,
+      "record_sha256": "5814e2f091316c314c734ba47575aafecb55b4ab0ee9f6a545167ae1e1df94f4",
+      "validation_bytes": 10903494,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-32k-s2",
+      "row": 5,
+      "record_sha256": "03f3b241fcd1ae757a104f3abb64c241dcfed778f254922db7168df3e7cec2d0",
+      "validation_bytes": 10833528,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-32k-s3",
+      "row": 5,
+      "record_sha256": "ec38169d0c7aec02c7db28c6a2cbaa0aee070f14f334bdb3090069ba39ff0c7a",
+      "validation_bytes": 10968266,
+      "budget": 32768
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-11-30-curve-mix-loghub-32k-s1",
+      "row": 0,
+      "record_sha256": "5814e2f091316c314c734ba47575aafecb55b4ab0ee9f6a545167ae1e1df94f4",
+      "validation_bytes": 11107939,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-32k-s2",
+      "row": 0,
+      "record_sha256": "03f3b241fcd1ae757a104f3abb64c241dcfed778f254922db7168df3e7cec2d0",
+      "validation_bytes": 11218259,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-32k-s3",
+      "row": 0,
+      "record_sha256": "ec38169d0c7aec02c7db28c6a2cbaa0aee070f14f334bdb3090069ba39ff0c7a",
+      "validation_bytes": 11385784,
+      "budget": 32768
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-mix-loghub-32k-s1",
+      "row": 0,
+      "record_sha256": "5814e2f091316c314c734ba47575aafecb55b4ab0ee9f6a545167ae1e1df94f4",
+      "validation_bytes": 11107939,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-32k-s2",
+      "row": 0,
+      "record_sha256": "03f3b241fcd1ae757a104f3abb64c241dcfed778f254922db7168df3e7cec2d0",
+      "validation_bytes": 11218259,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-32k-s3",
+      "row": 0,
+      "record_sha256": "ec38169d0c7aec02c7db28c6a2cbaa0aee070f14f334bdb3090069ba39ff0c7a",
+      "validation_bytes": 11385784,
+      "budget": 32768
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "mix-loghub",
+   "kib": 64,
+   "validation_totals": {
+    "tuned/mining-source1-total": 32494561,
+    "tuned/mining-source4-total": 31735664,
+    "tuned/mining-source4-equal": 33186825,
+    "tuned/mining-source16-total": 31131221,
+    "tuned/mining-source16-equal": 35130305,
+    "tuned/mining-host-total": 30727705,
+    "tuned/mining-host-equal": 31395197,
+    "default/mining-source1-total": 34198819,
+    "default/mining-source4-total": 34367346,
+    "default/mining-source4-equal": 36169470,
+    "default/mining-source16-total": 33568053,
+    "default/mining-source16-equal": 37974989,
+    "default/mining-host-total": 33443410,
+    "default/mining-host-equal": 33996611,
+    "cover-tuned/uniform": 32021980,
+    "fastcover-tuned/recent": 32330385,
+    "none": 70755834
+   },
+   "strongest": "tuned/mining-host-total",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-mix-loghub-s1",
+      "row": 1,
+      "record_sha256": "d85a7340137b7c41a322571f46410a7a2355f22406d73eec5ac60f954ff307d3",
+      "validation_bytes": 10223748,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-v3-mix-loghub-s2",
+      "row": 1,
+      "record_sha256": "e66f0fee3bb07ccca87282eefe9059b8f7eaae1b8bb8e9e9ffd5fa714bc9a0f8",
+      "validation_bytes": 10139121,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-v3-mix-loghub-s3",
+      "row": 1,
+      "record_sha256": "276248a6713dfb17a061f4843d948cc0c6f422d00b9a8666c817b108236b20ae",
+      "validation_bytes": 10112768,
+      "budget": 65536
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-mix-loghub-64k-s1",
+      "row": 5,
+      "record_sha256": "9a7583975d41d62ffac92a06d0703b75b29f55a7cbb143883ef93e7f1872911f",
+      "validation_bytes": 10293866,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-64k-s2",
+      "row": 5,
+      "record_sha256": "254ab3ac0769f4007bb57f477c72ba8b08fea7538d2a7ead4b8163e79c1238ee",
+      "validation_bytes": 10228836,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-64k-s3",
+      "row": 5,
+      "record_sha256": "2328f1d93548da355e456573e2cae5cd04558690d063c6d155b3efe0a4d19a4b",
+      "validation_bytes": 10205003,
+      "budget": 65536
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-mix-loghub-cover-tuned-uniform-s1",
+      "row": 0,
+      "record_sha256": "ec846914a5f7ebc8748cafe6af2f0d47e0e3e86f053bc6123d13898e042fd4db",
+      "validation_bytes": 10705740,
+      "budget": 65536
+     },
+     {
+      "run": "2026-12-03-y1r5-mix-loghub-cover-tuned-uniform-s2",
+      "row": 1,
+      "record_sha256": "f382068ee3738811ca58840de8a32d9056951b99c757f7df9ea0525bdda5d769",
+      "validation_bytes": 10655037,
+      "budget": 65536
+     },
+     {
+      "run": "2026-12-03-y1r5-mix-loghub-cover-tuned-uniform-s3",
+      "row": 1,
+      "record_sha256": "f519e8273177ea2d8fad5bf0f7280ffa153a8608acac5a1b6fd65479598acb96",
+      "validation_bytes": 10661203,
+      "budget": 65536
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-mix-loghub-64k-s1",
+      "row": 0,
+      "record_sha256": "9a7583975d41d62ffac92a06d0703b75b29f55a7cbb143883ef93e7f1872911f",
+      "validation_bytes": 10864798,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-64k-s2",
+      "row": 0,
+      "record_sha256": "254ab3ac0769f4007bb57f477c72ba8b08fea7538d2a7ead4b8163e79c1238ee",
+      "validation_bytes": 10878362,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-64k-s3",
+      "row": 0,
+      "record_sha256": "2328f1d93548da355e456573e2cae5cd04558690d063c6d155b3efe0a4d19a4b",
+      "validation_bytes": 10751401,
+      "budget": 65536
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "mix-loghub",
+   "kib": 128,
+   "validation_totals": {
+    "tuned/mining-source1-total": 32046480,
+    "tuned/mining-source4-total": 30643259,
+    "tuned/mining-source4-equal": 31767575,
+    "tuned/mining-source16-total": 30048849,
+    "tuned/mining-source16-equal": 33024108,
+    "tuned/mining-host-total": 29666016,
+    "tuned/mining-host-equal": 30042527,
+    "default/mining-source1-total": 33983768,
+    "default/mining-source4-total": 32369401,
+    "default/mining-source4-equal": 34237028,
+    "default/mining-source16-total": 32148020,
+    "default/mining-source16-equal": 36002577,
+    "default/mining-host-total": 31878745,
+    "default/mining-host-equal": 32382570,
+    "cover-tuned/uniform": 31955701,
+    "fastcover-tuned/recent": 32079831,
+    "none": 70755834
+   },
+   "strongest": "tuned/mining-host-total",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-mix-loghub-s1",
+      "row": 2,
+      "record_sha256": "d85a7340137b7c41a322571f46410a7a2355f22406d73eec5ac60f954ff307d3",
+      "validation_bytes": 9737421,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-v3-mix-loghub-s2",
+      "row": 2,
+      "record_sha256": "e66f0fee3bb07ccca87282eefe9059b8f7eaae1b8bb8e9e9ffd5fa714bc9a0f8",
+      "validation_bytes": 9833113,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-v3-mix-loghub-s3",
+      "row": 2,
+      "record_sha256": "276248a6713dfb17a061f4843d948cc0c6f422d00b9a8666c817b108236b20ae",
+      "validation_bytes": 9760915,
+      "budget": 131072
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-mix-loghub-128k-s1",
+      "row": 5,
+      "record_sha256": "4fea09135186de112f454339cdbb02049d6a28d7d79db88bd07610587a7ad56e",
+      "validation_bytes": 9908824,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-128k-s2",
+      "row": 5,
+      "record_sha256": "a2216df6bda3ff5ec4a8bc2f75d7653b6b211c25ab265238e0addd1198d4aa9b",
+      "validation_bytes": 9870978,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-128k-s3",
+      "row": 5,
+      "record_sha256": "0e549be80de0e472e83e59823b616d0a1c7b5bc229504525599ee9a21dafb1ac",
+      "validation_bytes": 9886214,
+      "budget": 131072
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-mix-loghub-cover-tuned-uniform-s1",
+      "row": 1,
+      "record_sha256": "ec846914a5f7ebc8748cafe6af2f0d47e0e3e86f053bc6123d13898e042fd4db",
+      "validation_bytes": 10672413,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-03-y1r5-mix-loghub-cover-tuned-uniform-s2",
+      "row": 2,
+      "record_sha256": "f382068ee3738811ca58840de8a32d9056951b99c757f7df9ea0525bdda5d769",
+      "validation_bytes": 10652034,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-03-y1r5-mix-loghub-cover-tuned-uniform-s3",
+      "row": 2,
+      "record_sha256": "f519e8273177ea2d8fad5bf0f7280ffa153a8608acac5a1b6fd65479598acb96",
+      "validation_bytes": 10631254,
+      "budget": 131072
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-mix-loghub-128k-s1",
+      "row": 0,
+      "record_sha256": "4fea09135186de112f454339cdbb02049d6a28d7d79db88bd07610587a7ad56e",
+      "validation_bytes": 10672916,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-128k-s2",
+      "row": 0,
+      "record_sha256": "a2216df6bda3ff5ec4a8bc2f75d7653b6b211c25ab265238e0addd1198d4aa9b",
+      "validation_bytes": 10714861,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-128k-s3",
+      "row": 0,
+      "record_sha256": "0e549be80de0e472e83e59823b616d0a1c7b5bc229504525599ee9a21dafb1ac",
+      "validation_bytes": 10658703,
+      "budget": 131072
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "mix-loghub",
+   "kib": 256,
+   "validation_totals": {
+    "tuned/mining-source1-total": 30746783,
+    "tuned/mining-source4-total": 30839241,
+    "tuned/mining-source4-equal": 30745301,
+    "tuned/mining-source16-total": 29443450,
+    "tuned/mining-source16-equal": 31533155,
+    "tuned/mining-host-total": 29061996,
+    "tuned/mining-host-equal": 28994551,
+    "default/mining-source1-total": 32368254,
+    "default/mining-source4-total": 32355723,
+    "default/mining-source4-equal": 32925430,
+    "default/mining-source16-total": 31340372,
+    "default/mining-source16-equal": 34021656,
+    "default/mining-host-total": 30798129,
+    "default/mining-host-equal": 31150717,
+    "cover-tuned/uniform": 30479443,
+    "fastcover-tuned/recent": 30778950,
+    "none": 70755834
+   },
+   "strongest": "tuned/mining-host-equal",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-mix-loghub-s1",
+      "row": 3,
+      "record_sha256": "d85a7340137b7c41a322571f46410a7a2355f22406d73eec5ac60f954ff307d3",
+      "validation_bytes": 9606260,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-v3-mix-loghub-s2",
+      "row": 3,
+      "record_sha256": "e66f0fee3bb07ccca87282eefe9059b8f7eaae1b8bb8e9e9ffd5fa714bc9a0f8",
+      "validation_bytes": 9528344,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-v3-mix-loghub-s3",
+      "row": 3,
+      "record_sha256": "276248a6713dfb17a061f4843d948cc0c6f422d00b9a8666c817b108236b20ae",
+      "validation_bytes": 9523086,
+      "budget": 262144
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-mix-loghub-256k-s1",
+      "row": 6,
+      "record_sha256": "ec4e621407e02863ade239a48dde9d0c8470faafaff4ed2a7b236694aae2922e",
+      "validation_bytes": 9639547,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-256k-s2",
+      "row": 6,
+      "record_sha256": "325e9e95ce51529633701c7256bfb82d6db7aec95ed82d7f162a82894df987ca",
+      "validation_bytes": 9646697,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-256k-s3",
+      "row": 6,
+      "record_sha256": "77a38bc78e972f337dd39d7b26a8e4b3f4d46f718a05b8a913bd61e8065fe2a2",
+      "validation_bytes": 9708307,
+      "budget": 262144
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-mix-loghub-cover-tuned-uniform-s1",
+      "row": 2,
+      "record_sha256": "ec846914a5f7ebc8748cafe6af2f0d47e0e3e86f053bc6123d13898e042fd4db",
+      "validation_bytes": 10148278,
+      "budget": 262144
+     },
+     {
+      "run": "2026-12-03-y1r5-mix-loghub-cover-tuned-uniform-s2",
+      "row": 3,
+      "record_sha256": "f382068ee3738811ca58840de8a32d9056951b99c757f7df9ea0525bdda5d769",
+      "validation_bytes": 10156110,
+      "budget": 262144
+     },
+     {
+      "run": "2026-12-03-y1r5-mix-loghub-cover-tuned-uniform-s3",
+      "row": 3,
+      "record_sha256": "f519e8273177ea2d8fad5bf0f7280ffa153a8608acac5a1b6fd65479598acb96",
+      "validation_bytes": 10175055,
+      "budget": 262144
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-mix-loghub-256k-s1",
+      "row": 0,
+      "record_sha256": "ec4e621407e02863ade239a48dde9d0c8470faafaff4ed2a7b236694aae2922e",
+      "validation_bytes": 10284811,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-256k-s2",
+      "row": 0,
+      "record_sha256": "325e9e95ce51529633701c7256bfb82d6db7aec95ed82d7f162a82894df987ca",
+      "validation_bytes": 10204801,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-256k-s3",
+      "row": 0,
+      "record_sha256": "77a38bc78e972f337dd39d7b26a8e4b3f4d46f718a05b8a913bd61e8065fe2a2",
+      "validation_bytes": 10257171,
+      "budget": 262144
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "mix-loghub",
+   "kib": 512,
+   "validation_totals": {
+    "tuned/mining-source1-total": 30669357,
+    "tuned/mining-source4-total": 29937173,
+    "tuned/mining-source4-equal": 30861508,
+    "tuned/mining-source16-total": 29617807,
+    "tuned/mining-source16-equal": 30382858,
+    "tuned/mining-host-total": 28500334,
+    "tuned/mining-host-equal": 28528797,
+    "default/mining-source1-total": 31821210,
+    "default/mining-source4-total": 31283933,
+    "default/mining-source4-equal": 32763026,
+    "default/mining-source16-total": 31409497,
+    "default/mining-source16-equal": 32627598,
+    "default/mining-host-total": 30118103,
+    "default/mining-host-equal": 30169475,
+    "cover-tuned/uniform": 30361072,
+    "fastcover-tuned/recent": 30611157,
+    "none": 70755834
+   },
+   "strongest": "tuned/mining-host-total",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-mix-loghub-s1",
+      "row": 4,
+      "record_sha256": "d85a7340137b7c41a322571f46410a7a2355f22406d73eec5ac60f954ff307d3",
+      "validation_bytes": 9540674,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-v3-mix-loghub-s2",
+      "row": 4,
+      "record_sha256": "e66f0fee3bb07ccca87282eefe9059b8f7eaae1b8bb8e9e9ffd5fa714bc9a0f8",
+      "validation_bytes": 9433107,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-v3-mix-loghub-s3",
+      "row": 4,
+      "record_sha256": "276248a6713dfb17a061f4843d948cc0c6f422d00b9a8666c817b108236b20ae",
+      "validation_bytes": 9406227,
+      "budget": 524288
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-mix-loghub-512k-s1",
+      "row": 5,
+      "record_sha256": "57db2c7020a1ddc06551e4510efb95ebc76dae9deb41a1609ad1f11d3dc82490",
+      "validation_bytes": 9509434,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-512k-s2",
+      "row": 5,
+      "record_sha256": "8a7d191c64108364ce57111dc296273e2a59ea6e6a504476dcf07c9996dbf642",
+      "validation_bytes": 9478697,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-512k-s3",
+      "row": 5,
+      "record_sha256": "b53855fb00489ef2cdc3b31bae60bc72ed762964eb3f0985bcc85f22bfbe8900",
+      "validation_bytes": 9512203,
+      "budget": 524288
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-mix-loghub-cover-tuned-uniform-s1",
+      "row": 3,
+      "record_sha256": "ec846914a5f7ebc8748cafe6af2f0d47e0e3e86f053bc6123d13898e042fd4db",
+      "validation_bytes": 10119143,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-03-y1r5-mix-loghub-cover-tuned-uniform-s2",
+      "row": 4,
+      "record_sha256": "f382068ee3738811ca58840de8a32d9056951b99c757f7df9ea0525bdda5d769",
+      "validation_bytes": 10106315,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-03-y1r5-mix-loghub-cover-tuned-uniform-s3",
+      "row": 4,
+      "record_sha256": "f519e8273177ea2d8fad5bf0f7280ffa153a8608acac5a1b6fd65479598acb96",
+      "validation_bytes": 10135614,
+      "budget": 524288
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-mix-loghub-512k-s1",
+      "row": 0,
+      "record_sha256": "57db2c7020a1ddc06551e4510efb95ebc76dae9deb41a1609ad1f11d3dc82490",
+      "validation_bytes": 10173410,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-512k-s2",
+      "row": 0,
+      "record_sha256": "8a7d191c64108364ce57111dc296273e2a59ea6e6a504476dcf07c9996dbf642",
+      "validation_bytes": 10275285,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-mix-loghub-512k-s3",
+      "row": 0,
+      "record_sha256": "b53855fb00489ef2cdc3b31bae60bc72ed762964eb3f0985bcc85f22bfbe8900",
+      "validation_bytes": 10220662,
+      "budget": 524288
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "otel-demo-logs",
+   "kib": 32,
+   "validation_totals": {
+    "tuned/mining-source1-total": 27912157,
+    "tuned/mining-source2-total": 27222454,
+    "tuned/mining-source2-equal": 26457610,
+    "tuned/mining-source4-total": 27031640,
+    "tuned/mining-source4-equal": 27381839,
+    "tuned/mining-source8-total": 26673336,
+    "tuned/mining-source8-equal": 27644949,
+    "tuned/mining-source16-total": 27029605,
+    "tuned/mining-source16-equal": 28395281,
+    "tuned/mining-source-total": 27029605,
+    "tuned/mining-source-equal": 28395281,
+    "default/mining-source1-total": 27936913,
+    "default/mining-source2-total": 27398117,
+    "default/mining-source2-equal": 26986844,
+    "default/mining-source4-total": 27345608,
+    "default/mining-source4-equal": 27792667,
+    "default/mining-source8-total": 26948386,
+    "default/mining-source8-equal": 27380588,
+    "default/mining-source16-total": 26860183,
+    "default/mining-source16-equal": 28927257,
+    "default/mining-source-total": 26860183,
+    "default/mining-source-equal": 28927257,
+    "cover-tuned/uniform": 27529125,
+    "fastcover-tuned/recent": 27936908,
+    "none": 113009304
+   },
+   "strongest": "tuned/mining-source2-equal",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s1",
+      "row": 0,
+      "record_sha256": "63c634eac6411736114ae47d43b1817aa64c99e6e9a65a3f59b6148c85281e1c",
+      "validation_bytes": 8532913,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s2",
+      "row": 0,
+      "record_sha256": "d925aac0a74d4cf06aa03176604d191f868c153890fabca302d2371dca791081",
+      "validation_bytes": 8522874,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s3",
+      "row": 0,
+      "record_sha256": "aa1a1d6a9ac1b73644729844fa3c1953b629385752475e0b96726303bada4d92",
+      "validation_bytes": 8574096,
+      "budget": 32768
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-32k-s1",
+      "row": 2,
+      "record_sha256": "7eaf958b6fb0eb6f0cf662c0992176db157f4aeb146b5fbded79909d03e7f942",
+      "validation_bytes": 8817911,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-32k-s2",
+      "row": 2,
+      "record_sha256": "3c3593e1c6d66f63d85dd61eec76f16c0b30e39f8643380f6365e9f8133df540",
+      "validation_bytes": 8822767,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-32k-s3",
+      "row": 2,
+      "record_sha256": "b8abd93ce18a6e0b769e5cc0c6ca1234dc7aa8eaf15e9eb5695be42a9453d0a5",
+      "validation_bytes": 8816932,
+      "budget": 32768
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-11-25-headroom-otel-demo-logs-volume-100x",
+      "row": 1,
+      "record_sha256": "0dc8fb8b07a79c4f37819e8b4b869b8fc621c3330841a2aa667dae1603760a2a",
+      "validation_bytes": 9196062,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-03-y1r5-otel-demo-logs-cover-tuned-uniform-s2",
+      "row": 0,
+      "record_sha256": "f6f290b57e4b9c7995166198e92a212b8f1bd2d04f60b23075cb8f19582b111b",
+      "validation_bytes": 9235620,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-03-y1r5-otel-demo-logs-cover-tuned-uniform-s3",
+      "row": 0,
+      "record_sha256": "94d2f73dd457b6d5bb33e4207c060680ac4ff2a703949a3188f2dc4677a26a15",
+      "validation_bytes": 9097443,
+      "budget": 32768
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-32k-s1",
+      "row": 0,
+      "record_sha256": "7eaf958b6fb0eb6f0cf662c0992176db157f4aeb146b5fbded79909d03e7f942",
+      "validation_bytes": 9395221,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-32k-s2",
+      "row": 0,
+      "record_sha256": "3c3593e1c6d66f63d85dd61eec76f16c0b30e39f8643380f6365e9f8133df540",
+      "validation_bytes": 9184254,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-32k-s3",
+      "row": 0,
+      "record_sha256": "b8abd93ce18a6e0b769e5cc0c6ca1234dc7aa8eaf15e9eb5695be42a9453d0a5",
+      "validation_bytes": 9332682,
+      "budget": 32768
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "otel-demo-logs",
+   "kib": 64,
+   "validation_totals": {
+    "tuned/mining-source1-total": 26442164,
+    "tuned/mining-source2-total": 25651870,
+    "tuned/mining-source2-equal": 25597544,
+    "tuned/mining-source4-total": 25468926,
+    "tuned/mining-source4-equal": 25856424,
+    "tuned/mining-source8-total": 25004761,
+    "tuned/mining-source8-equal": 26210790,
+    "tuned/mining-source16-total": 25090868,
+    "tuned/mining-source16-equal": 27044094,
+    "tuned/mining-source-total": 25090868,
+    "tuned/mining-source-equal": 27044094,
+    "default/mining-source1-total": 26882641,
+    "default/mining-source2-total": 25882844,
+    "default/mining-source2-equal": 25795536,
+    "default/mining-source4-total": 25884357,
+    "default/mining-source4-equal": 26261236,
+    "default/mining-source8-total": 25283295,
+    "default/mining-source8-equal": 26662654,
+    "default/mining-source16-total": 25483742,
+    "default/mining-source16-equal": 27450428,
+    "default/mining-source-total": 25483742,
+    "default/mining-source-equal": 27450428,
+    "cover-tuned/uniform": 26471043,
+    "fastcover-tuned/recent": 26651874,
+    "none": 113009304
+   },
+   "strongest": "tuned/mining-source8-total",
+   "builtin": "tuned/mining-source1-total",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s1",
+      "row": 1,
+      "record_sha256": "63c634eac6411736114ae47d43b1817aa64c99e6e9a65a3f59b6148c85281e1c",
+      "validation_bytes": 8160964,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s2",
+      "row": 1,
+      "record_sha256": "d925aac0a74d4cf06aa03176604d191f868c153890fabca302d2371dca791081",
+      "validation_bytes": 8263283,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s3",
+      "row": 1,
+      "record_sha256": "aa1a1d6a9ac1b73644729844fa3c1953b629385752475e0b96726303bada4d92",
+      "validation_bytes": 8129882,
+      "budget": 65536
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-64k-s1",
+      "row": 5,
+      "record_sha256": "494fc9d73f33886a80fd47cbf693ae87f1f618099e0c0746e5298f0cd5f59b89",
+      "validation_bytes": 8266068,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-64k-s2",
+      "row": 5,
+      "record_sha256": "e203e7207d5cad0d4e775fc7a5f537713c68563bfacc31805d71d6239dd03c80",
+      "validation_bytes": 8344595,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-64k-s3",
+      "row": 5,
+      "record_sha256": "04048d58c304edcb6a2e1a68047da0d2ff4aae836fdaaf90835ec1e9c60d7d63",
+      "validation_bytes": 8394098,
+      "budget": 65536
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-64k-s1",
+      "row": 0,
+      "record_sha256": "494fc9d73f33886a80fd47cbf693ae87f1f618099e0c0746e5298f0cd5f59b89",
+      "validation_bytes": 8757980,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-64k-s2",
+      "row": 0,
+      "record_sha256": "e203e7207d5cad0d4e775fc7a5f537713c68563bfacc31805d71d6239dd03c80",
+      "validation_bytes": 8945663,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-64k-s3",
+      "row": 0,
+      "record_sha256": "04048d58c304edcb6a2e1a68047da0d2ff4aae836fdaaf90835ec1e9c60d7d63",
+      "validation_bytes": 8738521,
+      "budget": 65536
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-64k-s1",
+      "row": 0,
+      "record_sha256": "494fc9d73f33886a80fd47cbf693ae87f1f618099e0c0746e5298f0cd5f59b89",
+      "validation_bytes": 8757980,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-64k-s2",
+      "row": 0,
+      "record_sha256": "e203e7207d5cad0d4e775fc7a5f537713c68563bfacc31805d71d6239dd03c80",
+      "validation_bytes": 8945663,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-64k-s3",
+      "row": 0,
+      "record_sha256": "04048d58c304edcb6a2e1a68047da0d2ff4aae836fdaaf90835ec1e9c60d7d63",
+      "validation_bytes": 8738521,
+      "budget": 65536
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "otel-demo-logs",
+   "kib": 128,
+   "validation_totals": {
+    "tuned/mining-source1-total": 27985034,
+    "tuned/mining-source2-total": 25265176,
+    "tuned/mining-source2-equal": 25349424,
+    "tuned/mining-source4-total": 24924478,
+    "tuned/mining-source4-equal": 25199001,
+    "tuned/mining-source8-total": 24817432,
+    "tuned/mining-source8-equal": 25089418,
+    "tuned/mining-source16-total": 24735292,
+    "tuned/mining-source16-equal": 25866392,
+    "tuned/mining-source-total": 24735292,
+    "tuned/mining-source-equal": 25866392,
+    "default/mining-source1-total": 28639208,
+    "default/mining-source2-total": 25812335,
+    "default/mining-source2-equal": 25755867,
+    "default/mining-source4-total": 25583224,
+    "default/mining-source4-equal": 25347099,
+    "default/mining-source8-total": 25341259,
+    "default/mining-source8-equal": 25552059,
+    "default/mining-source16-total": 25369688,
+    "default/mining-source16-equal": 26243696,
+    "default/mining-source-total": 25369688,
+    "default/mining-source-equal": 26243696,
+    "cover-tuned/uniform": 27930026,
+    "fastcover-tuned/recent": 28084939,
+    "none": 113009304
+   },
+   "strongest": "tuned/mining-source-total",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s1",
+      "row": 2,
+      "record_sha256": "63c634eac6411736114ae47d43b1817aa64c99e6e9a65a3f59b6148c85281e1c",
+      "validation_bytes": 8038894,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s2",
+      "row": 2,
+      "record_sha256": "d925aac0a74d4cf06aa03176604d191f868c153890fabca302d2371dca791081",
+      "validation_bytes": 8033745,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s3",
+      "row": 2,
+      "record_sha256": "aa1a1d6a9ac1b73644729844fa3c1953b629385752475e0b96726303bada4d92",
+      "validation_bytes": 8014962,
+      "budget": 131072
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-128k-s1",
+      "row": 9,
+      "record_sha256": "115beede48dc5d645092757eb7b35bac91037b6977184df8e0a3ed04a1c55397",
+      "validation_bytes": 8218379,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-128k-s2",
+      "row": 9,
+      "record_sha256": "836c8f072fc211bb12c04e7d91920b36e5b23815fa5d5b1d114e5a4728565f1a",
+      "validation_bytes": 8281069,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-128k-s3",
+      "row": 9,
+      "record_sha256": "cf2369af9d5d72d84c06d883a38639d78460c4728368df535360e8600102c5d2",
+      "validation_bytes": 8235844,
+      "budget": 131072
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-otel-demo-logs-cover-tuned-uniform-s1",
+      "row": 1,
+      "record_sha256": "650b75924b11e4dd08e89cf2c9335979d5f49701d6941bcafc3ec7c7fdc8d4f8",
+      "validation_bytes": 9381267,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-03-y1r5-otel-demo-logs-cover-tuned-uniform-s2",
+      "row": 2,
+      "record_sha256": "f6f290b57e4b9c7995166198e92a212b8f1bd2d04f60b23075cb8f19582b111b",
+      "validation_bytes": 9313440,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-03-y1r5-otel-demo-logs-cover-tuned-uniform-s3",
+      "row": 2,
+      "record_sha256": "94d2f73dd457b6d5bb33e4207c060680ac4ff2a703949a3188f2dc4677a26a15",
+      "validation_bytes": 9235319,
+      "budget": 131072
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-128k-s1",
+      "row": 0,
+      "record_sha256": "115beede48dc5d645092757eb7b35bac91037b6977184df8e0a3ed04a1c55397",
+      "validation_bytes": 9295951,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-128k-s2",
+      "row": 0,
+      "record_sha256": "836c8f072fc211bb12c04e7d91920b36e5b23815fa5d5b1d114e5a4728565f1a",
+      "validation_bytes": 9367335,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-128k-s3",
+      "row": 0,
+      "record_sha256": "cf2369af9d5d72d84c06d883a38639d78460c4728368df535360e8600102c5d2",
+      "validation_bytes": 9321748,
+      "budget": 131072
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "otel-demo-logs",
+   "kib": 256,
+   "validation_totals": {
+    "tuned/mining-source1-total": 26774400,
+    "tuned/mining-source2-total": 26570903,
+    "tuned/mining-source2-equal": 27227811,
+    "tuned/mining-source4-total": 26062164,
+    "tuned/mining-source4-equal": 24927791,
+    "tuned/mining-source8-total": 25662320,
+    "tuned/mining-source8-equal": 24642359,
+    "tuned/mining-source16-total": 25754676,
+    "tuned/mining-source16-equal": 25073063,
+    "tuned/mining-source-total": 25754676,
+    "tuned/mining-source-equal": 25073063,
+    "default/mining-source1-total": 27270955,
+    "default/mining-source2-total": 27109878,
+    "default/mining-source2-equal": 27638303,
+    "default/mining-source4-total": 26571136,
+    "default/mining-source4-equal": 25380518,
+    "default/mining-source8-total": 26157348,
+    "default/mining-source8-equal": 24841203,
+    "default/mining-source16-total": 26200888,
+    "default/mining-source16-equal": 25294246,
+    "default/mining-source-total": 26200888,
+    "default/mining-source-equal": 25294246,
+    "cover-tuned/uniform": 26696119,
+    "fastcover-tuned/recent": 26121099,
+    "none": 113009304
+   },
+   "strongest": "tuned/mining-source8-equal",
+   "builtin": "fastcover-tuned/recent",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s1",
+      "row": 3,
+      "record_sha256": "63c634eac6411736114ae47d43b1817aa64c99e6e9a65a3f59b6148c85281e1c",
+      "validation_bytes": 8021333,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s2",
+      "row": 3,
+      "record_sha256": "d925aac0a74d4cf06aa03176604d191f868c153890fabca302d2371dca791081",
+      "validation_bytes": 8013107,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s3",
+      "row": 3,
+      "record_sha256": "aa1a1d6a9ac1b73644729844fa3c1953b629385752475e0b96726303bada4d92",
+      "validation_bytes": 8038444,
+      "budget": 262144
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-256k-s1",
+      "row": 6,
+      "record_sha256": "ceb2d396b99c15510295c754a45ac9b3b0783d902ac48539c5656f68832808ac",
+      "validation_bytes": 8220103,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-256k-s2",
+      "row": 6,
+      "record_sha256": "82b55d9d4e3b768e632c085b844db6035504d0770a6ca0c44e146d924aacf371",
+      "validation_bytes": 8271072,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-256k-s3",
+      "row": 6,
+      "record_sha256": "fa5683877d73240e26660d4d221807437d60349bfe2598b81df99c703b010e52",
+      "validation_bytes": 8151184,
+      "budget": 262144
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-otel-demo-logs-fastcover-tuned-recent-s1",
+      "row": 2,
+      "record_sha256": "84fe90043f8eed743f80d6be9ec894dcd55ea846bb5eafdd1784f9be5340984e",
+      "validation_bytes": 8707033,
+      "budget": 262144
+     },
+     {
+      "run": "2026-12-03-y1r5-otel-demo-logs-fastcover-tuned-recent-s2",
+      "row": 3,
+      "record_sha256": "6b84e7a0928c074389211f9e448fb3e5a2d7cf1cecc035d38f936ef5486f9a92",
+      "validation_bytes": 8707033,
+      "budget": 262144
+     },
+     {
+      "run": "2026-12-03-y1r5-otel-demo-logs-fastcover-tuned-recent-s3",
+      "row": 3,
+      "record_sha256": "5379502d23950df56bc8135803649ec3d9edd4fd98ffa508445f53b88f515fa6",
+      "validation_bytes": 8707033,
+      "budget": 262144
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-256k-s1",
+      "row": 0,
+      "record_sha256": "ceb2d396b99c15510295c754a45ac9b3b0783d902ac48539c5656f68832808ac",
+      "validation_bytes": 8794462,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-256k-s2",
+      "row": 0,
+      "record_sha256": "82b55d9d4e3b768e632c085b844db6035504d0770a6ca0c44e146d924aacf371",
+      "validation_bytes": 9004619,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-256k-s3",
+      "row": 0,
+      "record_sha256": "fa5683877d73240e26660d4d221807437d60349bfe2598b81df99c703b010e52",
+      "validation_bytes": 8975319,
+      "budget": 262144
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "otel-demo-logs",
+   "kib": 512,
+   "validation_totals": {
+    "tuned/mining-source1-total": 27063831,
+    "tuned/mining-source2-total": 26928302,
+    "tuned/mining-source2-equal": 26008299,
+    "tuned/mining-source4-total": 25657509,
+    "tuned/mining-source4-equal": 26828364,
+    "tuned/mining-source8-total": 24988003,
+    "tuned/mining-source8-equal": 24437159,
+    "tuned/mining-source16-total": 24824371,
+    "tuned/mining-source16-equal": 24540294,
+    "tuned/mining-source-total": 24824371,
+    "tuned/mining-source-equal": 24540294,
+    "default/mining-source1-total": 27513295,
+    "default/mining-source2-total": 27254523,
+    "default/mining-source2-equal": 26473200,
+    "default/mining-source4-total": 25959705,
+    "default/mining-source4-equal": 27184490,
+    "default/mining-source8-total": 25366351,
+    "default/mining-source8-equal": 24896926,
+    "default/mining-source16-total": 25239366,
+    "default/mining-source16-equal": 24629483,
+    "default/mining-source-total": 25239366,
+    "default/mining-source-equal": 24629483,
+    "cover-tuned/uniform": 27228118,
+    "fastcover-tuned/recent": 27381510,
+    "none": 113009304
+   },
+   "strongest": "tuned/mining-source8-equal",
+   "builtin": "tuned/mining-source1-total",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s1",
+      "row": 4,
+      "record_sha256": "63c634eac6411736114ae47d43b1817aa64c99e6e9a65a3f59b6148c85281e1c",
+      "validation_bytes": 8023830,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s2",
+      "row": 4,
+      "record_sha256": "d925aac0a74d4cf06aa03176604d191f868c153890fabca302d2371dca791081",
+      "validation_bytes": 8013778,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-v3-otel-demo-logs-s3",
+      "row": 4,
+      "record_sha256": "aa1a1d6a9ac1b73644729844fa3c1953b629385752475e0b96726303bada4d92",
+      "validation_bytes": 8039100,
+      "budget": 524288
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-512k-s1",
+      "row": 6,
+      "record_sha256": "6843f6570700935af8cbc45ab440abdb2b038578db770fdf063705d0e448c4a1",
+      "validation_bytes": 8157769,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-512k-s2",
+      "row": 6,
+      "record_sha256": "6eb1a6ca60d7474e0523a1423ef0b5a8a0f91ea70cd16cd390dd837ecc5a872c",
+      "validation_bytes": 8149760,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-512k-s3",
+      "row": 6,
+      "record_sha256": "d4d50a52d3d4de6e8835b9915a813bcaa11a739e83f3222b2869ccdc92747e61",
+      "validation_bytes": 8129630,
+      "budget": 524288
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-512k-s1",
+      "row": 0,
+      "record_sha256": "6843f6570700935af8cbc45ab440abdb2b038578db770fdf063705d0e448c4a1",
+      "validation_bytes": 8965897,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-512k-s2",
+      "row": 0,
+      "record_sha256": "6eb1a6ca60d7474e0523a1423ef0b5a8a0f91ea70cd16cd390dd837ecc5a872c",
+      "validation_bytes": 9048339,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-512k-s3",
+      "row": 0,
+      "record_sha256": "d4d50a52d3d4de6e8835b9915a813bcaa11a739e83f3222b2869ccdc92747e61",
+      "validation_bytes": 9049595,
+      "budget": 524288
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-512k-s1",
+      "row": 0,
+      "record_sha256": "6843f6570700935af8cbc45ab440abdb2b038578db770fdf063705d0e448c4a1",
+      "validation_bytes": 8965897,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-512k-s2",
+      "row": 0,
+      "record_sha256": "6eb1a6ca60d7474e0523a1423ef0b5a8a0f91ea70cd16cd390dd837ecc5a872c",
+      "validation_bytes": 9048339,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-otel-demo-logs-512k-s3",
+      "row": 0,
+      "record_sha256": "d4d50a52d3d4de6e8835b9915a813bcaa11a739e83f3222b2869ccdc92747e61",
+      "validation_bytes": 9049595,
+      "budget": 524288
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re2-tt-logs",
+   "kib": 32,
+   "validation_totals": {
+    "tuned/mining-source1-total": 514905624,
+    "tuned/mining-source2-total": 504000320,
+    "tuned/mining-source2-equal": 505470773,
+    "tuned/mining-source4-total": 503598744,
+    "tuned/mining-source4-equal": 506593370,
+    "tuned/mining-source8-total": 502386055,
+    "tuned/mining-source8-equal": 485534741,
+    "tuned/mining-source16-total": 493226454,
+    "tuned/mining-source16-equal": 515488814,
+    "default/mining-source1-total": 519312284,
+    "default/mining-source2-total": 508489938,
+    "default/mining-source2-equal": 511374644,
+    "default/mining-source4-total": 511951530,
+    "default/mining-source4-equal": 518698760,
+    "default/mining-source8-total": 517637635,
+    "default/mining-source8-equal": 486560509,
+    "default/mining-source16-total": 506758653,
+    "default/mining-source16-equal": 534996220,
+    "cover-tuned/uniform": 510067432,
+    "fastcover-tuned/recent": 529612239,
+    "none": 1579779342
+   },
+   "strongest": "tuned/mining-source8-equal",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s1",
+      "row": 0,
+      "record_sha256": "aba77950f2cf272fe9c11bb9a68305ebcc19d80b80dd68f8316cb2ec77340377",
+      "validation_bytes": 157451464,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s2",
+      "row": 0,
+      "record_sha256": "eda9d5b95c1347ffb970a1a9f017b308999c59ef16bc751476d9ea20b17747e5",
+      "validation_bytes": 159141392,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s3",
+      "row": 0,
+      "record_sha256": "a924fbbffd71cd6468f7a6ceef1c75bd4961d1e126547b4ce81e96cb58224323",
+      "validation_bytes": 158134583,
+      "budget": 32768
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-32k-s1",
+      "row": 6,
+      "record_sha256": "c2bce941c9ca75ef152b5f3a05f247246268267a3367a3c124ab3fbf39359006",
+      "validation_bytes": 161869014,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-32k-s2",
+      "row": 6,
+      "record_sha256": "5f13d4eae7dab823fde5b0d8a8bbc4759a77349c57dfb7473fd7c4e15835c12d",
+      "validation_bytes": 162235964,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-32k-s3",
+      "row": 6,
+      "record_sha256": "dfe9dc4d21f93d5a5977c58b2c4d31cbf8382f3b4e5b9b947ecc1dcb1850e10b",
+      "validation_bytes": 161429763,
+      "budget": 32768
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-11-25-headroom-rcaeval-re2-tt-logs-volume-100x",
+      "row": 1,
+      "record_sha256": "3dbdaf1abc7603f7696a43f5e9d036165bd95d128c926a2ccd7f028e955543a7",
+      "validation_bytes": 170022432,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re2-tt-logs-cover-tuned-uniform-s2",
+      "row": 0,
+      "record_sha256": "2bb546fb288a1900d56e19f12e3d6d31a7ddc2242d8b98ac72d4722c8a2e1ac5",
+      "validation_bytes": 170155463,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re2-tt-logs-cover-tuned-uniform-s3",
+      "row": 0,
+      "record_sha256": "cda75a84f374021e0562e525fdcc569eecfd1ae7e628483c8047fb930fe352ef",
+      "validation_bytes": 169889537,
+      "budget": 32768
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-32k-s1",
+      "row": 0,
+      "record_sha256": "c2bce941c9ca75ef152b5f3a05f247246268267a3367a3c124ab3fbf39359006",
+      "validation_bytes": 171150456,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-32k-s2",
+      "row": 0,
+      "record_sha256": "5f13d4eae7dab823fde5b0d8a8bbc4759a77349c57dfb7473fd7c4e15835c12d",
+      "validation_bytes": 171783061,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-32k-s3",
+      "row": 0,
+      "record_sha256": "dfe9dc4d21f93d5a5977c58b2c4d31cbf8382f3b4e5b9b947ecc1dcb1850e10b",
+      "validation_bytes": 171972107,
+      "budget": 32768
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re2-tt-logs",
+   "kib": 64,
+   "validation_totals": {
+    "tuned/mining-source1-total": 513721358,
+    "tuned/mining-source2-total": 498689177,
+    "tuned/mining-source2-equal": 500510956,
+    "tuned/mining-source4-total": 484282515,
+    "tuned/mining-source4-equal": 483309994,
+    "tuned/mining-source8-total": 472608515,
+    "tuned/mining-source8-equal": 468573076,
+    "tuned/mining-source16-total": 464826289,
+    "tuned/mining-source16-equal": 469520817,
+    "tuned/mining-source-total": 498884482,
+    "tuned/mining-source-equal": 584122951,
+    "default/mining-source1-total": 516437311,
+    "default/mining-source2-total": 501134157,
+    "default/mining-source2-equal": 505208257,
+    "default/mining-source4-total": 489200112,
+    "default/mining-source4-equal": 485690832,
+    "default/mining-source8-total": 477200526,
+    "default/mining-source8-equal": 469906117,
+    "default/mining-source16-total": 472063574,
+    "default/mining-source16-equal": 471490860,
+    "default/mining-source-total": 513478413,
+    "default/mining-source-equal": 607176153,
+    "cover-tuned/uniform": 513321253,
+    "fastcover-tuned/recent": 529700064,
+    "none": 1579779342
+   },
+   "strongest": "tuned/mining-source16-total",
+   "builtin": "cover-tuned/uniform",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s1",
+      "row": 1,
+      "record_sha256": "aba77950f2cf272fe9c11bb9a68305ebcc19d80b80dd68f8316cb2ec77340377",
+      "validation_bytes": 150732362,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s2",
+      "row": 1,
+      "record_sha256": "eda9d5b95c1347ffb970a1a9f017b308999c59ef16bc751476d9ea20b17747e5",
+      "validation_bytes": 151463999,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s3",
+      "row": 1,
+      "record_sha256": "a924fbbffd71cd6468f7a6ceef1c75bd4961d1e126547b4ce81e96cb58224323",
+      "validation_bytes": 152997392,
+      "budget": 65536
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-64k-s1",
+      "row": 7,
+      "record_sha256": "2e490961b5ac81c39736c6fcaa3e7ad7b97b02998f12f89ca3259317ba4a9f2d",
+      "validation_bytes": 155012639,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-64k-s2",
+      "row": 7,
+      "record_sha256": "3781be7d5b70988b67f21e5c6a4c5481214c4e7af1bbb613395a4fdc063ccc1c",
+      "validation_bytes": 154852763,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-64k-s3",
+      "row": 7,
+      "record_sha256": "ac4b5c0900b275af8997d1b22fe2a653a445f65787d20358461a7d6a64e588b3",
+      "validation_bytes": 154960887,
+      "budget": 65536
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re2-tt-logs-cover-tuned-uniform-s1",
+      "row": 0,
+      "record_sha256": "37168a71fc2b55bea76541f77bb44ec36ad731f1a7e6bd2c9b00c0018afc9f10",
+      "validation_bytes": 170256538,
+      "budget": 65536
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re2-tt-logs-cover-tuned-uniform-s2",
+      "row": 1,
+      "record_sha256": "2bb546fb288a1900d56e19f12e3d6d31a7ddc2242d8b98ac72d4722c8a2e1ac5",
+      "validation_bytes": 171785492,
+      "budget": 65536
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re2-tt-logs-cover-tuned-uniform-s3",
+      "row": 1,
+      "record_sha256": "cda75a84f374021e0562e525fdcc569eecfd1ae7e628483c8047fb930fe352ef",
+      "validation_bytes": 171279223,
+      "budget": 65536
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-64k-s1",
+      "row": 0,
+      "record_sha256": "2e490961b5ac81c39736c6fcaa3e7ad7b97b02998f12f89ca3259317ba4a9f2d",
+      "validation_bytes": 171354502,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-64k-s2",
+      "row": 0,
+      "record_sha256": "3781be7d5b70988b67f21e5c6a4c5481214c4e7af1bbb613395a4fdc063ccc1c",
+      "validation_bytes": 170147831,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-64k-s3",
+      "row": 0,
+      "record_sha256": "ac4b5c0900b275af8997d1b22fe2a653a445f65787d20358461a7d6a64e588b3",
+      "validation_bytes": 172219025,
+      "budget": 65536
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re2-tt-logs",
+   "kib": 128,
+   "validation_totals": {
+    "tuned/mining-source1-total": 549647684,
+    "tuned/mining-source2-total": 504642657,
+    "tuned/mining-source2-equal": 503664609,
+    "tuned/mining-source4-total": 481206058,
+    "tuned/mining-source4-equal": 480190624,
+    "tuned/mining-source8-total": 464749204,
+    "tuned/mining-source8-equal": 455293886,
+    "tuned/mining-source16-total": 462407615,
+    "tuned/mining-source16-equal": 459733597,
+    "tuned/mining-source-total": 459126279,
+    "tuned/mining-source-equal": 493892520,
+    "default/mining-source1-total": 554240534,
+    "default/mining-source2-total": 508128367,
+    "default/mining-source2-equal": 507437999,
+    "default/mining-source4-total": 484993717,
+    "default/mining-source4-equal": 484312039,
+    "default/mining-source8-total": 468532085,
+    "default/mining-source8-equal": 459315827,
+    "default/mining-source16-total": 467010453,
+    "default/mining-source16-equal": 461198353,
+    "default/mining-source-total": 465196648,
+    "default/mining-source-equal": 504244391,
+    "cover-tuned/uniform": 551799760,
+    "fastcover-tuned/recent": 558556491,
+    "none": 1579779342
+   },
+   "strongest": "tuned/mining-source8-equal",
+   "builtin": "tuned/mining-source1-total",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s1",
+      "row": 2,
+      "record_sha256": "aba77950f2cf272fe9c11bb9a68305ebcc19d80b80dd68f8316cb2ec77340377",
+      "validation_bytes": 148817051,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s2",
+      "row": 2,
+      "record_sha256": "eda9d5b95c1347ffb970a1a9f017b308999c59ef16bc751476d9ea20b17747e5",
+      "validation_bytes": 149160150,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s3",
+      "row": 2,
+      "record_sha256": "a924fbbffd71cd6468f7a6ceef1c75bd4961d1e126547b4ce81e96cb58224323",
+      "validation_bytes": 148732924,
+      "budget": 131072
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-128k-s1",
+      "row": 6,
+      "record_sha256": "66cb03b577d27cf4b07ea1f0d7b53360bffb1062176b51a319482cda433e87b0",
+      "validation_bytes": 151357846,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-128k-s2",
+      "row": 6,
+      "record_sha256": "b47a05dac16a6c6f0a14685504835ff3c50884507a2673f2a1d902bf7521ee57",
+      "validation_bytes": 152386306,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-128k-s3",
+      "row": 6,
+      "record_sha256": "f3e010ec41b67dcd7bbbbf4f4c77d35a45e2b7c74d1870cb1d36e14400643cef",
+      "validation_bytes": 151549734,
+      "budget": 131072
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-128k-s1",
+      "row": 0,
+      "record_sha256": "66cb03b577d27cf4b07ea1f0d7b53360bffb1062176b51a319482cda433e87b0",
+      "validation_bytes": 183738522,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-128k-s2",
+      "row": 0,
+      "record_sha256": "b47a05dac16a6c6f0a14685504835ff3c50884507a2673f2a1d902bf7521ee57",
+      "validation_bytes": 182337410,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-128k-s3",
+      "row": 0,
+      "record_sha256": "f3e010ec41b67dcd7bbbbf4f4c77d35a45e2b7c74d1870cb1d36e14400643cef",
+      "validation_bytes": 183571752,
+      "budget": 131072
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-128k-s1",
+      "row": 0,
+      "record_sha256": "66cb03b577d27cf4b07ea1f0d7b53360bffb1062176b51a319482cda433e87b0",
+      "validation_bytes": 183738522,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-128k-s2",
+      "row": 0,
+      "record_sha256": "b47a05dac16a6c6f0a14685504835ff3c50884507a2673f2a1d902bf7521ee57",
+      "validation_bytes": 182337410,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-128k-s3",
+      "row": 0,
+      "record_sha256": "f3e010ec41b67dcd7bbbbf4f4c77d35a45e2b7c74d1870cb1d36e14400643cef",
+      "validation_bytes": 183571752,
+      "budget": 131072
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re2-tt-logs",
+   "kib": 256,
+   "validation_totals": {
+    "tuned/mining-source1-total": 528711748,
+    "tuned/mining-source2-total": 533126538,
+    "tuned/mining-source2-equal": 539888255,
+    "tuned/mining-source4-total": 485507617,
+    "tuned/mining-source4-equal": 484145923,
+    "tuned/mining-source8-total": 462161895,
+    "tuned/mining-source8-equal": 457712498,
+    "tuned/mining-source16-total": 458818327,
+    "tuned/mining-source16-equal": 449164354,
+    "tuned/mining-source-total": 456751818,
+    "tuned/mining-source-equal": 464560717,
+    "default/mining-source1-total": 532443964,
+    "default/mining-source2-total": 534767262,
+    "default/mining-source2-equal": 545825344,
+    "default/mining-source4-total": 489804735,
+    "default/mining-source4-equal": 488170346,
+    "default/mining-source8-total": 467304725,
+    "default/mining-source8-equal": 463646297,
+    "default/mining-source16-total": 464906430,
+    "default/mining-source16-equal": 453124808,
+    "default/mining-source-total": 460924849,
+    "default/mining-source-equal": 466006455,
+    "cover-tuned/uniform": 529955054,
+    "fastcover-tuned/recent": 533796426,
+    "none": 1579779342
+   },
+   "strongest": "tuned/mining-source16-equal",
+   "builtin": "tuned/mining-source1-total",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s1",
+      "row": 3,
+      "record_sha256": "aba77950f2cf272fe9c11bb9a68305ebcc19d80b80dd68f8316cb2ec77340377",
+      "validation_bytes": 148262712,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s2",
+      "row": 3,
+      "record_sha256": "eda9d5b95c1347ffb970a1a9f017b308999c59ef16bc751476d9ea20b17747e5",
+      "validation_bytes": 147905503,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s3",
+      "row": 3,
+      "record_sha256": "a924fbbffd71cd6468f7a6ceef1c75bd4961d1e126547b4ce81e96cb58224323",
+      "validation_bytes": 148880808,
+      "budget": 262144
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-256k-s1",
+      "row": 8,
+      "record_sha256": "dd56b6b216d481d5471ef5e2735630d363b04d658c57849ac50f11f7546f7439",
+      "validation_bytes": 149327932,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-256k-s2",
+      "row": 8,
+      "record_sha256": "fb1eeaac180e2362987d0cd7b0fe8f280c204c4797fc518dd7613e6cce8dc06c",
+      "validation_bytes": 150289767,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-256k-s3",
+      "row": 8,
+      "record_sha256": "ff48c41f1738ddea27acee5a05a9a3663bbb0c5d52cf9996203b019969fd9421",
+      "validation_bytes": 149546655,
+      "budget": 262144
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-256k-s1",
+      "row": 0,
+      "record_sha256": "dd56b6b216d481d5471ef5e2735630d363b04d658c57849ac50f11f7546f7439",
+      "validation_bytes": 176865110,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-256k-s2",
+      "row": 0,
+      "record_sha256": "fb1eeaac180e2362987d0cd7b0fe8f280c204c4797fc518dd7613e6cce8dc06c",
+      "validation_bytes": 175962389,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-256k-s3",
+      "row": 0,
+      "record_sha256": "ff48c41f1738ddea27acee5a05a9a3663bbb0c5d52cf9996203b019969fd9421",
+      "validation_bytes": 175884249,
+      "budget": 262144
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-256k-s1",
+      "row": 0,
+      "record_sha256": "dd56b6b216d481d5471ef5e2735630d363b04d658c57849ac50f11f7546f7439",
+      "validation_bytes": 176865110,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-256k-s2",
+      "row": 0,
+      "record_sha256": "fb1eeaac180e2362987d0cd7b0fe8f280c204c4797fc518dd7613e6cce8dc06c",
+      "validation_bytes": 175962389,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-256k-s3",
+      "row": 0,
+      "record_sha256": "ff48c41f1738ddea27acee5a05a9a3663bbb0c5d52cf9996203b019969fd9421",
+      "validation_bytes": 175884249,
+      "budget": 262144
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re2-tt-logs",
+   "kib": 512,
+   "validation_totals": {
+    "tuned/mining-source1-total": 539129480,
+    "tuned/mining-source2-total": 530557115,
+    "tuned/mining-source2-equal": 518394662,
+    "tuned/mining-source4-total": 517921099,
+    "tuned/mining-source4-equal": 521961718,
+    "tuned/mining-source8-total": 479050143,
+    "tuned/mining-source8-equal": 463430524,
+    "tuned/mining-source16-total": 476057918,
+    "tuned/mining-source16-equal": 452934102,
+    "tuned/mining-source-total": 474153848,
+    "tuned/mining-source-equal": 460561906,
+    "default/mining-source1-total": 544304499,
+    "default/mining-source2-total": 534655300,
+    "default/mining-source2-equal": 523408157,
+    "default/mining-source4-total": 522887894,
+    "default/mining-source4-equal": 526529395,
+    "default/mining-source8-total": 485054496,
+    "default/mining-source8-equal": 468338020,
+    "default/mining-source16-total": 482124387,
+    "default/mining-source16-equal": 458855299,
+    "default/mining-source-total": 479965684,
+    "default/mining-source-equal": 462901992,
+    "cover-tuned/uniform": 540251117,
+    "fastcover-tuned/recent": 533035234,
+    "none": 1579779342
+   },
+   "strongest": "tuned/mining-source16-equal",
+   "builtin": "fastcover-tuned/recent",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s1",
+      "row": 4,
+      "record_sha256": "aba77950f2cf272fe9c11bb9a68305ebcc19d80b80dd68f8316cb2ec77340377",
+      "validation_bytes": 149430473,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s2",
+      "row": 4,
+      "record_sha256": "eda9d5b95c1347ffb970a1a9f017b308999c59ef16bc751476d9ea20b17747e5",
+      "validation_bytes": 149170863,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re2-tt-logs-s3",
+      "row": 4,
+      "record_sha256": "a924fbbffd71cd6468f7a6ceef1c75bd4961d1e126547b4ce81e96cb58224323",
+      "validation_bytes": 149145875,
+      "budget": 524288
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-512k-s1",
+      "row": 8,
+      "record_sha256": "2bad2bc9a75447328e0af92363e0850074ededea1e2f71756e47ed8796dcbaae",
+      "validation_bytes": 151791633,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-512k-s2",
+      "row": 8,
+      "record_sha256": "4fbb29f12ddd0c44ad5547dac9818af93a07a3cd9c1a0abaac3ad471668083e5",
+      "validation_bytes": 150484201,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-512k-s3",
+      "row": 8,
+      "record_sha256": "f8fdc763cd1840a6e295688e1376ee4f0b92d6aad9d3a87cffd253691e956934",
+      "validation_bytes": 150658268,
+      "budget": 524288
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re2-tt-logs-fastcover-tuned-recent-s1",
+      "row": 3,
+      "record_sha256": "187e45266cdbc59d9e9405b246a2b1fc02716c1ef972f36f4a74d6c773a2e061",
+      "validation_bytes": 178314662,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re2-tt-logs-fastcover-tuned-recent-s2",
+      "row": 4,
+      "record_sha256": "5064d8b2d071db8b176428528f331cdf9cc66173bf8b2e1aaa7322d856d31cc6",
+      "validation_bytes": 177360286,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re2-tt-logs-fastcover-tuned-recent-s3",
+      "row": 4,
+      "record_sha256": "df48638e51a264a6788d38bff67a46f72596101f2034cd73f0230d4cebbf7c8f",
+      "validation_bytes": 177360286,
+      "budget": 524288
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-512k-s1",
+      "row": 0,
+      "record_sha256": "2bad2bc9a75447328e0af92363e0850074ededea1e2f71756e47ed8796dcbaae",
+      "validation_bytes": 179965788,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-512k-s2",
+      "row": 0,
+      "record_sha256": "4fbb29f12ddd0c44ad5547dac9818af93a07a3cd9c1a0abaac3ad471668083e5",
+      "validation_bytes": 179706250,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re2-tt-logs-512k-s3",
+      "row": 0,
+      "record_sha256": "f8fdc763cd1840a6e295688e1376ee4f0b92d6aad9d3a87cffd253691e956934",
+      "validation_bytes": 179457442,
+      "budget": 524288
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re3-logs",
+   "kib": 32,
+   "validation_totals": {
+    "tuned/mining-source1-total": 29082836,
+    "tuned/mining-source2-total": 27342665,
+    "tuned/mining-source2-equal": 28398471,
+    "tuned/mining-source4-total": 26541853,
+    "tuned/mining-source4-equal": 26046148,
+    "tuned/mining-source8-total": 25937905,
+    "tuned/mining-source8-equal": 25762549,
+    "tuned/mining-source16-total": 25678270,
+    "tuned/mining-source16-equal": 25206233,
+    "tuned/mining-source-total": 25678270,
+    "tuned/mining-source-equal": 25206233,
+    "default/mining-source1-total": 33971218,
+    "default/mining-source2-total": 33447321,
+    "default/mining-source2-equal": 33649834,
+    "default/mining-source4-total": 32309759,
+    "default/mining-source4-equal": 32370233,
+    "default/mining-source8-total": 31799010,
+    "default/mining-source8-equal": 31749704,
+    "default/mining-source16-total": 31944803,
+    "default/mining-source16-equal": 31508880,
+    "default/mining-source-total": 31944803,
+    "default/mining-source-equal": 31508880,
+    "cover-tuned/uniform": 28681206,
+    "fastcover-tuned/recent": 27213273,
+    "none": 110316414
+   },
+   "strongest": "tuned/mining-source-equal",
+   "builtin": "fastcover-tuned/recent",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s1",
+      "row": 0,
+      "record_sha256": "c3224d873089f20546aee1636b69633a1178255d7f74743e0eb62ccef4160d90",
+      "validation_bytes": 7923136,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s2",
+      "row": 0,
+      "record_sha256": "f5f4dd56f35e60ef910c75776298c8b6bb8bf451f40b4bb32136991acb8ad30d",
+      "validation_bytes": 8000190,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s3",
+      "row": 0,
+      "record_sha256": "d5d724503158fa281d05724422dc1c8bc60fd8775282450361e1db84805a8c70",
+      "validation_bytes": 8082199,
+      "budget": 32768
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-32k-s1",
+      "row": 10,
+      "record_sha256": "786cefd32429fb7e8a2c4911b3a047e23960f7b4a6d6a3e2656f4155da8c38e3",
+      "validation_bytes": 8672157,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-32k-s2",
+      "row": 10,
+      "record_sha256": "75c5f0d5fdf25bc9f5b999f40bcd65693e26da80d1f24eae1026a193a7210cc1",
+      "validation_bytes": 8229982,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-32k-s3",
+      "row": 10,
+      "record_sha256": "a58e59b4590b40adecfde253f0228412ea1b6260b59a34f86b235c68f42f6b65",
+      "validation_bytes": 8304094,
+      "budget": 32768
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-11-25-headroom-rcaeval-re3-logs-window-recent",
+      "row": 0,
+      "record_sha256": "fca59c5ddcade7a44c333130c4ead1a43e51a73a0625e24e00dccf64e713fb52",
+      "validation_bytes": 9071091,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s2",
+      "row": 0,
+      "record_sha256": "55836dea74c1677be1b88ae02d37d538e91c482f62218bb8226f960d00f5ae7e",
+      "validation_bytes": 9071091,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s3",
+      "row": 0,
+      "record_sha256": "fffff64565443a1f09d873c6ada318d5599325206ef6c86af7fa1b83de720402",
+      "validation_bytes": 9071091,
+      "budget": 32768
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-32k-s1",
+      "row": 0,
+      "record_sha256": "786cefd32429fb7e8a2c4911b3a047e23960f7b4a6d6a3e2656f4155da8c38e3",
+      "validation_bytes": 9732459,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-32k-s2",
+      "row": 0,
+      "record_sha256": "75c5f0d5fdf25bc9f5b999f40bcd65693e26da80d1f24eae1026a193a7210cc1",
+      "validation_bytes": 9747585,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-32k-s3",
+      "row": 0,
+      "record_sha256": "a58e59b4590b40adecfde253f0228412ea1b6260b59a34f86b235c68f42f6b65",
+      "validation_bytes": 9602792,
+      "budget": 32768
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re3-logs",
+   "kib": 64,
+   "validation_totals": {
+    "tuned/mining-source1-total": 28391302,
+    "tuned/mining-source2-total": 27556991,
+    "tuned/mining-source2-equal": 27872950,
+    "tuned/mining-source4-total": 27107898,
+    "tuned/mining-source4-equal": 26499153,
+    "tuned/mining-source8-total": 26394049,
+    "tuned/mining-source8-equal": 25081613,
+    "tuned/mining-source16-total": 26258133,
+    "tuned/mining-source16-equal": 25122842,
+    "tuned/mining-source-total": 26258133,
+    "tuned/mining-source-equal": 25122842,
+    "default/mining-source1-total": 34216498,
+    "default/mining-source2-total": 33491352,
+    "default/mining-source2-equal": 33367627,
+    "default/mining-source4-total": 32644368,
+    "default/mining-source4-equal": 32746864,
+    "default/mining-source8-total": 32688369,
+    "default/mining-source8-equal": 31861048,
+    "default/mining-source16-total": 32396643,
+    "default/mining-source16-equal": 31988110,
+    "default/mining-source-total": 32396643,
+    "default/mining-source-equal": 31988110,
+    "cover-tuned/uniform": 28503205,
+    "fastcover-tuned/recent": 26549913,
+    "none": 110316414
+   },
+   "strongest": "tuned/mining-source8-equal",
+   "builtin": "fastcover-tuned/recent",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s1",
+      "row": 1,
+      "record_sha256": "c3224d873089f20546aee1636b69633a1178255d7f74743e0eb62ccef4160d90",
+      "validation_bytes": 7944994,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s2",
+      "row": 1,
+      "record_sha256": "f5f4dd56f35e60ef910c75776298c8b6bb8bf451f40b4bb32136991acb8ad30d",
+      "validation_bytes": 7804260,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s3",
+      "row": 1,
+      "record_sha256": "d5d724503158fa281d05724422dc1c8bc60fd8775282450361e1db84805a8c70",
+      "validation_bytes": 7817203,
+      "budget": 65536
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-64k-s1",
+      "row": 6,
+      "record_sha256": "25ffd20d28bfc267de9d7994f0831d94eb87ce1dd6824533581c82534a98db47",
+      "validation_bytes": 8264877,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-64k-s2",
+      "row": 6,
+      "record_sha256": "2e36f835719f07402bf1deed4e298153c6d5a82fbd2184915c58a8713e2d63bc",
+      "validation_bytes": 8377275,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-64k-s3",
+      "row": 6,
+      "record_sha256": "d7213657835010e9491fc3af947c2b7377f7b54950c5987f02559c768ee556b1",
+      "validation_bytes": 8439461,
+      "budget": 65536
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s1",
+      "row": 0,
+      "record_sha256": "464116cb7eed20caf73561444bd14b47621df7164e8426d684e597f05f77e7e8",
+      "validation_bytes": 8849971,
+      "budget": 65536
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s2",
+      "row": 1,
+      "record_sha256": "55836dea74c1677be1b88ae02d37d538e91c482f62218bb8226f960d00f5ae7e",
+      "validation_bytes": 8849971,
+      "budget": 65536
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s3",
+      "row": 1,
+      "record_sha256": "fffff64565443a1f09d873c6ada318d5599325206ef6c86af7fa1b83de720402",
+      "validation_bytes": 8849971,
+      "budget": 65536
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-64k-s1",
+      "row": 0,
+      "record_sha256": "25ffd20d28bfc267de9d7994f0831d94eb87ce1dd6824533581c82534a98db47",
+      "validation_bytes": 9454230,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-64k-s2",
+      "row": 0,
+      "record_sha256": "2e36f835719f07402bf1deed4e298153c6d5a82fbd2184915c58a8713e2d63bc",
+      "validation_bytes": 9609841,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-64k-s3",
+      "row": 0,
+      "record_sha256": "d7213657835010e9491fc3af947c2b7377f7b54950c5987f02559c768ee556b1",
+      "validation_bytes": 9327231,
+      "budget": 65536
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re3-logs",
+   "kib": 128,
+   "validation_totals": {
+    "tuned/mining-source1-total": 29768552,
+    "tuned/mining-source2-total": 27438057,
+    "tuned/mining-source2-equal": 27548613,
+    "tuned/mining-source4-total": 26722316,
+    "tuned/mining-source4-equal": 26211132,
+    "tuned/mining-source8-total": 26016070,
+    "tuned/mining-source8-equal": 25912595,
+    "tuned/mining-source16-total": 25964410,
+    "tuned/mining-source16-equal": 25661356,
+    "tuned/mining-source-total": 25964410,
+    "tuned/mining-source-equal": 25661356,
+    "default/mining-source1-total": 35098025,
+    "default/mining-source2-total": 33423045,
+    "default/mining-source2-equal": 33546815,
+    "default/mining-source4-total": 33136860,
+    "default/mining-source4-equal": 33191450,
+    "default/mining-source8-total": 32783045,
+    "default/mining-source8-equal": 32368513,
+    "default/mining-source16-total": 32683220,
+    "default/mining-source16-equal": 31883438,
+    "default/mining-source-total": 32683220,
+    "default/mining-source-equal": 31883438,
+    "cover-tuned/uniform": 29356027,
+    "fastcover-tuned/recent": 27103047,
+    "none": 110316414
+   },
+   "strongest": "tuned/mining-source-equal",
+   "builtin": "fastcover-tuned/recent",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s1",
+      "row": 2,
+      "record_sha256": "c3224d873089f20546aee1636b69633a1178255d7f74743e0eb62ccef4160d90",
+      "validation_bytes": 7944994,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s2",
+      "row": 2,
+      "record_sha256": "f5f4dd56f35e60ef910c75776298c8b6bb8bf451f40b4bb32136991acb8ad30d",
+      "validation_bytes": 7792157,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s3",
+      "row": 2,
+      "record_sha256": "d5d724503158fa281d05724422dc1c8bc60fd8775282450361e1db84805a8c70",
+      "validation_bytes": 7805996,
+      "budget": 131072
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-128k-s1",
+      "row": 10,
+      "record_sha256": "9304373e771b71bb71994b66fd70f740413df0fa9d9b3d6cd121a4391b97f35b",
+      "validation_bytes": 8607918,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-128k-s2",
+      "row": 10,
+      "record_sha256": "01bd1b10ebac62922dcb87796b69878631853a55f145cf8a0ef30f9e688b648f",
+      "validation_bytes": 8559519,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-128k-s3",
+      "row": 10,
+      "record_sha256": "0e979a75a71816e3fd0d260e7c8c7e5320d418c9b4f6dd9108d5e2907490cb89",
+      "validation_bytes": 8493919,
+      "budget": 131072
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s1",
+      "row": 1,
+      "record_sha256": "464116cb7eed20caf73561444bd14b47621df7164e8426d684e597f05f77e7e8",
+      "validation_bytes": 9034349,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s2",
+      "row": 2,
+      "record_sha256": "55836dea74c1677be1b88ae02d37d538e91c482f62218bb8226f960d00f5ae7e",
+      "validation_bytes": 9034349,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s3",
+      "row": 2,
+      "record_sha256": "fffff64565443a1f09d873c6ada318d5599325206ef6c86af7fa1b83de720402",
+      "validation_bytes": 9034349,
+      "budget": 131072
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-128k-s1",
+      "row": 0,
+      "record_sha256": "9304373e771b71bb71994b66fd70f740413df0fa9d9b3d6cd121a4391b97f35b",
+      "validation_bytes": 9902471,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-128k-s2",
+      "row": 0,
+      "record_sha256": "01bd1b10ebac62922dcb87796b69878631853a55f145cf8a0ef30f9e688b648f",
+      "validation_bytes": 9964520,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-128k-s3",
+      "row": 0,
+      "record_sha256": "0e979a75a71816e3fd0d260e7c8c7e5320d418c9b4f6dd9108d5e2907490cb89",
+      "validation_bytes": 9901561,
+      "budget": 131072
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re3-logs",
+   "kib": 256,
+   "validation_totals": {
+    "tuned/mining-source1-total": 28831961,
+    "tuned/mining-source2-total": 28709211,
+    "tuned/mining-source2-equal": 28588957,
+    "tuned/mining-source4-total": 26559053,
+    "tuned/mining-source4-equal": 26488860,
+    "tuned/mining-source8-total": 25879623,
+    "tuned/mining-source8-equal": 25693603,
+    "tuned/mining-source16-total": 25943581,
+    "tuned/mining-source16-equal": 25665862,
+    "tuned/mining-source-total": 25943581,
+    "tuned/mining-source-equal": 25665862,
+    "default/mining-source1-total": 34511531,
+    "default/mining-source2-total": 34377576,
+    "default/mining-source2-equal": 34335592,
+    "default/mining-source4-total": 33158347,
+    "default/mining-source4-equal": 33236699,
+    "default/mining-source8-total": 32758410,
+    "default/mining-source8-equal": 32763743,
+    "default/mining-source16-total": 32844656,
+    "default/mining-source16-equal": 32639773,
+    "default/mining-source-total": 32844656,
+    "default/mining-source-equal": 32639773,
+    "cover-tuned/uniform": 28674176,
+    "fastcover-tuned/recent": 26185319,
+    "none": 110316414
+   },
+   "strongest": "tuned/mining-source-equal",
+   "builtin": "fastcover-tuned/recent",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s1",
+      "row": 3,
+      "record_sha256": "c3224d873089f20546aee1636b69633a1178255d7f74743e0eb62ccef4160d90",
+      "validation_bytes": 7944994,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s2",
+      "row": 3,
+      "record_sha256": "f5f4dd56f35e60ef910c75776298c8b6bb8bf451f40b4bb32136991acb8ad30d",
+      "validation_bytes": 7791958,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s3",
+      "row": 3,
+      "record_sha256": "d5d724503158fa281d05724422dc1c8bc60fd8775282450361e1db84805a8c70",
+      "validation_bytes": 7758918,
+      "budget": 262144
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-256k-s1",
+      "row": 10,
+      "record_sha256": "21bbfa5c41f4c9387c636feafc3b357921aec129896127dc93ae5fd69284c90a",
+      "validation_bytes": 8543678,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-256k-s2",
+      "row": 10,
+      "record_sha256": "89a05b3b50479c1784f08bff9b9b51d0e4670744d9b209f760b83fea7e27c3ba",
+      "validation_bytes": 8569738,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-256k-s3",
+      "row": 10,
+      "record_sha256": "00fc01f12cfbd79802532db8e5b07710f1a9612a50ffb6ef646481916431156a",
+      "validation_bytes": 8552446,
+      "budget": 262144
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s1",
+      "row": 2,
+      "record_sha256": "464116cb7eed20caf73561444bd14b47621df7164e8426d684e597f05f77e7e8",
+      "validation_bytes": 8732214,
+      "budget": 262144
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s2",
+      "row": 3,
+      "record_sha256": "55836dea74c1677be1b88ae02d37d538e91c482f62218bb8226f960d00f5ae7e",
+      "validation_bytes": 8732214,
+      "budget": 262144
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s3",
+      "row": 3,
+      "record_sha256": "fffff64565443a1f09d873c6ada318d5599325206ef6c86af7fa1b83de720402",
+      "validation_bytes": 8720891,
+      "budget": 262144
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-256k-s1",
+      "row": 0,
+      "record_sha256": "21bbfa5c41f4c9387c636feafc3b357921aec129896127dc93ae5fd69284c90a",
+      "validation_bytes": 9456514,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-256k-s2",
+      "row": 0,
+      "record_sha256": "89a05b3b50479c1784f08bff9b9b51d0e4670744d9b209f760b83fea7e27c3ba",
+      "validation_bytes": 9702361,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-256k-s3",
+      "row": 0,
+      "record_sha256": "00fc01f12cfbd79802532db8e5b07710f1a9612a50ffb6ef646481916431156a",
+      "validation_bytes": 9673086,
+      "budget": 262144
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re3-logs",
+   "kib": 512,
+   "validation_totals": {
+    "tuned/mining-source1-total": 28966452,
+    "tuned/mining-source2-total": 28092142,
+    "tuned/mining-source2-equal": 27790517,
+    "tuned/mining-source4-total": 27595745,
+    "tuned/mining-source4-equal": 27413822,
+    "tuned/mining-source8-total": 26774787,
+    "tuned/mining-source8-equal": 25915446,
+    "tuned/mining-source16-total": 26693558,
+    "tuned/mining-source16-equal": 25861958,
+    "tuned/mining-source-total": 26693558,
+    "tuned/mining-source-equal": 25861958,
+    "default/mining-source1-total": 34336817,
+    "default/mining-source2-total": 33768257,
+    "default/mining-source2-equal": 33579108,
+    "default/mining-source4-total": 34138485,
+    "default/mining-source4-equal": 33891629,
+    "default/mining-source8-total": 33421681,
+    "default/mining-source8-equal": 32915796,
+    "default/mining-source16-total": 33211875,
+    "default/mining-source16-equal": 32754026,
+    "default/mining-source-total": 33211875,
+    "default/mining-source-equal": 32754026,
+    "cover-tuned/uniform": 29035174,
+    "fastcover-tuned/recent": 28439529,
+    "none": 110316414
+   },
+   "strongest": "tuned/mining-source-equal",
+   "builtin": "fastcover-tuned/recent",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s1",
+      "row": 4,
+      "record_sha256": "c3224d873089f20546aee1636b69633a1178255d7f74743e0eb62ccef4160d90",
+      "validation_bytes": 7944994,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s2",
+      "row": 4,
+      "record_sha256": "f5f4dd56f35e60ef910c75776298c8b6bb8bf451f40b4bb32136991acb8ad30d",
+      "validation_bytes": 7791958,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-v3-rcaeval-re3-logs-s3",
+      "row": 4,
+      "record_sha256": "d5d724503158fa281d05724422dc1c8bc60fd8775282450361e1db84805a8c70",
+      "validation_bytes": 7758918,
+      "budget": 524288
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-512k-s1",
+      "row": 10,
+      "record_sha256": "bad46bdae742ac8b8fadf3b9b16875271894fff83508b11eafe88fa1dd101be6",
+      "validation_bytes": 8633690,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-512k-s2",
+      "row": 10,
+      "record_sha256": "c4a3be2d6ef967a2330c66de886b6729f665b93c3e5b52a851abb52f34d30491",
+      "validation_bytes": 8637552,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-512k-s3",
+      "row": 10,
+      "record_sha256": "a3e72a08b04e37c2a9fbcf63bfd3f5ffea2ca01a3df81211926ebd9e65a20ea1",
+      "validation_bytes": 8590716,
+      "budget": 524288
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s1",
+      "row": 3,
+      "record_sha256": "464116cb7eed20caf73561444bd14b47621df7164e8426d684e597f05f77e7e8",
+      "validation_bytes": 9479843,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s2",
+      "row": 4,
+      "record_sha256": "55836dea74c1677be1b88ae02d37d538e91c482f62218bb8226f960d00f5ae7e",
+      "validation_bytes": 9479843,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s3",
+      "row": 4,
+      "record_sha256": "fffff64565443a1f09d873c6ada318d5599325206ef6c86af7fa1b83de720402",
+      "validation_bytes": 9479843,
+      "budget": 524288
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-512k-s1",
+      "row": 0,
+      "record_sha256": "bad46bdae742ac8b8fadf3b9b16875271894fff83508b11eafe88fa1dd101be6",
+      "validation_bytes": 9650591,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-512k-s2",
+      "row": 0,
+      "record_sha256": "c4a3be2d6ef967a2330c66de886b6729f665b93c3e5b52a851abb52f34d30491",
+      "validation_bytes": 9628233,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-30-curve-rcaeval-re3-logs-512k-s3",
+      "row": 0,
+      "record_sha256": "a3e72a08b04e37c2a9fbcf63bfd3f5ffea2ca01a3df81211926ebd9e65a20ea1",
+      "validation_bytes": 9687628,
+      "budget": 524288
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re3-tt-logs",
+   "kib": 32,
+   "validation_totals": {
+    "tuned/mining-source1-total": 39390254,
+    "tuned/mining-source2-total": 37882828,
+    "tuned/mining-source2-equal": 40392857,
+    "tuned/mining-source4-total": 37377283,
+    "tuned/mining-source4-equal": 38198983,
+    "tuned/mining-source8-total": 36521110,
+    "tuned/mining-source8-equal": 36563921,
+    "tuned/mining-source16-total": 36448906,
+    "tuned/mining-source16-equal": 37630970,
+    "default/mining-source1-total": 39130789,
+    "default/mining-source2-total": 38650633,
+    "default/mining-source2-equal": 40058390,
+    "default/mining-source4-total": 37572721,
+    "default/mining-source4-equal": 39353071,
+    "default/mining-source8-total": 37356347,
+    "default/mining-source8-equal": 37351586,
+    "default/mining-source16-total": 37875095,
+    "default/mining-source16-equal": 40426768,
+    "cover-tuned/uniform": 39158630,
+    "fastcover-tuned/recent": 38416956,
+    "none": 147491112
+   },
+   "strongest": "tuned/mining-source16-total",
+   "builtin": "fastcover-tuned/recent",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s1",
+      "row": 0,
+      "record_sha256": "c3cf75edfffd44c646ead025757bcdb66d2a9ed1b302f6bd28eb3e28869ce10c",
+      "validation_bytes": 11765173,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s2",
+      "row": 0,
+      "record_sha256": "03d1de52d9a12109d102870e9235840647bb38dcbcca587de2ede235f0d5c17c",
+      "validation_bytes": 12215022,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s3",
+      "row": 0,
+      "record_sha256": "1ca3857b3b93fc9c4b4ea6e5b5250885dfe50e56fbf13cacd8d54f0a5f81c6ef",
+      "validation_bytes": 13003233,
+      "budget": 32768
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-32k-s1",
+      "row": 7,
+      "record_sha256": "6ee1b0991f63228cae251150c9cd5fa5c0dba69354fdc1bb11ef40c74fcd2573",
+      "validation_bytes": 12258708,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-32k-s2",
+      "row": 7,
+      "record_sha256": "1b3a2704d8d75afc5162bb0a8d9ef542f3fdda44773ca94a9b4ee9acca5f532c",
+      "validation_bytes": 12043217,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-32k-s3",
+      "row": 7,
+      "record_sha256": "83628cf7d45eb028caeb1ada43f9c6e0ae5fe9aa0167a6f18d746566e436382a",
+      "validation_bytes": 12146981,
+      "budget": 32768
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-11-25-headroom-rcaeval-re3-tt-logs-window-recent",
+      "row": 0,
+      "record_sha256": "208f1656dfa75d460a9e61411f7594e8ba532a11f0002b8f9065825cb1e0245c",
+      "validation_bytes": 12805652,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-tt-logs-fastcover-tuned-recent-s2",
+      "row": 0,
+      "record_sha256": "2ce8a92ea345ccc2d3a98f7e84ff984cb0681b178c1fb32fce0c1f93e861b83a",
+      "validation_bytes": 12805652,
+      "budget": 32768
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-tt-logs-fastcover-tuned-recent-s3",
+      "row": 0,
+      "record_sha256": "24e76b9347a75a1d3e9b9feb53c65158bd09d62672f420132bbf37c7db263687",
+      "validation_bytes": 12805652,
+      "budget": 32768
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-32k-s1",
+      "row": 0,
+      "record_sha256": "6ee1b0991f63228cae251150c9cd5fa5c0dba69354fdc1bb11ef40c74fcd2573",
+      "validation_bytes": 12806554,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-32k-s2",
+      "row": 0,
+      "record_sha256": "1b3a2704d8d75afc5162bb0a8d9ef542f3fdda44773ca94a9b4ee9acca5f532c",
+      "validation_bytes": 13671039,
+      "budget": 32768
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-32k-s3",
+      "row": 0,
+      "record_sha256": "83628cf7d45eb028caeb1ada43f9c6e0ae5fe9aa0167a6f18d746566e436382a",
+      "validation_bytes": 12912661,
+      "budget": 32768
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re3-tt-logs",
+   "kib": 64,
+   "validation_totals": {
+    "tuned/mining-source1-total": 38392339,
+    "tuned/mining-source2-total": 37583959,
+    "tuned/mining-source2-equal": 38646677,
+    "tuned/mining-source4-total": 36259172,
+    "tuned/mining-source4-equal": 37130058,
+    "tuned/mining-source8-total": 35131945,
+    "tuned/mining-source8-equal": 34965455,
+    "tuned/mining-source16-total": 34225777,
+    "tuned/mining-source16-equal": 34537030,
+    "tuned/mining-source-total": 35882205,
+    "tuned/mining-source-equal": 42515142,
+    "default/mining-source1-total": 38810320,
+    "default/mining-source2-total": 38010610,
+    "default/mining-source2-equal": 38344931,
+    "default/mining-source4-total": 36587111,
+    "default/mining-source4-equal": 37098487,
+    "default/mining-source8-total": 35547085,
+    "default/mining-source8-equal": 35512420,
+    "default/mining-source16-total": 35060379,
+    "default/mining-source16-equal": 35521285,
+    "default/mining-source-total": 37488886,
+    "default/mining-source-equal": 45891565,
+    "cover-tuned/uniform": 38180176,
+    "fastcover-tuned/recent": 37308411,
+    "none": 147491112
+   },
+   "strongest": "tuned/mining-source16-total",
+   "builtin": "fastcover-tuned/recent",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s1",
+      "row": 1,
+      "record_sha256": "c3cf75edfffd44c646ead025757bcdb66d2a9ed1b302f6bd28eb3e28869ce10c",
+      "validation_bytes": 11276805,
+      "budget": 65536
+     },
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s2",
+      "row": 1,
+      "record_sha256": "03d1de52d9a12109d102870e9235840647bb38dcbcca587de2ede235f0d5c17c",
+      "validation_bytes": 11411268,
+      "budget": 65536
+     },
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s3",
+      "row": 1,
+      "record_sha256": "1ca3857b3b93fc9c4b4ea6e5b5250885dfe50e56fbf13cacd8d54f0a5f81c6ef",
+      "validation_bytes": 11224276,
+      "budget": 65536
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-64k-s1",
+      "row": 7,
+      "record_sha256": "1040f6c42d0d5bcff61b8e221d8f25d58741e41198727bc69efc4b531fe3a8c0",
+      "validation_bytes": 11403357,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-64k-s2",
+      "row": 7,
+      "record_sha256": "d53033e4c07cf0eefb88fe1504aa9b63b7542bf0cc48e10317da702d791c2861",
+      "validation_bytes": 11421858,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-64k-s3",
+      "row": 7,
+      "record_sha256": "85da0727434189418361367b6c5ba5a9b9100943a137a797624aa95a402614a8",
+      "validation_bytes": 11400562,
+      "budget": 65536
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-tt-logs-fastcover-tuned-recent-s1",
+      "row": 0,
+      "record_sha256": "4744aafbce0dc66bc0a159dcd966184f121363c7b674412a881990c176e603de",
+      "validation_bytes": 12436137,
+      "budget": 65536
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-tt-logs-fastcover-tuned-recent-s2",
+      "row": 1,
+      "record_sha256": "2ce8a92ea345ccc2d3a98f7e84ff984cb0681b178c1fb32fce0c1f93e861b83a",
+      "validation_bytes": 12436137,
+      "budget": 65536
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-tt-logs-fastcover-tuned-recent-s3",
+      "row": 1,
+      "record_sha256": "24e76b9347a75a1d3e9b9feb53c65158bd09d62672f420132bbf37c7db263687",
+      "validation_bytes": 12436137,
+      "budget": 65536
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-64k-s1",
+      "row": 0,
+      "record_sha256": "1040f6c42d0d5bcff61b8e221d8f25d58741e41198727bc69efc4b531fe3a8c0",
+      "validation_bytes": 12843775,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-64k-s2",
+      "row": 0,
+      "record_sha256": "d53033e4c07cf0eefb88fe1504aa9b63b7542bf0cc48e10317da702d791c2861",
+      "validation_bytes": 12746220,
+      "budget": 65536
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-64k-s3",
+      "row": 0,
+      "record_sha256": "85da0727434189418361367b6c5ba5a9b9100943a137a797624aa95a402614a8",
+      "validation_bytes": 12802344,
+      "budget": 65536
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re3-tt-logs",
+   "kib": 128,
+   "validation_totals": {
+    "tuned/mining-source1-total": 39384771,
+    "tuned/mining-source2-total": 37033012,
+    "tuned/mining-source2-equal": 37135004,
+    "tuned/mining-source4-total": 35114861,
+    "tuned/mining-source4-equal": 35621935,
+    "tuned/mining-source8-total": 33554983,
+    "tuned/mining-source8-equal": 33759209,
+    "tuned/mining-source16-total": 32972093,
+    "tuned/mining-source16-equal": 33233108,
+    "tuned/mining-source-total": 33425140,
+    "tuned/mining-source-equal": 36117564,
+    "default/mining-source1-total": 40190738,
+    "default/mining-source2-total": 38301530,
+    "default/mining-source2-equal": 38089574,
+    "default/mining-source4-total": 36332258,
+    "default/mining-source4-equal": 36543109,
+    "default/mining-source8-total": 34972196,
+    "default/mining-source8-equal": 34936158,
+    "default/mining-source16-total": 34745532,
+    "default/mining-source16-equal": 34457517,
+    "default/mining-source-total": 34691218,
+    "default/mining-source-equal": 38147178,
+    "cover-tuned/uniform": 39224741,
+    "fastcover-tuned/recent": 37611162,
+    "none": 147491112
+   },
+   "strongest": "tuned/mining-source16-total",
+   "builtin": "fastcover-tuned/recent",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s1",
+      "row": 2,
+      "record_sha256": "c3cf75edfffd44c646ead025757bcdb66d2a9ed1b302f6bd28eb3e28869ce10c",
+      "validation_bytes": 10673305,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s2",
+      "row": 2,
+      "record_sha256": "03d1de52d9a12109d102870e9235840647bb38dcbcca587de2ede235f0d5c17c",
+      "validation_bytes": 10592398,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s3",
+      "row": 2,
+      "record_sha256": "1ca3857b3b93fc9c4b4ea6e5b5250885dfe50e56fbf13cacd8d54f0a5f81c6ef",
+      "validation_bytes": 10721668,
+      "budget": 131072
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-128k-s1",
+      "row": 7,
+      "record_sha256": "3c6105a9d9ff5c7e4acd450cef669e0c2c6e417d12d15c734c4b5f8d3bd3167c",
+      "validation_bytes": 10967847,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-128k-s2",
+      "row": 7,
+      "record_sha256": "dd19047a1f33b3c27dad684f9087c2670bfa3f4a62f7f4509d1169102f7dd75a",
+      "validation_bytes": 10943713,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-128k-s3",
+      "row": 7,
+      "record_sha256": "4f4518e4dffd57958b9c838986b84243f52da4b8260a98fe308f8676a6ada5d4",
+      "validation_bytes": 11060533,
+      "budget": 131072
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-tt-logs-fastcover-tuned-recent-s1",
+      "row": 1,
+      "record_sha256": "4744aafbce0dc66bc0a159dcd966184f121363c7b674412a881990c176e603de",
+      "validation_bytes": 12537054,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-tt-logs-fastcover-tuned-recent-s2",
+      "row": 2,
+      "record_sha256": "2ce8a92ea345ccc2d3a98f7e84ff984cb0681b178c1fb32fce0c1f93e861b83a",
+      "validation_bytes": 12537054,
+      "budget": 131072
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-tt-logs-fastcover-tuned-recent-s3",
+      "row": 2,
+      "record_sha256": "24e76b9347a75a1d3e9b9feb53c65158bd09d62672f420132bbf37c7db263687",
+      "validation_bytes": 12537054,
+      "budget": 131072
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-128k-s1",
+      "row": 0,
+      "record_sha256": "3c6105a9d9ff5c7e4acd450cef669e0c2c6e417d12d15c734c4b5f8d3bd3167c",
+      "validation_bytes": 13321271,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-128k-s2",
+      "row": 0,
+      "record_sha256": "dd19047a1f33b3c27dad684f9087c2670bfa3f4a62f7f4509d1169102f7dd75a",
+      "validation_bytes": 13058543,
+      "budget": 131072
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-128k-s3",
+      "row": 0,
+      "record_sha256": "4f4518e4dffd57958b9c838986b84243f52da4b8260a98fe308f8676a6ada5d4",
+      "validation_bytes": 13004957,
+      "budget": 131072
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re3-tt-logs",
+   "kib": 256,
+   "validation_totals": {
+    "tuned/mining-source1-total": 37946775,
+    "tuned/mining-source2-total": 38484488,
+    "tuned/mining-source2-equal": 38491679,
+    "tuned/mining-source4-total": 35139422,
+    "tuned/mining-source4-equal": 35435795,
+    "tuned/mining-source8-total": 33244348,
+    "tuned/mining-source8-equal": 33461372,
+    "tuned/mining-source16-total": 33134736,
+    "tuned/mining-source16-equal": 32307411,
+    "tuned/mining-source-total": 32940214,
+    "tuned/mining-source-equal": 33820481,
+    "default/mining-source1-total": 39036401,
+    "default/mining-source2-total": 39666848,
+    "default/mining-source2-equal": 39803499,
+    "default/mining-source4-total": 36745735,
+    "default/mining-source4-equal": 36600804,
+    "default/mining-source8-total": 34956010,
+    "default/mining-source8-equal": 35001742,
+    "default/mining-source16-total": 34542658,
+    "default/mining-source16-equal": 34062496,
+    "default/mining-source-total": 34803872,
+    "default/mining-source-equal": 35076760,
+    "cover-tuned/uniform": 37986554,
+    "fastcover-tuned/recent": 36651402,
+    "none": 147491112
+   },
+   "strongest": "tuned/mining-source16-equal",
+   "builtin": "fastcover-tuned/recent",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s1",
+      "row": 3,
+      "record_sha256": "c3cf75edfffd44c646ead025757bcdb66d2a9ed1b302f6bd28eb3e28869ce10c",
+      "validation_bytes": 10548119,
+      "budget": 262144
+     },
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s2",
+      "row": 3,
+      "record_sha256": "03d1de52d9a12109d102870e9235840647bb38dcbcca587de2ede235f0d5c17c",
+      "validation_bytes": 10489368,
+      "budget": 262144
+     },
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s3",
+      "row": 3,
+      "record_sha256": "1ca3857b3b93fc9c4b4ea6e5b5250885dfe50e56fbf13cacd8d54f0a5f81c6ef",
+      "validation_bytes": 10411562,
+      "budget": 262144
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-256k-s1",
+      "row": 8,
+      "record_sha256": "b57ee74abe2ebdd0c76d7cd2734af7679a644b491f58b82dfe11ae4c503d1a3e",
+      "validation_bytes": 10827717,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-256k-s2",
+      "row": 8,
+      "record_sha256": "4b80a59a9f6fefa63f2e94caf783b7ebe156c42c73d5db53b41ab2332d9fd3ff",
+      "validation_bytes": 10712264,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-256k-s3",
+      "row": 8,
+      "record_sha256": "5b14fe55bbdab1e5fefb6770d8d46dde84f3d7b9c162857b775b8849eb8cfd10",
+      "validation_bytes": 10767430,
+      "budget": 262144
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-tt-logs-fastcover-tuned-recent-s1",
+      "row": 2,
+      "record_sha256": "4744aafbce0dc66bc0a159dcd966184f121363c7b674412a881990c176e603de",
+      "validation_bytes": 12217134,
+      "budget": 262144
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-tt-logs-fastcover-tuned-recent-s2",
+      "row": 3,
+      "record_sha256": "2ce8a92ea345ccc2d3a98f7e84ff984cb0681b178c1fb32fce0c1f93e861b83a",
+      "validation_bytes": 12217134,
+      "budget": 262144
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-tt-logs-fastcover-tuned-recent-s3",
+      "row": 3,
+      "record_sha256": "24e76b9347a75a1d3e9b9feb53c65158bd09d62672f420132bbf37c7db263687",
+      "validation_bytes": 12217134,
+      "budget": 262144
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-256k-s1",
+      "row": 0,
+      "record_sha256": "b57ee74abe2ebdd0c76d7cd2734af7679a644b491f58b82dfe11ae4c503d1a3e",
+      "validation_bytes": 12576627,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-256k-s2",
+      "row": 0,
+      "record_sha256": "4b80a59a9f6fefa63f2e94caf783b7ebe156c42c73d5db53b41ab2332d9fd3ff",
+      "validation_bytes": 12666740,
+      "budget": 262144
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-256k-s3",
+      "row": 0,
+      "record_sha256": "5b14fe55bbdab1e5fefb6770d8d46dde84f3d7b9c162857b775b8849eb8cfd10",
+      "validation_bytes": 12703408,
+      "budget": 262144
+     }
+    ]
+   }
+  },
+  {
+   "corpus": "rcaeval-re3-tt-logs",
+   "kib": 512,
+   "validation_totals": {
+    "tuned/mining-source1-total": 38082083,
+    "tuned/mining-source2-total": 37190479,
+    "tuned/mining-source2-equal": 36952747,
+    "tuned/mining-source4-total": 36157476,
+    "tuned/mining-source4-equal": 36882990,
+    "tuned/mining-source8-total": 33222851,
+    "tuned/mining-source8-equal": 33354942,
+    "tuned/mining-source16-total": 32815979,
+    "tuned/mining-source16-equal": 32413735,
+    "tuned/mining-source-total": 32854576,
+    "tuned/mining-source-equal": 32828599,
+    "default/mining-source1-total": 39739440,
+    "default/mining-source2-total": 38901740,
+    "default/mining-source2-equal": 38604672,
+    "default/mining-source4-total": 37759994,
+    "default/mining-source4-equal": 38282831,
+    "default/mining-source8-total": 35073772,
+    "default/mining-source8-equal": 35130678,
+    "default/mining-source16-total": 34620688,
+    "default/mining-source16-equal": 34328601,
+    "default/mining-source-total": 34817524,
+    "default/mining-source-equal": 34275127,
+    "cover-tuned/uniform": 38105236,
+    "fastcover-tuned/recent": 38048295,
+    "none": 147491112
+   },
+   "strongest": "tuned/mining-source16-equal",
+   "builtin": "fastcover-tuned/recent",
+   "roles": {
+    "method": [
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s1",
+      "row": 4,
+      "record_sha256": "c3cf75edfffd44c646ead025757bcdb66d2a9ed1b302f6bd28eb3e28869ce10c",
+      "validation_bytes": 10377092,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s2",
+      "row": 4,
+      "record_sha256": "03d1de52d9a12109d102870e9235840647bb38dcbcca587de2ede235f0d5c17c",
+      "validation_bytes": 10499402,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s3",
+      "row": 4,
+      "record_sha256": "1ca3857b3b93fc9c4b4ea6e5b5250885dfe50e56fbf13cacd8d54f0a5f81c6ef",
+      "validation_bytes": 10396538,
+      "budget": 524288
+     }
+    ],
+    "strongest": [
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-512k-s1",
+      "row": 8,
+      "record_sha256": "cfc0afbca546418a544349157b9bd968234bb1655006a94146e15aca56daec7e",
+      "validation_bytes": 10807400,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-512k-s2",
+      "row": 8,
+      "record_sha256": "b30f68b27f5e9b9e09e5ea92376373b7d258d48c7276a6b87cf3df9d547821e8",
+      "validation_bytes": 10822114,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-512k-s3",
+      "row": 8,
+      "record_sha256": "cbbaa2b8794b37d6262bd8083a659a2125f048595add35274f531272b250dd23",
+      "validation_bytes": 10784221,
+      "budget": 524288
+     }
+    ],
+    "builtin": [
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-tt-logs-fastcover-tuned-recent-s1",
+      "row": 3,
+      "record_sha256": "4744aafbce0dc66bc0a159dcd966184f121363c7b674412a881990c176e603de",
+      "validation_bytes": 12682765,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-tt-logs-fastcover-tuned-recent-s2",
+      "row": 4,
+      "record_sha256": "2ce8a92ea345ccc2d3a98f7e84ff984cb0681b178c1fb32fce0c1f93e861b83a",
+      "validation_bytes": 12682765,
+      "budget": 524288
+     },
+     {
+      "run": "2026-12-03-y1r5-rcaeval-re3-tt-logs-fastcover-tuned-recent-s3",
+      "row": 4,
+      "record_sha256": "24e76b9347a75a1d3e9b9feb53c65158bd09d62672f420132bbf37c7db263687",
+      "validation_bytes": 12682765,
+      "budget": 524288
+     }
+    ],
+    "single": [
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-512k-s1",
+      "row": 0,
+      "record_sha256": "cfc0afbca546418a544349157b9bd968234bb1655006a94146e15aca56daec7e",
+      "validation_bytes": 12792437,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-512k-s2",
+      "row": 0,
+      "record_sha256": "b30f68b27f5e9b9e09e5ea92376373b7d258d48c7276a6b87cf3df9d547821e8",
+      "validation_bytes": 12615433,
+      "budget": 524288
+     },
+     {
+      "run": "2026-11-26-curve-rcaeval-re3-tt-logs-512k-s3",
+      "row": 0,
+      "record_sha256": "cbbaa2b8794b37d6262bd8083a659a2125f048595add35274f531272b250dd23",
+      "validation_bytes": 12674213,
+      "budget": 524288
+     }
+    ]
+   }
+  }
+ ]
+}

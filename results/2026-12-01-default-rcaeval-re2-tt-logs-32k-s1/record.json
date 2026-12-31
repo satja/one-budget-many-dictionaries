@@ -1,0 +1,3836 @@
+{
+ "run_id": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1",
+ "kind": "diagnostic",
+ "script": "scripts/multidict.py",
+ "dataset": {
+  "corpus_id": "rcaeval-re2-tt-logs",
+  "records_sha256": "ac05d1e451295dd9cb9dd4fda9d5ce8e9a0901acd948a3990ad3fac52a2303f0",
+  "split_version": "v1"
+ },
+ "data_scored": {
+  "block": "validation",
+  "start": 10645826,
+  "end": 12774991,
+  "n_records": 2129165
+ },
+ "seed": 1,
+ "development_size": 32768,
+ "sample_multiple": 100,
+ "trainer": "default",
+ "exclude_heldout": false,
+ "protocol_version": "v1-draft.2",
+ "compression_level": 3,
+ "frame_settings": {
+  "format": "zstd1",
+  "magic_number": true,
+  "checksum": false,
+  "content_size": true,
+  "dict_id": true
+ },
+ "zstd": {
+  "libzstd": "1.5.7"
+ },
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "load_average": {
+  "start": [
+   1.12,
+   1.48,
+   2.38
+  ],
+  "end": [
+   1.5,
+   1.49,
+   2.22
+  ]
+ },
+ "provenance": {
+  "script": "scripts/multidict.py",
+  "git_commit": "a74883764ea6fb9a39da573b84147e749c64cef9",
+  "created_utc": "2026-12-01T14:45:35+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "wall_seconds": 176.5,
+ "skipped": [
+  {
+   "training": "mining",
+   "grouping": "source",
+   "budget": "total",
+   "reason": "51 groups do not fit 32768 bytes with a 1024-byte floor"
+  },
+  {
+   "training": "mining",
+   "grouping": "source",
+   "budget": "equal",
+   "reason": "51 groups do not fit 32768 bytes with a 1024-byte floor"
+  }
+ ],
+ "results": [
+  {
+   "label": "mining-source1-total",
+   "training": "mining",
+   "grouping": "source:1",
+   "budget": "total",
+   "n_groups": 1,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 173417268,
+   "raw_bytes": 1113719385,
+   "n_records": 2129165,
+   "seconds": 11.7,
+   "groups": [
+    {
+     "group": "*rest*",
+     "n_members": 51,
+     "members": [
+      "ts-seat-service",
+      "ts-order-other-service",
+      "ts-basic-service",
+      "ts-travel2-service",
+      "ts-travel-service",
+      "ts-order-service",
+      "ts-route-service",
+      "ts-auth-service",
+      "ts-ui-dashboard",
+      "ts-price-service",
+      "ts-preserve-service",
+      "ts-preserve-other-service",
+      "ts-food-service",
+      "ts-consign-service",
+      "ts-security-service",
+      "ts-contacts-service",
+      "ts-admin-travel-service",
+      "ts-admin-basic-info-service",
+      "ts-food-map-service",
+      "ts-inside-payment-service",
+      "ts-assurance-service",
+      "ts-station-mongo",
+      "ts-route-mongo",
+      "ts-order-other-mongo",
+      "ts-train-mongo",
+      "ts-price-mongo",
+      "ts-auth-mongo",
+      "ts-config-mongo",
+      "ts-travel-mongo",
+      "ts-travel2-mongo",
+      "ts-order-mongo",
+      "ts-inside-payment-mongo",
+      "ts-contacts-mongo",
+      "ts-consign-price-mongo",
+      "ts-security-mongo",
+      "ts-consign-mongo",
+      "ts-food-map-mongo",
+      "ts-assurance-mongo",
+      "ts-user-mongo",
+      "ts-food-mongo",
+      "ts-payment-mongo",
+      "ts-preserve-other-mongo",
+      "ts-ticket-office-mongo",
+      "ts-notification-mongo",
+      "ts-preserve-mongo",
+      "ts-ticketinfo-service",
+      "ts-config-service",
+      "ts-station-service",
+      "ts-train-service",
+      "ts-user-service"
+     ],
+     "members_sha256": "c9342c5848b3f06d94aa948757e6ccba02fd45bc14b8a1345b86ec9a9d5823d4",
+     "mining_bytes": 4497970964,
+     "dict_size": 32768,
+     "train_records": 6205,
+     "train_bytes": 3154497,
+     "feedback_records": 41053,
+     "eval_records": 2129165,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.162608
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source1-total/g0.dict",
+      "bytes": 32768,
+      "dict_id": 32768,
+      "sha256": "f18ddf8b66653c1544e64f6ccacda1cdb89360927cd23de59af0d6d9a557b52f"
+     },
+     "eval": {
+      "n_records": 2129165,
+      "raw_bytes": 1113719385,
+      "compressed_bytes": 173417268,
+      "frame_header_bytes": 18029042,
+      "compressed_bytes_excl_header": 155388226,
+      "ratio": 6.422194270757396,
+      "sections": {
+       "frame_header": 18029042,
+       "block_headers": 6387495,
+       "literals_section": 65631862,
+       "sequences_section": 83368869
+      },
+      "literal_bytes_regenerated": 112384719
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source2-total",
+   "training": "mining",
+   "grouping": "source:2",
+   "budget": "total",
+   "n_groups": 2,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 169281234,
+   "raw_bytes": 1113719385,
+   "n_records": 2129165,
+   "seconds": 13.0,
+   "groups": [
+    {
+     "group": "ts-seat-service",
+     "n_members": 1,
+     "members": [
+      "ts-seat-service"
+     ],
+     "members_sha256": "932f30e0e4e0e55fd49b56b703dc0956a29fc3f02f42c77763f47fa6a5b6dcee",
+     "mining_bytes": 1505511169,
+     "dict_size": 10967,
+     "train_records": 983,
+     "train_bytes": 1237726,
+     "feedback_records": 4969,
+     "eval_records": 340096,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.056664
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source2-total/g0.dict",
+      "bytes": 10967,
+      "dict_id": 32768,
+      "sha256": "f2f19c609915ce4d5d18ba67aab758d7413dae9d4f02cd24888c3b84806c7262"
+     },
+     "eval": {
+      "n_records": 340096,
+      "raw_bytes": 376154662,
+      "compressed_bytes": 42455692,
+      "frame_header_bytes": 3009891,
+      "compressed_bytes_excl_header": 39445801,
+      "ratio": 8.859934776236836,
+      "sections": {
+       "frame_header": 3009891,
+       "block_headers": 1020288,
+       "literals_section": 15747480,
+       "sequences_section": 22678033
+      },
+      "literal_bytes_regenerated": 29921421
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 50,
+     "members": [
+      "ts-order-other-service",
+      "ts-basic-service",
+      "ts-travel2-service",
+      "ts-travel-service",
+      "ts-order-service",
+      "ts-route-service",
+      "ts-auth-service",
+      "ts-ui-dashboard",
+      "ts-price-service",
+      "ts-preserve-service",
+      "ts-preserve-other-service",
+      "ts-food-service",
+      "ts-consign-service",
+      "ts-security-service",
+      "ts-contacts-service",
+      "ts-admin-travel-service",
+      "ts-admin-basic-info-service",
+      "ts-food-map-service",
+      "ts-inside-payment-service",
+      "ts-assurance-service",
+      "ts-station-mongo",
+      "ts-route-mongo",
+      "ts-order-other-mongo",
+      "ts-train-mongo",
+      "ts-price-mongo",
+      "ts-auth-mongo",
+      "ts-config-mongo",
+      "ts-travel-mongo",
+      "ts-travel2-mongo",
+      "ts-order-mongo",
+      "ts-inside-payment-mongo",
+      "ts-contacts-mongo",
+      "ts-consign-price-mongo",
+      "ts-security-mongo",
+      "ts-consign-mongo",
+      "ts-food-map-mongo",
+      "ts-assurance-mongo",
+      "ts-user-mongo",
+      "ts-food-mongo",
+      "ts-payment-mongo",
+      "ts-preserve-other-mongo",
+      "ts-ticket-office-mongo",
+      "ts-notification-mongo",
+      "ts-preserve-mongo",
+      "ts-ticketinfo-service",
+      "ts-config-service",
+      "ts-station-service",
+      "ts-train-service",
+      "ts-user-service",
+      "ts-consign-price-service"
+     ],
+     "members_sha256": "f468010877ae9dd83b590e95d9422be87ad9cf209c799b15a68a69a61aa94775",
+     "mining_bytes": 2992459795,
+     "dict_size": 21801,
+     "train_records": 5223,
+     "train_bytes": 2228528,
+     "feedback_records": 36084,
+     "eval_records": 1789069,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.131478
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source2-total/g1.dict",
+      "bytes": 21801,
+      "dict_id": 32769,
+      "sha256": "2e7e2c3829d4ce8a2178e8199531e8cbbcb6c18f82626a676ed8e35bfe7ec1a6"
+     },
+     "eval": {
+      "n_records": 1789069,
+      "raw_bytes": 737564723,
+      "compressed_bytes": 126825542,
+      "frame_header_bytes": 15019151,
+      "compressed_bytes_excl_header": 111806391,
+      "ratio": 5.815585026240219,
+      "sections": {
+       "frame_header": 15019151,
+       "block_headers": 5367207,
+       "literals_section": 50427546,
+       "sequences_section": 56011638
+      },
+      "literal_bytes_regenerated": 82405568
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source2-equal",
+   "training": "mining",
+   "grouping": "source:2",
+   "budget": "equal",
+   "n_groups": 2,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 172041910,
+   "raw_bytes": 1113719385,
+   "n_records": 2129165,
+   "seconds": 13.0,
+   "groups": [
+    {
+     "group": "ts-seat-service",
+     "n_members": 1,
+     "members": [
+      "ts-seat-service"
+     ],
+     "members_sha256": "932f30e0e4e0e55fd49b56b703dc0956a29fc3f02f42c77763f47fa6a5b6dcee",
+     "mining_bytes": 1505511169,
+     "dict_size": 16384,
+     "train_records": 1468,
+     "train_bytes": 1687865,
+     "feedback_records": 4969,
+     "eval_records": 340096,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.079519
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source2-equal/g0.dict",
+      "bytes": 16384,
+      "dict_id": 32768,
+      "sha256": "ddcaddaa001794c531b336069a6a97e3f71dced8230fad9bfc7491c1a330b85a"
+     },
+     "eval": {
+      "n_records": 340096,
+      "raw_bytes": 376154662,
+      "compressed_bytes": 41733313,
+      "frame_header_bytes": 3009891,
+      "compressed_bytes_excl_header": 38723422,
+      "ratio": 9.013295014464823,
+      "sections": {
+       "frame_header": 3009891,
+       "block_headers": 1020288,
+       "literals_section": 18005793,
+       "sequences_section": 19697341
+      },
+      "literal_bytes_regenerated": 34915575
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 50,
+     "members": [
+      "ts-order-other-service",
+      "ts-basic-service",
+      "ts-travel2-service",
+      "ts-travel-service",
+      "ts-order-service",
+      "ts-route-service",
+      "ts-auth-service",
+      "ts-ui-dashboard",
+      "ts-price-service",
+      "ts-preserve-service",
+      "ts-preserve-other-service",
+      "ts-food-service",
+      "ts-consign-service",
+      "ts-security-service",
+      "ts-contacts-service",
+      "ts-admin-travel-service",
+      "ts-admin-basic-info-service",
+      "ts-food-map-service",
+      "ts-inside-payment-service",
+      "ts-assurance-service",
+      "ts-station-mongo",
+      "ts-route-mongo",
+      "ts-order-other-mongo",
+      "ts-train-mongo",
+      "ts-price-mongo",
+      "ts-auth-mongo",
+      "ts-config-mongo",
+      "ts-travel-mongo",
+      "ts-travel2-mongo",
+      "ts-order-mongo",
+      "ts-inside-payment-mongo",
+      "ts-contacts-mongo",
+      "ts-consign-price-mongo",
+      "ts-security-mongo",
+      "ts-consign-mongo",
+      "ts-food-map-mongo",
+      "ts-assurance-mongo",
+      "ts-user-mongo",
+      "ts-food-mongo",
+      "ts-payment-mongo",
+      "ts-preserve-other-mongo",
+      "ts-ticket-office-mongo",
+      "ts-notification-mongo",
+      "ts-preserve-mongo",
+      "ts-ticketinfo-service",
+      "ts-config-service",
+      "ts-station-service",
+      "ts-train-service",
+      "ts-user-service",
+      "ts-consign-price-service"
+     ],
+     "members_sha256": "f468010877ae9dd83b590e95d9422be87ad9cf209c799b15a68a69a61aa94775",
+     "mining_bytes": 2992459795,
+     "dict_size": 16384,
+     "train_records": 3925,
+     "train_bytes": 1849114,
+     "feedback_records": 36084,
+     "eval_records": 1789069,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.102799
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source2-equal/g1.dict",
+      "bytes": 16384,
+      "dict_id": 32769,
+      "sha256": "c19766dd7b5ea74b7eeba7897f0a7ecd7b6a1511ab40150665e71d4e160a9474"
+     },
+     "eval": {
+      "n_records": 1789069,
+      "raw_bytes": 737564723,
+      "compressed_bytes": 130308597,
+      "frame_header_bytes": 15019151,
+      "compressed_bytes_excl_header": 115289446,
+      "ratio": 5.660138624621981,
+      "sections": {
+       "frame_header": 15019151,
+       "block_headers": 5367207,
+       "literals_section": 51985556,
+       "sequences_section": 57936683
+      },
+      "literal_bytes_regenerated": 84065713
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source4-total",
+   "training": "mining",
+   "grouping": "source:4",
+   "budget": "total",
+   "n_groups": 4,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 171723612,
+   "raw_bytes": 1113719385,
+   "n_records": 2129165,
+   "seconds": 15.9,
+   "groups": [
+    {
+     "group": "ts-seat-service",
+     "n_members": 1,
+     "members": [
+      "ts-seat-service"
+     ],
+     "members_sha256": "932f30e0e4e0e55fd49b56b703dc0956a29fc3f02f42c77763f47fa6a5b6dcee",
+     "mining_bytes": 1505511169,
+     "dict_size": 10967,
+     "train_records": 983,
+     "train_bytes": 1237726,
+     "feedback_records": 4969,
+     "eval_records": 340096,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.057707
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source4-total/g0.dict",
+      "bytes": 10967,
+      "dict_id": 32769,
+      "sha256": "c4211f7496b943b6fad442896490b7eb1300c7d89b8094f2c9d9d83ad4c6991b"
+     },
+     "eval": {
+      "n_records": 340096,
+      "raw_bytes": 376154662,
+      "compressed_bytes": 42455692,
+      "frame_header_bytes": 3009891,
+      "compressed_bytes_excl_header": 39445801,
+      "ratio": 8.859934776236836,
+      "sections": {
+       "frame_header": 3009891,
+       "block_headers": 1020288,
+       "literals_section": 15747480,
+       "sequences_section": 22678033
+      },
+      "literal_bytes_regenerated": 29921421
+     }
+    },
+    {
+     "group": "ts-order-other-service",
+     "n_members": 1,
+     "members": [
+      "ts-order-other-service"
+     ],
+     "members_sha256": "a2ee949df01a9bd223b484c4a068c61eb36961e404867ddfc8b0c6ec24c71bce",
+     "mining_bytes": 846845616,
+     "dict_size": 6169,
+     "train_records": 235,
+     "train_bytes": 643360,
+     "feedback_records": 1288,
+     "eval_records": 82698,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.033176
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source4-total/g1.dict",
+      "bytes": 6169,
+      "dict_id": 32768,
+      "sha256": "8799de7c67dfa5301ed0a29cef129f5e8801e64b776273053f590637067a4374"
+     },
+     "eval": {
+      "n_records": 82698,
+      "raw_bytes": 185072372,
+      "compressed_bytes": 19962695,
+      "frame_header_bytes": 725560,
+      "compressed_bytes_excl_header": 19237135,
+      "ratio": 9.270911167054349,
+      "sections": {
+       "frame_header": 725560,
+       "block_headers": 248094,
+       "literals_section": 8208454,
+       "sequences_section": 10780587
+      },
+      "literal_bytes_regenerated": 16437790
+     }
+    },
+    {
+     "group": "ts-basic-service",
+     "n_members": 1,
+     "members": [
+      "ts-basic-service"
+     ],
+     "members_sha256": "dcf89ac9387c543ba22ccee707e33d07a205e2762745aa79b0f632aecc843982",
+     "mining_bytes": 468623087,
+     "dict_size": 3413,
+     "train_records": 1333,
+     "train_bytes": 340915,
+     "feedback_records": 7537,
+     "eval_records": 456041,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.031952
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source4-total/g2.dict",
+      "bytes": 3413,
+      "dict_id": 32770,
+      "sha256": "239aeef4775f8da881b20c3332f176ffe978e556371d09f8a2c58d42d3e6d280"
+     },
+     "eval": {
+      "n_records": 456041,
+      "raw_bytes": 116829566,
+      "compressed_bytes": 23712839,
+      "frame_header_bytes": 3723346,
+      "compressed_bytes_excl_header": 19989493,
+      "ratio": 4.926848531295641,
+      "sections": {
+       "frame_header": 3723346,
+       "block_headers": 1368123,
+       "literals_section": 10512853,
+       "sequences_section": 8108517
+      },
+      "literal_bytes_regenerated": 16078267
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 48,
+     "members": [
+      "ts-travel2-service",
+      "ts-travel-service",
+      "ts-order-service",
+      "ts-route-service",
+      "ts-auth-service",
+      "ts-ui-dashboard",
+      "ts-price-service",
+      "ts-preserve-service",
+      "ts-preserve-other-service",
+      "ts-food-service",
+      "ts-consign-service",
+      "ts-security-service",
+      "ts-contacts-service",
+      "ts-admin-travel-service",
+      "ts-admin-basic-info-service",
+      "ts-food-map-service",
+      "ts-inside-payment-service",
+      "ts-assurance-service",
+      "ts-station-mongo",
+      "ts-route-mongo",
+      "ts-order-other-mongo",
+      "ts-train-mongo",
+      "ts-price-mongo",
+      "ts-auth-mongo",
+      "ts-config-mongo",
+      "ts-travel-mongo",
+      "ts-travel2-mongo",
+      "ts-order-mongo",
+      "ts-inside-payment-mongo",
+      "ts-contacts-mongo",
+      "ts-consign-price-mongo",
+      "ts-security-mongo",
+      "ts-consign-mongo",
+      "ts-food-map-mongo",
+      "ts-assurance-mongo",
+      "ts-user-mongo",
+      "ts-food-mongo",
+      "ts-payment-mongo",
+      "ts-preserve-other-mongo",
+      "ts-ticket-office-mongo",
+      "ts-notification-mongo",
+      "ts-preserve-mongo",
+      "ts-ticketinfo-service",
+      "ts-config-service",
+      "ts-station-service",
+      "ts-train-service",
+      "ts-user-service",
+      "ts-consign-price-service"
+     ],
+     "members_sha256": "3d1e135ad546029c9d9af60bd43ce45249e0e17bffa0801c6a5ed807012b70dc",
+     "mining_bytes": 1676991092,
+     "dict_size": 12219,
+     "train_records": 3656,
+     "train_bytes": 1266371,
+     "feedback_records": 27259,
+     "eval_records": 1250330,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.101847
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source4-total/g3.dict",
+      "bytes": 12219,
+      "dict_id": 32771,
+      "sha256": "8195cb8381a71f24b39c55b578c8be0f855704a988ad897d96b506cdff2f3cd7"
+     },
+     "eval": {
+      "n_records": 1250330,
+      "raw_bytes": 435662785,
+      "compressed_bytes": 85592386,
+      "frame_header_bytes": 10570245,
+      "compressed_bytes_excl_header": 75022141,
+      "ratio": 5.089971262163436,
+      "sections": {
+       "frame_header": 10570245,
+       "block_headers": 3750990,
+       "literals_section": 30851465,
+       "sequences_section": 40419686
+      },
+      "literal_bytes_regenerated": 46803902
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source4-equal",
+   "training": "mining",
+   "grouping": "source:4",
+   "budget": "equal",
+   "n_groups": 4,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 171224481,
+   "raw_bytes": 1113719385,
+   "n_records": 2129165,
+   "seconds": 15.8,
+   "groups": [
+    {
+     "group": "ts-seat-service",
+     "n_members": 1,
+     "members": [
+      "ts-seat-service"
+     ],
+     "members_sha256": "932f30e0e4e0e55fd49b56b703dc0956a29fc3f02f42c77763f47fa6a5b6dcee",
+     "mining_bytes": 1505511169,
+     "dict_size": 8192,
+     "train_records": 734,
+     "train_bytes": 896396,
+     "feedback_records": 4969,
+     "eval_records": 340096,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.042942
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source4-equal/g0.dict",
+      "bytes": 8192,
+      "dict_id": 32769,
+      "sha256": "50e4553a8641ffa756b43d344b48ab7fc405fdb12554407521ee053a55f60e95"
+     },
+     "eval": {
+      "n_records": 340096,
+      "raw_bytes": 376154662,
+      "compressed_bytes": 42023464,
+      "frame_header_bytes": 3009891,
+      "compressed_bytes_excl_header": 39013573,
+      "ratio": 8.95106272057915,
+      "sections": {
+       "frame_header": 3009891,
+       "block_headers": 1020288,
+       "literals_section": 16620467,
+       "sequences_section": 21372818
+      },
+      "literal_bytes_regenerated": 31891894
+     }
+    },
+    {
+     "group": "ts-order-other-service",
+     "n_members": 1,
+     "members": [
+      "ts-order-other-service"
+     ],
+     "members_sha256": "a2ee949df01a9bd223b484c4a068c61eb36961e404867ddfc8b0c6ec24c71bce",
+     "mining_bytes": 846845616,
+     "dict_size": 8192,
+     "train_records": 312,
+     "train_bytes": 910147,
+     "feedback_records": 1288,
+     "eval_records": 82698,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.041128
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source4-equal/g1.dict",
+      "bytes": 8192,
+      "dict_id": 32768,
+      "sha256": "763d93a8431ce55c60e0317f6000772379b9fe1b3ecf4ec827597046a942e805"
+     },
+     "eval": {
+      "n_records": 82698,
+      "raw_bytes": 185072372,
+      "compressed_bytes": 18698367,
+      "frame_header_bytes": 725560,
+      "compressed_bytes_excl_header": 17972807,
+      "ratio": 9.897782624546839,
+      "sections": {
+       "frame_header": 725560,
+       "block_headers": 248094,
+       "literals_section": 7990357,
+       "sequences_section": 9734356
+      },
+      "literal_bytes_regenerated": 16053236
+     }
+    },
+    {
+     "group": "ts-basic-service",
+     "n_members": 1,
+     "members": [
+      "ts-basic-service"
+     ],
+     "members_sha256": "dcf89ac9387c543ba22ccee707e33d07a205e2762745aa79b0f632aecc843982",
+     "mining_bytes": 468623087,
+     "dict_size": 8192,
+     "train_records": 3198,
+     "train_bytes": 822295,
+     "feedback_records": 7537,
+     "eval_records": 456041,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.058046
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source4-equal/g2.dict",
+      "bytes": 8192,
+      "dict_id": 32771,
+      "sha256": "0600b62ede02a12be9a3be9c7e032c933694875d7e5004561f7b522dfd991417"
+     },
+     "eval": {
+      "n_records": 456041,
+      "raw_bytes": 116829566,
+      "compressed_bytes": 21873744,
+      "frame_header_bytes": 3723346,
+      "compressed_bytes_excl_header": 18150398,
+      "ratio": 5.341086829945527,
+      "sections": {
+       "frame_header": 3723346,
+       "block_headers": 1368123,
+       "literals_section": 8093032,
+       "sequences_section": 8689243
+      },
+      "literal_bytes_regenerated": 12559033
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 48,
+     "members": [
+      "ts-travel2-service",
+      "ts-travel-service",
+      "ts-order-service",
+      "ts-route-service",
+      "ts-auth-service",
+      "ts-ui-dashboard",
+      "ts-price-service",
+      "ts-preserve-service",
+      "ts-preserve-other-service",
+      "ts-food-service",
+      "ts-consign-service",
+      "ts-security-service",
+      "ts-contacts-service",
+      "ts-admin-travel-service",
+      "ts-admin-basic-info-service",
+      "ts-food-map-service",
+      "ts-inside-payment-service",
+      "ts-assurance-service",
+      "ts-station-mongo",
+      "ts-route-mongo",
+      "ts-order-other-mongo",
+      "ts-train-mongo",
+      "ts-price-mongo",
+      "ts-auth-mongo",
+      "ts-config-mongo",
+      "ts-travel-mongo",
+      "ts-travel2-mongo",
+      "ts-order-mongo",
+      "ts-inside-payment-mongo",
+      "ts-contacts-mongo",
+      "ts-consign-price-mongo",
+      "ts-security-mongo",
+      "ts-consign-mongo",
+      "ts-food-map-mongo",
+      "ts-assurance-mongo",
+      "ts-user-mongo",
+      "ts-food-mongo",
+      "ts-payment-mongo",
+      "ts-preserve-other-mongo",
+      "ts-ticket-office-mongo",
+      "ts-notification-mongo",
+      "ts-preserve-mongo",
+      "ts-ticketinfo-service",
+      "ts-config-service",
+      "ts-station-service",
+      "ts-train-service",
+      "ts-user-service",
+      "ts-consign-price-service"
+     ],
+     "members_sha256": "3d1e135ad546029c9d9af60bd43ce45249e0e17bffa0801c6a5ed807012b70dc",
+     "mining_bytes": 1676991092,
+     "dict_size": 8192,
+     "train_records": 2451,
+     "train_bytes": 886520,
+     "feedback_records": 27259,
+     "eval_records": 1250330,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.062763
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source4-equal/g3.dict",
+      "bytes": 8192,
+      "dict_id": 32770,
+      "sha256": "82092f2c52de8877a7de5dbdc5bc968810bef9800b6d2a2d87323315e30ef9fa"
+     },
+     "eval": {
+      "n_records": 1250330,
+      "raw_bytes": 435662785,
+      "compressed_bytes": 88628906,
+      "frame_header_bytes": 10570245,
+      "compressed_bytes_excl_header": 78058661,
+      "ratio": 4.915583466640105,
+      "sections": {
+       "frame_header": 10570245,
+       "block_headers": 3750990,
+       "literals_section": 35534084,
+       "sequences_section": 38773587
+      },
+      "literal_bytes_regenerated": 53178852
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source8-total",
+   "training": "mining",
+   "grouping": "source:8",
+   "budget": "total",
+   "n_groups": 8,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 173614640,
+   "raw_bytes": 1113719385,
+   "n_records": 2129165,
+   "seconds": 20.0,
+   "groups": [
+    {
+     "group": "ts-seat-service",
+     "n_members": 1,
+     "members": [
+      "ts-seat-service"
+     ],
+     "members_sha256": "932f30e0e4e0e55fd49b56b703dc0956a29fc3f02f42c77763f47fa6a5b6dcee",
+     "mining_bytes": 1505511169,
+     "dict_size": 10972,
+     "train_records": 983,
+     "train_bytes": 1237726,
+     "feedback_records": 4969,
+     "eval_records": 340096,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.074767
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-total/g0.dict",
+      "bytes": 10972,
+      "dict_id": 32771,
+      "sha256": "451b056393a0554fbfff9421fc937b6a75bb47d778cc671c8e1a02337973c304"
+     },
+     "eval": {
+      "n_records": 340096,
+      "raw_bytes": 376154662,
+      "compressed_bytes": 42657267,
+      "frame_header_bytes": 3009891,
+      "compressed_bytes_excl_header": 39647376,
+      "ratio": 8.81806755224145,
+      "sections": {
+       "frame_header": 3009891,
+       "block_headers": 1020288,
+       "literals_section": 15871390,
+       "sequences_section": 22755698
+      },
+      "literal_bytes_regenerated": 30117831
+     }
+    },
+    {
+     "group": "ts-order-other-service",
+     "n_members": 1,
+     "members": [
+      "ts-order-other-service"
+     ],
+     "members_sha256": "a2ee949df01a9bd223b484c4a068c61eb36961e404867ddfc8b0c6ec24c71bce",
+     "mining_bytes": 846845616,
+     "dict_size": 6169,
+     "train_records": 235,
+     "train_bytes": 643360,
+     "feedback_records": 1288,
+     "eval_records": 82698,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.029776
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-total/g1.dict",
+      "bytes": 6169,
+      "dict_id": 32768,
+      "sha256": "8799de7c67dfa5301ed0a29cef129f5e8801e64b776273053f590637067a4374"
+     },
+     "eval": {
+      "n_records": 82698,
+      "raw_bytes": 185072372,
+      "compressed_bytes": 19962695,
+      "frame_header_bytes": 725560,
+      "compressed_bytes_excl_header": 19237135,
+      "ratio": 9.270911167054349,
+      "sections": {
+       "frame_header": 725560,
+       "block_headers": 248094,
+       "literals_section": 8208454,
+       "sequences_section": 10780587
+      },
+      "literal_bytes_regenerated": 16437790
+     }
+    },
+    {
+     "group": "ts-basic-service",
+     "n_members": 1,
+     "members": [
+      "ts-basic-service"
+     ],
+     "members_sha256": "dcf89ac9387c543ba22ccee707e33d07a205e2762745aa79b0f632aecc843982",
+     "mining_bytes": 468623087,
+     "dict_size": 3413,
+     "train_records": 1333,
+     "train_bytes": 340915,
+     "feedback_records": 7537,
+     "eval_records": 456041,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.03168
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-total/g2.dict",
+      "bytes": 3413,
+      "dict_id": 32770,
+      "sha256": "239aeef4775f8da881b20c3332f176ffe978e556371d09f8a2c58d42d3e6d280"
+     },
+     "eval": {
+      "n_records": 456041,
+      "raw_bytes": 116829566,
+      "compressed_bytes": 23712839,
+      "frame_header_bytes": 3723346,
+      "compressed_bytes_excl_header": 19989493,
+      "ratio": 4.926848531295641,
+      "sections": {
+       "frame_header": 3723346,
+       "block_headers": 1368123,
+       "literals_section": 10512853,
+       "sequences_section": 8108517
+      },
+      "literal_bytes_regenerated": 16078267
+     }
+    },
+    {
+     "group": "ts-travel2-service",
+     "n_members": 1,
+     "members": [
+      "ts-travel2-service"
+     ],
+     "members_sha256": "f80c52dde594aa79aa2b84481de62be8020654ebf2a6b99f5b6b4bb8aa594046",
+     "mining_bytes": 451639982,
+     "dict_size": 3290,
+     "train_records": 1240,
+     "train_bytes": 332677,
+     "feedback_records": 8216,
+     "eval_records": 422464,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.030965
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-total/g3.dict",
+      "bytes": 3290,
+      "dict_id": 32769,
+      "sha256": "4e30771cb3841924682fea2e0170a778aedf5c3af5d520d49adf305005f9fd8e"
+     },
+     "eval": {
+      "n_records": 422464,
+      "raw_bytes": 112220338,
+      "compressed_bytes": 23050524,
+      "frame_header_bytes": 3590414,
+      "compressed_bytes_excl_header": 19460110,
+      "ratio": 4.86845062611158,
+      "sections": {
+       "frame_header": 3590414,
+       "block_headers": 1267392,
+       "literals_section": 9967797,
+       "sequences_section": 8224921
+      },
+      "literal_bytes_regenerated": 14839841
+     }
+    },
+    {
+     "group": "ts-travel-service",
+     "n_members": 1,
+     "members": [
+      "ts-travel-service"
+     ],
+     "members_sha256": "7724f8ec546ecfb660aeb74b20e82e88a395a28a051f1d7e2063417b3f4f3af4",
+     "mining_bytes": 386103611,
+     "dict_size": 2812,
+     "train_records": 909,
+     "train_bytes": 279577,
+     "feedback_records": 6520,
+     "eval_records": 309963,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.037195
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-total/g4.dict",
+      "bytes": 2812,
+      "dict_id": 32772,
+      "sha256": "ce58c4de59d707825d093ad2e45a2491595a770a2d0066b8b979740222380ac1"
+     },
+     "eval": {
+      "n_records": 309963,
+      "raw_bytes": 96072356,
+      "compressed_bytes": 19463612,
+      "frame_header_bytes": 2695987,
+      "compressed_bytes_excl_header": 16767625,
+      "ratio": 4.9359983131599625,
+      "sections": {
+       "frame_header": 2695987,
+       "block_headers": 929889,
+       "literals_section": 8814646,
+       "sequences_section": 7023090
+      },
+      "literal_bytes_regenerated": 13114334
+     }
+    },
+    {
+     "group": "ts-order-service",
+     "n_members": 1,
+     "members": [
+      "ts-order-service"
+     ],
+     "members_sha256": "9947eec898343ae7d50adf9d71746a64b790b203ad64c744157096f6065c3886",
+     "mining_bytes": 375588960,
+     "dict_size": 2736,
+     "train_records": 198,
+     "train_bytes": 264467,
+     "feedback_records": 1237,
+     "eval_records": 69367,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.020251
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-total/g5.dict",
+      "bytes": 2736,
+      "dict_id": 32773,
+      "sha256": "1516318bf59de08a3d2fe5638e1ad6b5ce6337e7cc9e1f7efba2d04b5193de32"
+     },
+     "eval": {
+      "n_records": 69367,
+      "raw_bytes": 111546210,
+      "compressed_bytes": 12238420,
+      "frame_header_bytes": 576347,
+      "compressed_bytes_excl_header": 11662073,
+      "ratio": 9.114428986748289,
+      "sections": {
+       "frame_header": 576347,
+       "block_headers": 208101,
+       "literals_section": 5488553,
+       "sequences_section": 5965419
+      },
+      "literal_bytes_regenerated": 10562223
+     }
+    },
+    {
+     "group": "ts-route-service",
+     "n_members": 1,
+     "members": [
+      "ts-route-service"
+     ],
+     "members_sha256": "96fc8b70526a71d4bce09ad5b59ef9e602591e90b2ce29954b40df592d2d6f22",
+     "mining_bytes": 170320314,
+     "dict_size": 1240,
+     "train_records": 547,
+     "train_bytes": 124192,
+     "feedback_records": 4117,
+     "eval_records": 187490,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.013053
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-total/g6.dict",
+      "bytes": 1240,
+      "dict_id": 32774,
+      "sha256": "a49b3dc8ffe07c6d9dbfc2171d795c73c30c8e047bbbee9e55d7c15cd29189d6"
+     },
+     "eval": {
+      "n_records": 187490,
+      "raw_bytes": 42561283,
+      "compressed_bytes": 10098975,
+      "frame_header_bytes": 1499958,
+      "compressed_bytes_excl_header": 8599017,
+      "ratio": 4.214416116487069,
+      "sections": {
+       "frame_header": 1499958,
+       "block_headers": 562470,
+       "literals_section": 5620081,
+       "sequences_section": 2416466
+      },
+      "literal_bytes_regenerated": 8783421
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 44,
+     "members": [
+      "ts-auth-service",
+      "ts-ui-dashboard",
+      "ts-price-service",
+      "ts-preserve-service",
+      "ts-preserve-other-service",
+      "ts-food-service",
+      "ts-consign-service",
+      "ts-security-service",
+      "ts-contacts-service",
+      "ts-admin-travel-service",
+      "ts-admin-basic-info-service",
+      "ts-food-map-service",
+      "ts-inside-payment-service",
+      "ts-assurance-service",
+      "ts-station-mongo",
+      "ts-route-mongo",
+      "ts-order-other-mongo",
+      "ts-train-mongo",
+      "ts-price-mongo",
+      "ts-auth-mongo",
+      "ts-config-mongo",
+      "ts-travel-mongo",
+      "ts-travel2-mongo",
+      "ts-order-mongo",
+      "ts-inside-payment-mongo",
+      "ts-contacts-mongo",
+      "ts-consign-price-mongo",
+      "ts-security-mongo",
+      "ts-consign-mongo",
+      "ts-food-map-mongo",
+      "ts-assurance-mongo",
+      "ts-user-mongo",
+      "ts-food-mongo",
+      "ts-payment-mongo",
+      "ts-preserve-other-mongo",
+      "ts-ticket-office-mongo",
+      "ts-notification-mongo",
+      "ts-preserve-mongo",
+      "ts-ticketinfo-service",
+      "ts-config-service",
+      "ts-station-service",
+      "ts-train-service",
+      "ts-user-service",
+      "ts-consign-price-service"
+     ],
+     "members_sha256": "bd35f8da3f68a5ac5d1a800bb44c53e05c2730a36c95a3bd5ce587b94e48ac70",
+     "mining_bytes": 293338225,
+     "dict_size": 2136,
+     "train_records": 762,
+     "train_bytes": 214429,
+     "feedback_records": 7169,
+     "eval_records": 261046,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.027719
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-total/g7.dict",
+      "bytes": 2136,
+      "dict_id": 32775,
+      "sha256": "26d7b3823901ee197fd51e18622ae691a17ff414cc58380ec055a09270b5385e"
+     },
+     "eval": {
+      "n_records": 261046,
+      "raw_bytes": 73262598,
+      "compressed_bytes": 22430308,
+      "frame_header_bytes": 2207539,
+      "compressed_bytes_excl_header": 20222769,
+      "ratio": 3.2662323673843443,
+      "sections": {
+       "frame_header": 2207539,
+       "block_headers": 783138,
+       "literals_section": 12987212,
+       "sequences_section": 6452419
+      },
+      "literal_bytes_regenerated": 17234604
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source8-equal",
+   "training": "mining",
+   "grouping": "source:8",
+   "budget": "equal",
+   "n_groups": 8,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 161919191,
+   "raw_bytes": 1113719385,
+   "n_records": 2129165,
+   "seconds": 20.2,
+   "groups": [
+    {
+     "group": "ts-seat-service",
+     "n_members": 1,
+     "members": [
+      "ts-seat-service"
+     ],
+     "members_sha256": "932f30e0e4e0e55fd49b56b703dc0956a29fc3f02f42c77763f47fa6a5b6dcee",
+     "mining_bytes": 1505511169,
+     "dict_size": 4096,
+     "train_records": 367,
+     "train_bytes": 366863,
+     "feedback_records": 4969,
+     "eval_records": 340096,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.02404
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-equal/g0.dict",
+      "bytes": 4096,
+      "dict_id": 32769,
+      "sha256": "b6fe2046492f15ad96b2ff67b2cb262fb1379c3e8b8e71f04f80248678c33565"
+     },
+     "eval": {
+      "n_records": 340096,
+      "raw_bytes": 376154662,
+      "compressed_bytes": 42647092,
+      "frame_header_bytes": 3009891,
+      "compressed_bytes_excl_header": 39637201,
+      "ratio": 8.820171419894233,
+      "sections": {
+       "frame_header": 3009891,
+       "block_headers": 1020288,
+       "literals_section": 18179347,
+       "sequences_section": 20437566
+      },
+      "literal_bytes_regenerated": 34077222
+     }
+    },
+    {
+     "group": "ts-order-other-service",
+     "n_members": 1,
+     "members": [
+      "ts-order-other-service"
+     ],
+     "members_sha256": "a2ee949df01a9bd223b484c4a068c61eb36961e404867ddfc8b0c6ec24c71bce",
+     "mining_bytes": 846845616,
+     "dict_size": 4096,
+     "train_records": 156,
+     "train_bytes": 482845,
+     "feedback_records": 1288,
+     "eval_records": 82698,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.025103
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-equal/g1.dict",
+      "bytes": 4096,
+      "dict_id": 32768,
+      "sha256": "571b9e71f5371ac92149fd477c0ef8f2992cc603830842f54ae9c755c0aa729a"
+     },
+     "eval": {
+      "n_records": 82698,
+      "raw_bytes": 185072372,
+      "compressed_bytes": 18904979,
+      "frame_header_bytes": 725560,
+      "compressed_bytes_excl_header": 18179419,
+      "ratio": 9.789610028130685,
+      "sections": {
+       "frame_header": 725560,
+       "block_headers": 248094,
+       "literals_section": 8485743,
+       "sequences_section": 9445582
+      },
+      "literal_bytes_regenerated": 17036652
+     }
+    },
+    {
+     "group": "ts-basic-service",
+     "n_members": 1,
+     "members": [
+      "ts-basic-service"
+     ],
+     "members_sha256": "dcf89ac9387c543ba22ccee707e33d07a205e2762745aa79b0f632aecc843982",
+     "mining_bytes": 468623087,
+     "dict_size": 4096,
+     "train_records": 1599,
+     "train_bytes": 409994,
+     "feedback_records": 7537,
+     "eval_records": 456041,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.034704
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-equal/g2.dict",
+      "bytes": 4096,
+      "dict_id": 32770,
+      "sha256": "76c80aee6a57b66f615b89ab28444202b3915b736c69d3d29b3dcda243136ac1"
+     },
+     "eval": {
+      "n_records": 456041,
+      "raw_bytes": 116829566,
+      "compressed_bytes": 23186879,
+      "frame_header_bytes": 3723346,
+      "compressed_bytes_excl_header": 19463533,
+      "ratio": 5.03860679136679,
+      "sections": {
+       "frame_header": 3723346,
+       "block_headers": 1368123,
+       "literals_section": 9223660,
+       "sequences_section": 8871750
+      },
+      "literal_bytes_regenerated": 14655112
+     }
+    },
+    {
+     "group": "ts-travel2-service",
+     "n_members": 1,
+     "members": [
+      "ts-travel2-service"
+     ],
+     "members_sha256": "f80c52dde594aa79aa2b84481de62be8020654ebf2a6b99f5b6b4bb8aa594046",
+     "mining_bytes": 451639982,
+     "dict_size": 4096,
+     "train_records": 1543,
+     "train_bytes": 409188,
+     "feedback_records": 8216,
+     "eval_records": 422464,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.033448
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-equal/g3.dict",
+      "bytes": 4096,
+      "dict_id": 32771,
+      "sha256": "b923625cfe32ad4a072a65be5b539a73be50488d75634e0828da54989e18a13e"
+     },
+     "eval": {
+      "n_records": 422464,
+      "raw_bytes": 112220338,
+      "compressed_bytes": 21053460,
+      "frame_header_bytes": 3590414,
+      "compressed_bytes_excl_header": 17463046,
+      "ratio": 5.330256309414224,
+      "sections": {
+       "frame_header": 3590414,
+       "block_headers": 1267392,
+       "literals_section": 8554075,
+       "sequences_section": 7641579
+      },
+      "literal_bytes_regenerated": 13429565
+     }
+    },
+    {
+     "group": "ts-travel-service",
+     "n_members": 1,
+     "members": [
+      "ts-travel-service"
+     ],
+     "members_sha256": "7724f8ec546ecfb660aeb74b20e82e88a395a28a051f1d7e2063417b3f4f3af4",
+     "mining_bytes": 386103611,
+     "dict_size": 4096,
+     "train_records": 1324,
+     "train_bytes": 408609,
+     "feedback_records": 6520,
+     "eval_records": 309963,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.032593
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-equal/g4.dict",
+      "bytes": 4096,
+      "dict_id": 32772,
+      "sha256": "2cf95b7a87805f492d8aff5284d042e8bb98d87761ce71ac9bb5e320779c92ee"
+     },
+     "eval": {
+      "n_records": 309963,
+      "raw_bytes": 96072356,
+      "compressed_bytes": 16503049,
+      "frame_header_bytes": 2695987,
+      "compressed_bytes_excl_header": 13807062,
+      "ratio": 5.821491289276302,
+      "sections": {
+       "frame_header": 2695987,
+       "block_headers": 929889,
+       "literals_section": 6135290,
+       "sequences_section": 6741883
+      },
+      "literal_bytes_regenerated": 9547633
+     }
+    },
+    {
+     "group": "ts-order-service",
+     "n_members": 1,
+     "members": [
+      "ts-order-service"
+     ],
+     "members_sha256": "9947eec898343ae7d50adf9d71746a64b790b203ad64c744157096f6065c3886",
+     "mining_bytes": 375588960,
+     "dict_size": 4096,
+     "train_records": 296,
+     "train_bytes": 483001,
+     "feedback_records": 1237,
+     "eval_records": 69367,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.026116
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-equal/g5.dict",
+      "bytes": 4096,
+      "dict_id": 32773,
+      "sha256": "81fe3d35aab06975eeb7df2f40031f1553efe227b0df3b5d6df9ff7d3e75afd9"
+     },
+     "eval": {
+      "n_records": 69367,
+      "raw_bytes": 111546210,
+      "compressed_bytes": 12063289,
+      "frame_header_bytes": 576347,
+      "compressed_bytes_excl_header": 11486942,
+      "ratio": 9.246749373243068,
+      "sections": {
+       "frame_header": 576347,
+       "block_headers": 208101,
+       "literals_section": 5391050,
+       "sequences_section": 5887791
+      },
+      "literal_bytes_regenerated": 10332657
+     }
+    },
+    {
+     "group": "ts-route-service",
+     "n_members": 1,
+     "members": [
+      "ts-route-service"
+     ],
+     "members_sha256": "96fc8b70526a71d4bce09ad5b59ef9e602591e90b2ce29954b40df592d2d6f22",
+     "mining_bytes": 170320314,
+     "dict_size": 4096,
+     "train_records": 1805,
+     "train_bytes": 409735,
+     "feedback_records": 4117,
+     "eval_records": 187490,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.033667
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-equal/g6.dict",
+      "bytes": 4096,
+      "dict_id": 32774,
+      "sha256": "4d850ade7ebec6d53f12e18aaec0a8fa5c51ea7688cb24de68fbb403af4d71f7"
+     },
+     "eval": {
+      "n_records": 187490,
+      "raw_bytes": 42561283,
+      "compressed_bytes": 8100957,
+      "frame_header_bytes": 1499958,
+      "compressed_bytes_excl_header": 6600999,
+      "ratio": 5.253858649046032,
+      "sections": {
+       "frame_header": 1499958,
+       "block_headers": 562470,
+       "literals_section": 3219687,
+       "sequences_section": 2818842
+      },
+      "literal_bytes_regenerated": 5234005
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 44,
+     "members": [
+      "ts-auth-service",
+      "ts-ui-dashboard",
+      "ts-price-service",
+      "ts-preserve-service",
+      "ts-preserve-other-service",
+      "ts-food-service",
+      "ts-consign-service",
+      "ts-security-service",
+      "ts-contacts-service",
+      "ts-admin-travel-service",
+      "ts-admin-basic-info-service",
+      "ts-food-map-service",
+      "ts-inside-payment-service",
+      "ts-assurance-service",
+      "ts-station-mongo",
+      "ts-route-mongo",
+      "ts-order-other-mongo",
+      "ts-train-mongo",
+      "ts-price-mongo",
+      "ts-auth-mongo",
+      "ts-config-mongo",
+      "ts-travel-mongo",
+      "ts-travel2-mongo",
+      "ts-order-mongo",
+      "ts-inside-payment-mongo",
+      "ts-contacts-mongo",
+      "ts-consign-price-mongo",
+      "ts-security-mongo",
+      "ts-consign-mongo",
+      "ts-food-map-mongo",
+      "ts-assurance-mongo",
+      "ts-user-mongo",
+      "ts-food-mongo",
+      "ts-payment-mongo",
+      "ts-preserve-other-mongo",
+      "ts-ticket-office-mongo",
+      "ts-notification-mongo",
+      "ts-preserve-mongo",
+      "ts-ticketinfo-service",
+      "ts-config-service",
+      "ts-station-service",
+      "ts-train-service",
+      "ts-user-service",
+      "ts-consign-price-service"
+     ],
+     "members_sha256": "bd35f8da3f68a5ac5d1a800bb44c53e05c2730a36c95a3bd5ce587b94e48ac70",
+     "mining_bytes": 293338225,
+     "dict_size": 4096,
+     "train_records": 1462,
+     "train_bytes": 410945,
+     "feedback_records": 7169,
+     "eval_records": 261046,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.050957
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source8-equal/g7.dict",
+      "bytes": 4096,
+      "dict_id": 32775,
+      "sha256": "91614a80bc52764b7dda1f0b6ef8f4777c08e4dd62c09868fbb075d4ba5cadb4"
+     },
+     "eval": {
+      "n_records": 261046,
+      "raw_bytes": 73262598,
+      "compressed_bytes": 19459486,
+      "frame_header_bytes": 2207539,
+      "compressed_bytes_excl_header": 17251947,
+      "ratio": 3.764878373457552,
+      "sections": {
+       "frame_header": 2207539,
+       "block_headers": 783138,
+       "literals_section": 9378666,
+       "sequences_section": 7090143
+      },
+      "literal_bytes_regenerated": 12723663
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source16-total",
+   "training": "mining",
+   "grouping": "source:16",
+   "budget": "total",
+   "n_groups": 16,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 169551101,
+   "raw_bytes": 1113719385,
+   "n_records": 2129165,
+   "seconds": 21.2,
+   "groups": [
+    {
+     "group": "ts-seat-service",
+     "n_members": 1,
+     "members": [
+      "ts-seat-service"
+     ],
+     "members_sha256": "932f30e0e4e0e55fd49b56b703dc0956a29fc3f02f42c77763f47fa6a5b6dcee",
+     "mining_bytes": 1505511169,
+     "dict_size": 8409,
+     "train_records": 754,
+     "train_bytes": 789607,
+     "feedback_records": 4969,
+     "eval_records": 340096,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.041182
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g0.dict",
+      "bytes": 8409,
+      "dict_id": 32771,
+      "sha256": "f3df2bb12f80a62f97ed226a976c0d72ed04951e58dd6968e8edbb9c7bcedeb4"
+     },
+     "eval": {
+      "n_records": 340096,
+      "raw_bytes": 376154662,
+      "compressed_bytes": 43137566,
+      "frame_header_bytes": 3009891,
+      "compressed_bytes_excl_header": 40127675,
+      "ratio": 8.719886096494179,
+      "sections": {
+       "frame_header": 3009891,
+       "block_headers": 1020288,
+       "literals_section": 17031836,
+       "sequences_section": 22075551
+      },
+      "literal_bytes_regenerated": 31876322
+     }
+    },
+    {
+     "group": "ts-order-other-service",
+     "n_members": 1,
+     "members": [
+      "ts-order-other-service"
+     ],
+     "members_sha256": "a2ee949df01a9bd223b484c4a068c61eb36961e404867ddfc8b0c6ec24c71bce",
+     "mining_bytes": 846845616,
+     "dict_size": 4728,
+     "train_records": 180,
+     "train_bytes": 463700,
+     "feedback_records": 1288,
+     "eval_records": 82698,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.025257
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g1.dict",
+      "bytes": 4728,
+      "dict_id": 32768,
+      "sha256": "9349a1826de5cb5d5d793b4070364183560d3e93a6333e16e1bd990350359de2"
+     },
+     "eval": {
+      "n_records": 82698,
+      "raw_bytes": 185072372,
+      "compressed_bytes": 18947377,
+      "frame_header_bytes": 725560,
+      "compressed_bytes_excl_header": 18221817,
+      "ratio": 9.767704099622867,
+      "sections": {
+       "frame_header": 725560,
+       "block_headers": 248094,
+       "literals_section": 8547740,
+       "sequences_section": 9425983
+      },
+      "literal_bytes_regenerated": 17015839
+     }
+    },
+    {
+     "group": "ts-basic-service",
+     "n_members": 1,
+     "members": [
+      "ts-basic-service"
+     ],
+     "members_sha256": "dcf89ac9387c543ba22ccee707e33d07a205e2762745aa79b0f632aecc843982",
+     "mining_bytes": 468623087,
+     "dict_size": 2616,
+     "train_records": 1022,
+     "train_bytes": 260211,
+     "feedback_records": 7537,
+     "eval_records": 456041,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.027097
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g2.dict",
+      "bytes": 2616,
+      "dict_id": 32769,
+      "sha256": "c468d62d5cdbba8a9b714bbd00a36f08fe5f6f5cc3b9879b422c4df5cbfbdfe2"
+     },
+     "eval": {
+      "n_records": 456041,
+      "raw_bytes": 116829566,
+      "compressed_bytes": 23529796,
+      "frame_header_bytes": 3723346,
+      "compressed_bytes_excl_header": 19806450,
+      "ratio": 4.965175473684515,
+      "sections": {
+       "frame_header": 3723346,
+       "block_headers": 1368123,
+       "literals_section": 10769296,
+       "sequences_section": 7669031
+      },
+      "literal_bytes_regenerated": 16169644
+     }
+    },
+    {
+     "group": "ts-travel2-service",
+     "n_members": 1,
+     "members": [
+      "ts-travel2-service"
+     ],
+     "members_sha256": "f80c52dde594aa79aa2b84481de62be8020654ebf2a6b99f5b6b4bb8aa594046",
+     "mining_bytes": 451639982,
+     "dict_size": 2522,
+     "train_records": 950,
+     "train_bytes": 253449,
+     "feedback_records": 8216,
+     "eval_records": 422464,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.027238
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g3.dict",
+      "bytes": 2522,
+      "dict_id": 32770,
+      "sha256": "16ce39b1495ff8cda920a93810d6d9c910edc955dc4b312a077cbd418d558183"
+     },
+     "eval": {
+      "n_records": 422464,
+      "raw_bytes": 112220338,
+      "compressed_bytes": 25010869,
+      "frame_header_bytes": 3590414,
+      "compressed_bytes_excl_header": 21420455,
+      "ratio": 4.486862811524062,
+      "sections": {
+       "frame_header": 3590414,
+       "block_headers": 1267392,
+       "literals_section": 11657630,
+       "sequences_section": 8495433
+      },
+      "literal_bytes_regenerated": 17295937
+     }
+    },
+    {
+     "group": "ts-travel-service",
+     "n_members": 1,
+     "members": [
+      "ts-travel-service"
+     ],
+     "members_sha256": "7724f8ec546ecfb660aeb74b20e82e88a395a28a051f1d7e2063417b3f4f3af4",
+     "mining_bytes": 386103611,
+     "dict_size": 2156,
+     "train_records": 697,
+     "train_bytes": 216284,
+     "feedback_records": 6520,
+     "eval_records": 309963,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.023556
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g4.dict",
+      "bytes": 2156,
+      "dict_id": 32772,
+      "sha256": "0d602be88d8c269dc3d0f761af0fb1755fffe26b195531de10eb0e36a8d5c13e"
+     },
+     "eval": {
+      "n_records": 309963,
+      "raw_bytes": 96072356,
+      "compressed_bytes": 20318779,
+      "frame_header_bytes": 2695987,
+      "compressed_bytes_excl_header": 17622792,
+      "ratio": 4.7282543896953655,
+      "sections": {
+       "frame_header": 2695987,
+       "block_headers": 929889,
+       "literals_section": 9765055,
+       "sequences_section": 6927848
+      },
+      "literal_bytes_regenerated": 13927874
+     }
+    },
+    {
+     "group": "ts-order-service",
+     "n_members": 1,
+     "members": [
+      "ts-order-service"
+     ],
+     "members_sha256": "9947eec898343ae7d50adf9d71746a64b790b203ad64c744157096f6065c3886",
+     "mining_bytes": 375588960,
+     "dict_size": 2097,
+     "train_records": 152,
+     "train_bytes": 210426,
+     "feedback_records": 1237,
+     "eval_records": 69367,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.016962
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g5.dict",
+      "bytes": 2097,
+      "dict_id": 32773,
+      "sha256": "5407c040b9ebbd6a30b4a3aed0af0e7765e16a3c6172a8a5701ec038a1775422"
+     },
+     "eval": {
+      "n_records": 69367,
+      "raw_bytes": 111546210,
+      "compressed_bytes": 12288280,
+      "frame_header_bytes": 576347,
+      "compressed_bytes_excl_header": 11711933,
+      "ratio": 9.077446965726692,
+      "sections": {
+       "frame_header": 576347,
+       "block_headers": 208101,
+       "literals_section": 5464346,
+       "sequences_section": 6039486
+      },
+      "literal_bytes_regenerated": 10628484
+     }
+    },
+    {
+     "group": "ts-route-service",
+     "n_members": 1,
+     "members": [
+      "ts-route-service"
+     ],
+     "members_sha256": "96fc8b70526a71d4bce09ad5b59ef9e602591e90b2ce29954b40df592d2d6f22",
+     "mining_bytes": 170320314,
+     "dict_size": 1024,
+     "train_records": 452,
+     "train_bytes": 102604,
+     "feedback_records": 4117,
+     "eval_records": 187490,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.011496
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g6.dict",
+      "bytes": 1024,
+      "dict_id": 32774,
+      "sha256": "640ae38bdd59f86d7430fc4211ddafa84c3e69b62826a7347c71f55a26d387b8"
+     },
+     "eval": {
+      "n_records": 187490,
+      "raw_bytes": 42561283,
+      "compressed_bytes": 9768822,
+      "frame_header_bytes": 1499958,
+      "compressed_bytes_excl_header": 8268864,
+      "ratio": 4.356849065322308,
+      "sections": {
+       "frame_header": 1499958,
+       "block_headers": 562470,
+       "literals_section": 5444581,
+       "sequences_section": 2261813
+      },
+      "literal_bytes_regenerated": 8670023
+     }
+    },
+    {
+     "group": "ts-auth-service",
+     "n_members": 1,
+     "members": [
+      "ts-auth-service"
+     ],
+     "members_sha256": "bf0dd5b76398dff8597cf35e73fd19b51f362619b0c681b4ff49a77ef1ad9417",
+     "mining_bytes": 68364112,
+     "dict_size": 1024,
+     "train_records": 367,
+     "train_bytes": 102371,
+     "feedback_records": 2337,
+     "eval_records": 61247,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.011771
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g7.dict",
+      "bytes": 1024,
+      "dict_id": 32775,
+      "sha256": "5ff1e6cb292cc8cc249154072263e63a95b8cb95b07692579686b87f28e112ae"
+     },
+     "eval": {
+      "n_records": 61247,
+      "raw_bytes": 17110429,
+      "compressed_bytes": 4599116,
+      "frame_header_bytes": 505288,
+      "compressed_bytes_excl_header": 4093828,
+      "ratio": 3.7203734369822374,
+      "sections": {
+       "frame_header": 505288,
+       "block_headers": 183741,
+       "literals_section": 2713496,
+       "sequences_section": 1196591
+      },
+      "literal_bytes_regenerated": 3643342
+     }
+    },
+    {
+     "group": "ts-ui-dashboard",
+     "n_members": 1,
+     "members": [
+      "ts-ui-dashboard"
+     ],
+     "members_sha256": "2a80dce0e44dd465561dc02d01e9a101fdf4762f2bbb6a3c87d81a9584d3e8da",
+     "mining_bytes": 67827456,
+     "dict_size": 1024,
+     "train_records": 310,
+     "train_bytes": 102228,
+     "feedback_records": 1821,
+     "eval_records": 51510,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32776,
+       "train_seconds": 0.01029
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g8.dict",
+      "bytes": 1024,
+      "dict_id": 32776,
+      "sha256": "0be4645e2575f3f396d9294ef4b250988e0cf1af6334d5e8e7918bb8c7a2453d"
+     },
+     "eval": {
+      "n_records": 51510,
+      "raw_bytes": 17023655,
+      "compressed_bytes": 2557010,
+      "frame_header_bytes": 463590,
+      "compressed_bytes_excl_header": 2093420,
+      "ratio": 6.657641151188302,
+      "sections": {
+       "frame_header": 463590,
+       "block_headers": 154530,
+       "literals_section": 1076202,
+       "sequences_section": 862688
+      },
+      "literal_bytes_regenerated": 1633355
+     }
+    },
+    {
+     "group": "ts-price-service",
+     "n_members": 1,
+     "members": [
+      "ts-price-service"
+     ],
+     "members_sha256": "d8d891a903b7666e9670062957d9cee239955eafc81d78c83e8290a6ffa70376",
+     "mining_bytes": 52188229,
+     "dict_size": 1024,
+     "train_records": 395,
+     "train_bytes": 102346,
+     "feedback_records": 729,
+     "eval_records": 50168,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32777,
+       "train_seconds": 0.01103
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g9.dict",
+      "bytes": 1024,
+      "dict_id": 32777,
+      "sha256": "6700ca959282144c9d4e70d476b505c69cb859937e6f4c9e85a8ceb1864f9893"
+     },
+     "eval": {
+      "n_records": 50168,
+      "raw_bytes": 13032468,
+      "compressed_bytes": 2422669,
+      "frame_header_bytes": 426375,
+      "compressed_bytes_excl_header": 1996294,
+      "ratio": 5.3793844722494075,
+      "sections": {
+       "frame_header": 426375,
+       "block_headers": 150504,
+       "literals_section": 1176733,
+       "sequences_section": 669057
+      },
+      "literal_bytes_regenerated": 1854591
+     }
+    },
+    {
+     "group": "ts-preserve-service",
+     "n_members": 1,
+     "members": [
+      "ts-preserve-service"
+     ],
+     "members_sha256": "a759eab382ddc008633fb3f9237e0b36015b5bf14246eefefa1304da25d1508b",
+     "mining_bytes": 20622478,
+     "dict_size": 1024,
+     "train_records": 398,
+     "train_bytes": 100290,
+     "feedback_records": 277,
+     "eval_records": 21192,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32778,
+       "train_seconds": 0.011391
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g10.dict",
+      "bytes": 1024,
+      "dict_id": 32778,
+      "sha256": "0fae2c3b67479e0cb369c46baba1207844c8f07d670c515475b0fd6f240e555c"
+     },
+     "eval": {
+      "n_records": 21192,
+      "raw_bytes": 5464443,
+      "compressed_bytes": 1398123,
+      "frame_header_bytes": 173387,
+      "compressed_bytes_excl_header": 1224736,
+      "ratio": 3.90841363742675,
+      "sections": {
+       "frame_header": 173387,
+       "block_headers": 63576,
+       "literals_section": 819989,
+       "sequences_section": 341171
+      },
+      "literal_bytes_regenerated": 1150790
+     }
+    },
+    {
+     "group": "ts-preserve-other-service",
+     "n_members": 1,
+     "members": [
+      "ts-preserve-other-service"
+     ],
+     "members_sha256": "0d9597ef11b51a71aa17b908f6395aae8861a6b91bfca6dfb96b8dcb1fbeaf8e",
+     "mining_bytes": 15043190,
+     "dict_size": 1024,
+     "train_records": 384,
+     "train_bytes": 100236,
+     "feedback_records": 203,
+     "eval_records": 13211,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32779,
+       "train_seconds": 0.011337
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g11.dict",
+      "bytes": 1024,
+      "dict_id": 32779,
+      "sha256": "3ae348334730a2663b5e7d8af06e9d0a848a165c11315b52272098d2a12919df"
+     },
+     "eval": {
+      "n_records": 13211,
+      "raw_bytes": 3526826,
+      "compressed_bytes": 864493,
+      "frame_header_bytes": 108775,
+      "compressed_bytes_excl_header": 755718,
+      "ratio": 4.079646683084768,
+      "sections": {
+       "frame_header": 108775,
+       "block_headers": 39633,
+       "literals_section": 519790,
+       "sequences_section": 196295
+      },
+      "literal_bytes_regenerated": 727027
+     }
+    },
+    {
+     "group": "ts-food-service",
+     "n_members": 1,
+     "members": [
+      "ts-food-service"
+     ],
+     "members_sha256": "58cec8511634ca49ef955cb4f3951f49be6ef25c4972345e45871ccae4f8ea2f",
+     "mining_bytes": 12568333,
+     "dict_size": 1024,
+     "train_records": 460,
+     "train_bytes": 102780,
+     "feedback_records": 430,
+     "eval_records": 13282,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32780,
+       "train_seconds": 0.011436
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g12.dict",
+      "bytes": 1024,
+      "dict_id": 32780,
+      "sha256": "ac40c0cb6436c4089808af2d73c3f547200695fc3f60b53afbbf73b2d9413fce"
+     },
+     "eval": {
+      "n_records": 13282,
+      "raw_bytes": 2956284,
+      "compressed_bytes": 823246,
+      "frame_header_bytes": 106257,
+      "compressed_bytes_excl_header": 716989,
+      "ratio": 3.5910092487543213,
+      "sections": {
+       "frame_header": 106257,
+       "block_headers": 39846,
+       "literals_section": 485288,
+       "sequences_section": 191855
+      },
+      "literal_bytes_regenerated": 647962
+     }
+    },
+    {
+     "group": "ts-consign-service",
+     "n_members": 1,
+     "members": [
+      "ts-consign-service"
+     ],
+     "members_sha256": "206d1cbc2e68abe0d4114ef5b020a1bd7b14ffd2e0ef3a6cb0d986664dcbbff1",
+     "mining_bytes": 10446031,
+     "dict_size": 1024,
+     "train_records": 335,
+     "train_bytes": 101024,
+     "feedback_records": 332,
+     "eval_records": 8716,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32781,
+       "train_seconds": 0.01185
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g13.dict",
+      "bytes": 1024,
+      "dict_id": 32781,
+      "sha256": "f699af1b6fb490933a704b705b921c909311f74e0e785ca0059f061348799ffc"
+     },
+     "eval": {
+      "n_records": 8716,
+      "raw_bytes": 2668270,
+      "compressed_bytes": 640908,
+      "frame_header_bytes": 73464,
+      "compressed_bytes_excl_header": 567444,
+      "ratio": 4.1632652424372925,
+      "sections": {
+       "frame_header": 73464,
+       "block_headers": 26148,
+       "literals_section": 380884,
+       "sequences_section": 160412
+      },
+      "literal_bytes_regenerated": 590088
+     }
+    },
+    {
+     "group": "ts-security-service",
+     "n_members": 1,
+     "members": [
+      "ts-security-service"
+     ],
+     "members_sha256": "051da936f585a32030e38d0879b994f744d11a0041b302cbe6ce7c23116aad30",
+     "mining_bytes": 9991594,
+     "dict_size": 1024,
+     "train_records": 406,
+     "train_bytes": 102846,
+     "feedback_records": 129,
+     "eval_records": 9928,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32782,
+       "train_seconds": 0.011062
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g14.dict",
+      "bytes": 1024,
+      "dict_id": 32782,
+      "sha256": "22f6c197dae54bf17d2a2e66efa198155543d5544ec7d856a7bd4cdb0461a71f"
+     },
+     "eval": {
+      "n_records": 9928,
+      "raw_bytes": 2510366,
+      "compressed_bytes": 524581,
+      "frame_header_bytes": 83147,
+      "compressed_bytes_excl_header": 441434,
+      "ratio": 4.785468783657815,
+      "sections": {
+       "frame_header": 83147,
+       "block_headers": 29784,
+       "literals_section": 257860,
+       "sequences_section": 153790
+      },
+      "literal_bytes_regenerated": 391756
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 36,
+     "members": [
+      "ts-contacts-service",
+      "ts-admin-travel-service",
+      "ts-admin-basic-info-service",
+      "ts-food-map-service",
+      "ts-inside-payment-service",
+      "ts-assurance-service",
+      "ts-station-mongo",
+      "ts-route-mongo",
+      "ts-order-other-mongo",
+      "ts-train-mongo",
+      "ts-price-mongo",
+      "ts-auth-mongo",
+      "ts-config-mongo",
+      "ts-travel-mongo",
+      "ts-travel2-mongo",
+      "ts-order-mongo",
+      "ts-inside-payment-mongo",
+      "ts-contacts-mongo",
+      "ts-consign-price-mongo",
+      "ts-security-mongo",
+      "ts-consign-mongo",
+      "ts-food-map-mongo",
+      "ts-assurance-mongo",
+      "ts-user-mongo",
+      "ts-food-mongo",
+      "ts-payment-mongo",
+      "ts-preserve-other-mongo",
+      "ts-ticket-office-mongo",
+      "ts-notification-mongo",
+      "ts-preserve-mongo",
+      "ts-ticketinfo-service",
+      "ts-config-service",
+      "ts-station-service",
+      "ts-train-service",
+      "ts-user-service",
+      "ts-consign-price-service"
+     ],
+     "members_sha256": "7ed63c7188267ed1f908791e21554e53a849d783e099b6bc4612ac0b157cf883",
+     "mining_bytes": 36286802,
+     "dict_size": 1024,
+     "train_records": 365,
+     "train_bytes": 101727,
+     "feedback_records": 911,
+     "eval_records": 31792,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32783,
+       "train_seconds": 0.012442
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-total/g15.dict",
+      "bytes": 1024,
+      "dict_id": 32783,
+      "sha256": "f95bd1bf5f4ae8fff3e9dcd20f0fff1e34da1a13c695ffc72331ac8b33707d43"
+     },
+     "eval": {
+      "n_records": 31792,
+      "raw_bytes": 8969857,
+      "compressed_bytes": 2719466,
+      "frame_header_bytes": 267256,
+      "compressed_bytes_excl_header": 2452210,
+      "ratio": 3.2983890955062503,
+      "sections": {
+       "frame_header": 267256,
+       "block_headers": 95376,
+       "literals_section": 1524310,
+       "sequences_section": 832524
+      },
+      "literal_bytes_regenerated": 2118723
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source16-equal",
+   "training": "mining",
+   "grouping": "source:16",
+   "budget": "equal",
+   "n_groups": 16,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 174198664,
+   "raw_bytes": 1113719385,
+   "n_records": 2129165,
+   "seconds": 21.3,
+   "groups": [
+    {
+     "group": "ts-seat-service",
+     "n_members": 1,
+     "members": [
+      "ts-seat-service"
+     ],
+     "members_sha256": "932f30e0e4e0e55fd49b56b703dc0956a29fc3f02f42c77763f47fa6a5b6dcee",
+     "mining_bytes": 1505511169,
+     "dict_size": 2048,
+     "train_records": 184,
+     "train_bytes": 121346,
+     "feedback_records": 4969,
+     "eval_records": 340096,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.015023
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g0.dict",
+      "bytes": 2048,
+      "dict_id": 32769,
+      "sha256": "9e9447f024aa3035df9840ea226b919b81fab1d68c4e818e193a4bc80b8329c3"
+     },
+     "eval": {
+      "n_records": 340096,
+      "raw_bytes": 376154662,
+      "compressed_bytes": 48223585,
+      "frame_header_bytes": 3009891,
+      "compressed_bytes_excl_header": 45213694,
+      "ratio": 7.800221862393681,
+      "sections": {
+       "frame_header": 3009891,
+       "block_headers": 1020288,
+       "literals_section": 21432477,
+       "sequences_section": 22760929
+      },
+      "literal_bytes_regenerated": 38136394
+     }
+    },
+    {
+     "group": "ts-order-other-service",
+     "n_members": 1,
+     "members": [
+      "ts-order-other-service"
+     ],
+     "members_sha256": "a2ee949df01a9bd223b484c4a068c61eb36961e404867ddfc8b0c6ec24c71bce",
+     "mining_bytes": 846845616,
+     "dict_size": 2048,
+     "train_records": 78,
+     "train_bytes": 167218,
+     "feedback_records": 1288,
+     "eval_records": 82698,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.01391
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g1.dict",
+      "bytes": 2048,
+      "dict_id": 32768,
+      "sha256": "4dc2504adf409fb5c928476c2bd652fd81fa90f2b98ff9e88c128ef790162c53"
+     },
+     "eval": {
+      "n_records": 82698,
+      "raw_bytes": 185072372,
+      "compressed_bytes": 19611695,
+      "frame_header_bytes": 725560,
+      "compressed_bytes_excl_header": 18886135,
+      "ratio": 9.436837152525571,
+      "sections": {
+       "frame_header": 725560,
+       "block_headers": 248094,
+       "literals_section": 9124290,
+       "sequences_section": 9513751
+      },
+      "literal_bytes_regenerated": 18062099
+     }
+    },
+    {
+     "group": "ts-basic-service",
+     "n_members": 1,
+     "members": [
+      "ts-basic-service"
+     ],
+     "members_sha256": "dcf89ac9387c543ba22ccee707e33d07a205e2762745aa79b0f632aecc843982",
+     "mining_bytes": 468623087,
+     "dict_size": 2048,
+     "train_records": 800,
+     "train_bytes": 205340,
+     "feedback_records": 7537,
+     "eval_records": 456041,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.022184
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g2.dict",
+      "bytes": 2048,
+      "dict_id": 32770,
+      "sha256": "9f0b974842b60857ee46f1b32559af1e666b5c6514398f3a8e8298bcdd6c7da1"
+     },
+     "eval": {
+      "n_records": 456041,
+      "raw_bytes": 116829566,
+      "compressed_bytes": 25015034,
+      "frame_header_bytes": 3723346,
+      "compressed_bytes_excl_header": 21291688,
+      "ratio": 4.670374063852961,
+      "sections": {
+       "frame_header": 3723346,
+       "block_headers": 1368123,
+       "literals_section": 12585786,
+       "sequences_section": 7337779
+      },
+      "literal_bytes_regenerated": 18525646
+     }
+    },
+    {
+     "group": "ts-travel2-service",
+     "n_members": 1,
+     "members": [
+      "ts-travel2-service"
+     ],
+     "members_sha256": "f80c52dde594aa79aa2b84481de62be8020654ebf2a6b99f5b6b4bb8aa594046",
+     "mining_bytes": 451639982,
+     "dict_size": 2048,
+     "train_records": 772,
+     "train_bytes": 204268,
+     "feedback_records": 8216,
+     "eval_records": 422464,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.022807
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g3.dict",
+      "bytes": 2048,
+      "dict_id": 32771,
+      "sha256": "2c01a69cb8e0eb0caa75beaedf38439a5cd89f0b707e8ebea77978116730c491"
+     },
+     "eval": {
+      "n_records": 422464,
+      "raw_bytes": 112220338,
+      "compressed_bytes": 25189718,
+      "frame_header_bytes": 3590414,
+      "compressed_bytes_excl_header": 21599304,
+      "ratio": 4.455005728924794,
+      "sections": {
+       "frame_header": 3590414,
+       "block_headers": 1267392,
+       "literals_section": 11421419,
+       "sequences_section": 8910493
+      },
+      "literal_bytes_regenerated": 16493632
+     }
+    },
+    {
+     "group": "ts-travel-service",
+     "n_members": 1,
+     "members": [
+      "ts-travel-service"
+     ],
+     "members_sha256": "7724f8ec546ecfb660aeb74b20e82e88a395a28a051f1d7e2063417b3f4f3af4",
+     "mining_bytes": 386103611,
+     "dict_size": 2048,
+     "train_records": 662,
+     "train_bytes": 204912,
+     "feedback_records": 6520,
+     "eval_records": 309963,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.022485
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g4.dict",
+      "bytes": 2048,
+      "dict_id": 32772,
+      "sha256": "c2da21c12dfb8334640f704a96b6488d829db7f399db2f890239aa7a09a79bf3"
+     },
+     "eval": {
+      "n_records": 309963,
+      "raw_bytes": 96072356,
+      "compressed_bytes": 20145686,
+      "frame_header_bytes": 2695987,
+      "compressed_bytes_excl_header": 17449699,
+      "ratio": 4.76887984851943,
+      "sections": {
+       "frame_header": 2695987,
+       "block_headers": 929889,
+       "literals_section": 9738964,
+       "sequences_section": 6780846
+      },
+      "literal_bytes_regenerated": 13882673
+     }
+    },
+    {
+     "group": "ts-order-service",
+     "n_members": 1,
+     "members": [
+      "ts-order-service"
+     ],
+     "members_sha256": "9947eec898343ae7d50adf9d71746a64b790b203ad64c744157096f6065c3886",
+     "mining_bytes": 375588960,
+     "dict_size": 2048,
+     "train_records": 148,
+     "train_bytes": 225309,
+     "feedback_records": 1237,
+     "eval_records": 69367,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.016881
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g5.dict",
+      "bytes": 2048,
+      "dict_id": 32773,
+      "sha256": "b899d3715b1c846596b734e976cee194f20bf6220e3a8e95dbfcbf85bbd4971f"
+     },
+     "eval": {
+      "n_records": 69367,
+      "raw_bytes": 111546210,
+      "compressed_bytes": 12282986,
+      "frame_header_bytes": 576347,
+      "compressed_bytes_excl_header": 11706639,
+      "ratio": 9.081359369781907,
+      "sections": {
+       "frame_header": 576347,
+       "block_headers": 208101,
+       "literals_section": 5508893,
+       "sequences_section": 5989645
+      },
+      "literal_bytes_regenerated": 10695033
+     }
+    },
+    {
+     "group": "ts-route-service",
+     "n_members": 1,
+     "members": [
+      "ts-route-service"
+     ],
+     "members_sha256": "96fc8b70526a71d4bce09ad5b59ef9e602591e90b2ce29954b40df592d2d6f22",
+     "mining_bytes": 170320314,
+     "dict_size": 2048,
+     "train_records": 903,
+     "train_bytes": 204981,
+     "feedback_records": 4117,
+     "eval_records": 187490,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.021983
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g6.dict",
+      "bytes": 2048,
+      "dict_id": 32774,
+      "sha256": "a0f13aa1f056706ad8606eaf3ff6fa920b96cf6e4e04af0d15be7f8702fd69e2"
+     },
+     "eval": {
+      "n_records": 187490,
+      "raw_bytes": 42561283,
+      "compressed_bytes": 9141444,
+      "frame_header_bytes": 1499958,
+      "compressed_bytes_excl_header": 7641486,
+      "ratio": 4.655859949478441,
+      "sections": {
+       "frame_header": 1499958,
+       "block_headers": 562470,
+       "literals_section": 3628728,
+       "sequences_section": 3450288
+      },
+      "literal_bytes_regenerated": 5707490
+     }
+    },
+    {
+     "group": "ts-auth-service",
+     "n_members": 1,
+     "members": [
+      "ts-auth-service"
+     ],
+     "members_sha256": "bf0dd5b76398dff8597cf35e73fd19b51f362619b0c681b4ff49a77ef1ad9417",
+     "mining_bytes": 68364112,
+     "dict_size": 2048,
+     "train_records": 734,
+     "train_bytes": 206421,
+     "feedback_records": 2337,
+     "eval_records": 61247,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.024275
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g7.dict",
+      "bytes": 2048,
+      "dict_id": 32775,
+      "sha256": "a161af86c56f377fa568ef8efc61252139459bd38abace86d2d2853e7c77addc"
+     },
+     "eval": {
+      "n_records": 61247,
+      "raw_bytes": 17110429,
+      "compressed_bytes": 3906861,
+      "frame_header_bytes": 505288,
+      "compressed_bytes_excl_header": 3401573,
+      "ratio": 4.379584786865977,
+      "sections": {
+       "frame_header": 505288,
+       "block_headers": 183741,
+       "literals_section": 2174021,
+       "sequences_section": 1043811
+      },
+      "literal_bytes_regenerated": 2946644
+     }
+    },
+    {
+     "group": "ts-ui-dashboard",
+     "n_members": 1,
+     "members": [
+      "ts-ui-dashboard"
+     ],
+     "members_sha256": "2a80dce0e44dd465561dc02d01e9a101fdf4762f2bbb6a3c87d81a9584d3e8da",
+     "mining_bytes": 67827456,
+     "dict_size": 2048,
+     "train_records": 620,
+     "train_bytes": 205208,
+     "feedback_records": 1821,
+     "eval_records": 51510,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32776,
+       "train_seconds": 0.01908
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g8.dict",
+      "bytes": 2048,
+      "dict_id": 32776,
+      "sha256": "d9324fe42e286e7d1d320d51841405b8999b15a6b066b58cd49f9f04002ec5fb"
+     },
+     "eval": {
+      "n_records": 51510,
+      "raw_bytes": 17023655,
+      "compressed_bytes": 2446463,
+      "frame_header_bytes": 463590,
+      "compressed_bytes_excl_header": 1982873,
+      "ratio": 6.95847637998204,
+      "sections": {
+       "frame_header": 463590,
+       "block_headers": 154530,
+       "literals_section": 920864,
+       "sequences_section": 907479
+      },
+      "literal_bytes_regenerated": 1399865
+     }
+    },
+    {
+     "group": "ts-price-service",
+     "n_members": 1,
+     "members": [
+      "ts-price-service"
+     ],
+     "members_sha256": "d8d891a903b7666e9670062957d9cee239955eafc81d78c83e8290a6ffa70376",
+     "mining_bytes": 52188229,
+     "dict_size": 2048,
+     "train_records": 789,
+     "train_bytes": 206468,
+     "feedback_records": 729,
+     "eval_records": 50168,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32777,
+       "train_seconds": 0.021095
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g9.dict",
+      "bytes": 2048,
+      "dict_id": 32777,
+      "sha256": "70e0c876c70ed67f2bb15e370ac394b5832e20003fb8171bf165887c597c0a92"
+     },
+     "eval": {
+      "n_records": 50168,
+      "raw_bytes": 13032468,
+      "compressed_bytes": 2353228,
+      "frame_header_bytes": 426375,
+      "compressed_bytes_excl_header": 1926853,
+      "ratio": 5.53812380270845,
+      "sections": {
+       "frame_header": 426375,
+       "block_headers": 150504,
+       "literals_section": 923184,
+       "sequences_section": 853165
+      },
+      "literal_bytes_regenerated": 1464346
+     }
+    },
+    {
+     "group": "ts-preserve-service",
+     "n_members": 1,
+     "members": [
+      "ts-preserve-service"
+     ],
+     "members_sha256": "a759eab382ddc008633fb3f9237e0b36015b5bf14246eefefa1304da25d1508b",
+     "mining_bytes": 20622478,
+     "dict_size": 2048,
+     "train_records": 795,
+     "train_bytes": 206024,
+     "feedback_records": 277,
+     "eval_records": 21192,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32778,
+       "train_seconds": 0.022882
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g10.dict",
+      "bytes": 2048,
+      "dict_id": 32778,
+      "sha256": "10f81275d2248926b6efed48166b08dc064bc4cf67c66511f5a9d3710c5d525e"
+     },
+     "eval": {
+      "n_records": 21192,
+      "raw_bytes": 5464443,
+      "compressed_bytes": 1229558,
+      "frame_header_bytes": 173387,
+      "compressed_bytes_excl_header": 1056171,
+      "ratio": 4.44423361891021,
+      "sections": {
+       "frame_header": 173387,
+       "block_headers": 63576,
+       "literals_section": 608603,
+       "sequences_section": 383992
+      },
+      "literal_bytes_regenerated": 877848
+     }
+    },
+    {
+     "group": "ts-preserve-other-service",
+     "n_members": 1,
+     "members": [
+      "ts-preserve-other-service"
+     ],
+     "members_sha256": "0d9597ef11b51a71aa17b908f6395aae8861a6b91bfca6dfb96b8dcb1fbeaf8e",
+     "mining_bytes": 15043190,
+     "dict_size": 2048,
+     "train_records": 768,
+     "train_bytes": 205505,
+     "feedback_records": 203,
+     "eval_records": 13211,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32779,
+       "train_seconds": 0.022415
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g11.dict",
+      "bytes": 2048,
+      "dict_id": 32779,
+      "sha256": "924ee9081eddc1dc515889c44f97dae51603accf6e43599b0d0ec8f0fd9f609d"
+     },
+     "eval": {
+      "n_records": 13211,
+      "raw_bytes": 3526826,
+      "compressed_bytes": 773524,
+      "frame_header_bytes": 108775,
+      "compressed_bytes_excl_header": 664749,
+      "ratio": 4.559426727548208,
+      "sections": {
+       "frame_header": 108775,
+       "block_headers": 39633,
+       "literals_section": 379196,
+       "sequences_section": 245920
+      },
+      "literal_bytes_regenerated": 550309
+     }
+    },
+    {
+     "group": "ts-food-service",
+     "n_members": 1,
+     "members": [
+      "ts-food-service"
+     ],
+     "members_sha256": "58cec8511634ca49ef955cb4f3951f49be6ef25c4972345e45871ccae4f8ea2f",
+     "mining_bytes": 12568333,
+     "dict_size": 2048,
+     "train_records": 919,
+     "train_bytes": 205012,
+     "feedback_records": 430,
+     "eval_records": 13282,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32780,
+       "train_seconds": 0.021498
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g12.dict",
+      "bytes": 2048,
+      "dict_id": 32780,
+      "sha256": "13827f48b39f4c073cef95acf7f08e08b6f13960793f2610a12807729f336219"
+     },
+     "eval": {
+      "n_records": 13282,
+      "raw_bytes": 2956284,
+      "compressed_bytes": 600087,
+      "frame_header_bytes": 106257,
+      "compressed_bytes_excl_header": 493830,
+      "ratio": 4.9264256682781,
+      "sections": {
+       "frame_header": 106257,
+       "block_headers": 39846,
+       "literals_section": 276371,
+       "sequences_section": 177613
+      },
+      "literal_bytes_regenerated": 429102
+     }
+    },
+    {
+     "group": "ts-consign-service",
+     "n_members": 1,
+     "members": [
+      "ts-consign-service"
+     ],
+     "members_sha256": "206d1cbc2e68abe0d4114ef5b020a1bd7b14ffd2e0ef3a6cb0d986664dcbbff1",
+     "mining_bytes": 10446031,
+     "dict_size": 2048,
+     "train_records": 670,
+     "train_bytes": 202863,
+     "feedback_records": 332,
+     "eval_records": 8716,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32781,
+       "train_seconds": 0.02434
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g13.dict",
+      "bytes": 2048,
+      "dict_id": 32781,
+      "sha256": "b4223271b4fc33468119d13adc23b35aae24f42f380dabc6c0ed333ba7c4d85d"
+     },
+     "eval": {
+      "n_records": 8716,
+      "raw_bytes": 2668270,
+      "compressed_bytes": 582930,
+      "frame_header_bytes": 73464,
+      "compressed_bytes_excl_header": 509466,
+      "ratio": 4.5773420479302835,
+      "sections": {
+       "frame_header": 73464,
+       "block_headers": 26148,
+       "literals_section": 327819,
+       "sequences_section": 155499
+      },
+      "literal_bytes_regenerated": 533134
+     }
+    },
+    {
+     "group": "ts-security-service",
+     "n_members": 1,
+     "members": [
+      "ts-security-service"
+     ],
+     "members_sha256": "051da936f585a32030e38d0879b994f744d11a0041b302cbe6ce7c23116aad30",
+     "mining_bytes": 9991594,
+     "dict_size": 2048,
+     "train_records": 811,
+     "train_bytes": 206950,
+     "feedback_records": 129,
+     "eval_records": 9928,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32782,
+       "train_seconds": 0.026333
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g14.dict",
+      "bytes": 2048,
+      "dict_id": 32782,
+      "sha256": "9c7389c771c901d7621c0c89eeb19692d7ff290276dd7a490ebdd2ac30485cd2"
+     },
+     "eval": {
+      "n_records": 9928,
+      "raw_bytes": 2510366,
+      "compressed_bytes": 464428,
+      "frame_header_bytes": 83147,
+      "compressed_bytes_excl_header": 381281,
+      "ratio": 5.4052856416925765,
+      "sections": {
+       "frame_header": 83147,
+       "block_headers": 29784,
+       "literals_section": 195037,
+       "sequences_section": 156460
+      },
+      "literal_bytes_regenerated": 307613
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 36,
+     "members": [
+      "ts-contacts-service",
+      "ts-admin-travel-service",
+      "ts-admin-basic-info-service",
+      "ts-food-map-service",
+      "ts-inside-payment-service",
+      "ts-assurance-service",
+      "ts-station-mongo",
+      "ts-route-mongo",
+      "ts-order-other-mongo",
+      "ts-train-mongo",
+      "ts-price-mongo",
+      "ts-auth-mongo",
+      "ts-config-mongo",
+      "ts-travel-mongo",
+      "ts-travel2-mongo",
+      "ts-order-mongo",
+      "ts-inside-payment-mongo",
+      "ts-contacts-mongo",
+      "ts-consign-price-mongo",
+      "ts-security-mongo",
+      "ts-consign-mongo",
+      "ts-food-map-mongo",
+      "ts-assurance-mongo",
+      "ts-user-mongo",
+      "ts-food-mongo",
+      "ts-payment-mongo",
+      "ts-preserve-other-mongo",
+      "ts-ticket-office-mongo",
+      "ts-notification-mongo",
+      "ts-preserve-mongo",
+      "ts-ticketinfo-service",
+      "ts-config-service",
+      "ts-station-service",
+      "ts-train-service",
+      "ts-user-service",
+      "ts-consign-price-service"
+     ],
+     "members_sha256": "7ed63c7188267ed1f908791e21554e53a849d783e099b6bc4612ac0b157cf883",
+     "mining_bytes": 36286802,
+     "dict_size": 2048,
+     "train_records": 730,
+     "train_bytes": 207819,
+     "feedback_records": 911,
+     "eval_records": 31792,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32783,
+       "train_seconds": 0.02491
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-rcaeval-re2-tt-logs-32k-s1/dicts/mining-source16-equal/g15.dict",
+      "bytes": 2048,
+      "dict_id": 32783,
+      "sha256": "28bd1afbfdbfd9d93f29c7ba4cecca2fc7899a8c60e7f296f9a65792f4b8a489"
+     },
+     "eval": {
+      "n_records": 31792,
+      "raw_bytes": 8969857,
+      "compressed_bytes": 2231437,
+      "frame_header_bytes": 267256,
+      "compressed_bytes_excl_header": 1964181,
+      "ratio": 4.019767082825999,
+      "sections": {
+       "frame_header": 267256,
+       "block_headers": 95376,
+       "literals_section": 1124877,
+       "sequences_section": 743928
+      },
+      "literal_bytes_regenerated": 1594459
+     }
+    }
+   ]
+  }
+ ]
+}

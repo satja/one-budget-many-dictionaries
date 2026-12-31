@@ -1,0 +1,36 @@
+{
+ "run_id": "revision-onpair-otel-demo-logs-s1",
+ "dataset": "otel-demo-logs",
+ "records_sha256": "9b208eaef9e30fe53178c4fb10830b12c6ae09fe83ecb4de25cc374d386eb4c4",
+ "seed": 1,
+ "n_records": 84633,
+ "training_records": 256,
+ "sample_sha256": "861c7e5858a0f58edb034585fb5e27adfdc140287a95e44b63c6ef6069c30772",
+ "raw_bytes": 78563851,
+ "data_scored": {
+  "block": "validation",
+  "start": 423164,
+  "end": 507797
+ },
+ "provenance": {
+  "script": "paper/codecs/onpair.py",
+  "git_commit": "dc3512fc2f07363e1e09640661f9e262dcb2fd4c",
+  "created_utc": "2026-12-24T06:56:33+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "revision": "f8ecc64fa7786cfa6fc46d46564135ee99a8ba49",
+ "bits": 12,
+ "sample_fraction": 1.0,
+ "budget": 131072,
+ "roundtrip": true,
+ "binary_sha256": "cbf86d6a3d27bc4f03e6c106927459c077145a902569e50a57cab71cfabe253f",
+ "model_bytes": 30354,
+ "compressed_bytes": 16033860,
+ "boundary_index_bytes": 338540
+}

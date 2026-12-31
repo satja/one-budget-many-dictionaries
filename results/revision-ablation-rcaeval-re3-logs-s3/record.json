@@ -1,0 +1,8302 @@
+{
+ "run_id": "revision-ablation-rcaeval-re3-logs-s3",
+ "source_run": "2026-11-30-v3-rcaeval-re3-logs-s3",
+ "source_sha256": "d5d724503158fa281d05724422dc1c8bc60fd8775282450361e1db84805a8c70",
+ "dataset": {
+  "corpus_id": "rcaeval-re3-logs",
+  "records_sha256": "96435f6312a2939eae6a3f731ee9226d366846825cc3be4c29859d25b9314ca1",
+  "split_version": "v1"
+ },
+ "data_scored": {
+  "block": "validation",
+  "start": 1047603,
+  "end": 1257124,
+  "n_records": 209521
+ },
+ "seed": 3,
+ "results": [
+  {
+   "budget": 32768,
+   "variant": "equal",
+   "groups": [
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 788463,
+        "trainer_seconds": 0.030739
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1031062,
+        "trainer_seconds": 0.029919
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 792980,
+        "trainer_seconds": 0.030473
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 779178,
+        "trainer_seconds": 0.031341
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 783011,
+        "trainer_seconds": 0.031455
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 810466,
+        "trainer_seconds": 0.031268
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 21967,
+      "refinalized": true,
+      "refinal_judge_bytes": 778555
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/32768/g0.dict",
+      "bytes": 4096,
+      "sha256": "11835cdd4f9b7b4c0a495c1b0d9e585281a40e1180eaf9ff09dc346d7c47f413"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 207356,
+        "trainer_seconds": 0.025402
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 203648,
+        "trainer_seconds": 0.025463
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 231461,
+        "trainer_seconds": 0.025419
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 217580,
+        "trainer_seconds": 0.02539
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 229301,
+        "trainer_seconds": 0.0252
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 216632,
+        "trainer_seconds": 0.025027
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 4902,
+      "refinalized": true,
+      "refinal_judge_bytes": 203569
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/32768/g1.dict",
+      "bytes": 4096,
+      "sha256": "d4b54a8940ff68f64ed0de46888b99e26205d5c2b200d4d9682cb1f81f492e20"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 158459,
+        "trainer_seconds": 0.026623
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 137668,
+        "trainer_seconds": 0.02685
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 163468,
+        "trainer_seconds": 0.025738
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 143226,
+        "trainer_seconds": 0.027402
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 163535,
+        "trainer_seconds": 0.027293
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 141275,
+        "trainer_seconds": 0.028498
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 3670,
+      "refinalized": false,
+      "refinal_judge_bytes": 137747
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/32768/g2.dict",
+      "bytes": 4096,
+      "sha256": "a7eaeab2b8945926f34d567a422f0ce514c07f14d718ad6f95aa8e1e9d416c3a"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 153551,
+        "trainer_seconds": 0.02961
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 156692,
+        "trainer_seconds": 0.028304
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 153170,
+        "trainer_seconds": 0.027841
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 146954,
+        "trainer_seconds": 0.027943
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 154792,
+        "trainer_seconds": 0.027595
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 147425,
+        "trainer_seconds": 0.027972
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 4409,
+      "refinalized": true,
+      "refinal_judge_bytes": 145000
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/32768/g3.dict",
+      "bytes": 4096,
+      "sha256": "47f30476317810f8ffc3553d35a0d90a016d37a2ad204e8cf112b8c4e711c1b1"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 26753,
+        "trainer_seconds": 0.032082
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 27236,
+        "trainer_seconds": 0.024829
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 28087,
+        "trainer_seconds": 0.032777
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 27719,
+        "trainer_seconds": 0.025448
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 32489,
+        "trainer_seconds": 0.025779
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 28017,
+        "trainer_seconds": 0.024709
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 471,
+      "refinalized": true,
+      "refinal_judge_bytes": 26728
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/32768/g4.dict",
+      "bytes": 4096,
+      "sha256": "063cd4ddc09ed45d7afbb093840922e9793a4ce0bd293070a94b076df2355af1"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 10916,
+        "trainer_seconds": 0.019749
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 10903,
+        "trainer_seconds": 0.016833
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 11034,
+        "trainer_seconds": 0.025685
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 11738,
+        "trainer_seconds": 0.020939
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 11647,
+        "trainer_seconds": 0.025364
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 10967,
+        "trainer_seconds": 0.021058
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 244,
+      "refinalized": true,
+      "refinal_judge_bytes": 10888
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/32768/g5.dict",
+      "bytes": 4096,
+      "sha256": "39d391f68ba50216feab91360b0725307609b825e5a7876e83dda42be5970634"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1060529,
+        "trainer_seconds": 0.026067
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1056949,
+        "trainer_seconds": 0.021907
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1087042,
+        "trainer_seconds": 0.025364
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1057689,
+        "trainer_seconds": 0.028268
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1085878,
+        "trainer_seconds": 0.026179
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1076377,
+        "trainer_seconds": 0.026369
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 29944,
+      "refinalized": true,
+      "refinal_judge_bytes": 1049959
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/32768/g6.dict",
+      "bytes": 4094,
+      "sha256": "d143fa2419fa4638957a6dd95e964697281a39d7295d40d9890179b6e8238b9a"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 693268,
+        "trainer_seconds": 0.026459
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 646955,
+        "trainer_seconds": 0.026553
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 691959,
+        "trainer_seconds": 0.025137
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 661196,
+        "trainer_seconds": 0.027586
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 693875,
+        "trainer_seconds": 0.027371
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 618759,
+        "trainer_seconds": 0.026736
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 9470,
+      "refinalized": true,
+      "refinal_judge_bytes": 618558
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/32768/g7.dict",
+      "bytes": 4096,
+      "sha256": "fbac8fa1ff4b53e9710c9c50da4409f3e447c03fdbe8228e9cba9a414f5310ac"
+     }
+    }
+   ],
+   "compressed_bytes": 8140178,
+   "subblocks": [
+    405965,
+    405102,
+    404184,
+    409677,
+    408570,
+    409293,
+    405187,
+    406094,
+    405846,
+    406550,
+    406371,
+    406561,
+    410387,
+    407359,
+    406265,
+    404456,
+    407204,
+    409099,
+    407302,
+    408706
+   ],
+   "workflow_seconds": 12.52640108599735
+  },
+  {
+   "budget": 32768,
+   "variant": "proportional",
+   "groups": [
+    {
+     "size": 9611,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 804665,
+        "trainer_seconds": 0.063525
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 801841,
+        "trainer_seconds": 0.066053
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 796882,
+        "trainer_seconds": 0.065613
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 787580,
+        "trainer_seconds": 0.064386
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 781997,
+        "trainer_seconds": 0.062217
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 787377,
+        "trainer_seconds": 0.065357
+       }
+      ],
+      "chosen": "mining+200",
+      "judge_records": 21967,
+      "refinalized": true,
+      "refinal_judge_bytes": 781980
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/32768/g0.dict",
+      "bytes": 9611,
+      "sha256": "60947cad90b9aed9c08b2e2b1a96c34d465b0649b1f45df71f5e620d4e11378e"
+     }
+    },
+    {
+     "size": 3188,
+     "calls": 18,
+     "params": {
+      "k": 1600,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 205204,
+        "trainer_seconds": 0.024001
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 205044,
+        "trainer_seconds": 0.023922
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 209405,
+        "trainer_seconds": 0.021594
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 233162,
+        "trainer_seconds": 0.019315
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 228626,
+        "trainer_seconds": 0.02029
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 203396,
+        "trainer_seconds": 0.019742
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 4902,
+      "refinalized": false,
+      "refinal_judge_bytes": 203458
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/32768/g1.dict",
+      "bytes": 3188,
+      "sha256": "3db0327e6be7011e0cb94af8ec45a8333067eda51eb4fb886946fb82bd428dfe"
+     }
+    },
+    {
+     "size": 2554,
+     "calls": 18,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 154130,
+        "trainer_seconds": 0.020934
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 179859,
+        "trainer_seconds": 0.020979
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 159228,
+        "trainer_seconds": 0.021187
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 159420,
+        "trainer_seconds": 0.020451
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 151808,
+        "trainer_seconds": 0.02035
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 158627,
+        "trainer_seconds": 0.020432
+       }
+      ],
+      "chosen": "mining+200",
+      "judge_records": 3670,
+      "refinalized": true,
+      "refinal_judge_bytes": 150982
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/32768/g2.dict",
+      "bytes": 2554,
+      "sha256": "77ad47dc79f4da4742b9cc57464080a13e74277a70c68e8534bf4c03d27980a0"
+     }
+    },
+    {
+     "size": 1809,
+     "calls": 18,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 152002,
+        "trainer_seconds": 0.016697
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 167571,
+        "trainer_seconds": 0.016596
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 158115,
+        "trainer_seconds": 0.016547
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 154270,
+        "trainer_seconds": 0.015881
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 156289,
+        "trainer_seconds": 0.01583
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 161945,
+        "trainer_seconds": 0.015878
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 4409,
+      "refinalized": true,
+      "refinal_judge_bytes": 151833
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/32768/g3.dict",
+      "bytes": 1809,
+      "sha256": "ddb848179b4a79dd21a9857a8011a63adcc55f63f098147afbd1987fde722129"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 27825,
+        "trainer_seconds": 0.011404
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 49638,
+        "trainer_seconds": 0.01167
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 29881,
+        "trainer_seconds": 0.011514
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 37819,
+        "trainer_seconds": 0.011495
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 28503,
+        "trainer_seconds": 0.011653
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 28324,
+        "trainer_seconds": 0.010903
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 471,
+      "refinalized": false,
+      "refinal_judge_bytes": 27919
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/32768/g4.dict",
+      "bytes": 1024,
+      "sha256": "775795f769609d3972ad34158f473fead044b0b4abf7fba24260a1d36aed0f48"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 11190,
+        "trainer_seconds": 0.012199
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 10884,
+        "trainer_seconds": 0.012063
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 11623,
+        "trainer_seconds": 0.011769
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 10863,
+        "trainer_seconds": 0.011567
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 11026,
+        "trainer_seconds": 0.011526
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 10789,
+        "trainer_seconds": 0.011568
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 244,
+      "refinalized": true,
+      "refinal_judge_bytes": 10757
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/32768/g5.dict",
+      "bytes": 1024,
+      "sha256": "4e9a9408d34e620169fbeb080d1545a0216eb987eb4ace4832392b2cdf5d16cb"
+     }
+    },
+    {
+     "size": 9452,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1026077,
+        "trainer_seconds": 0.069034
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1038437,
+        "trainer_seconds": 0.071085
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1360103,
+        "trainer_seconds": 0.067448
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1044545,
+        "trainer_seconds": 0.06689
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1075974,
+        "trainer_seconds": 0.068128
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1074797,
+        "trainer_seconds": 0.068368
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 29944,
+      "refinalized": false,
+      "refinal_judge_bytes": 1029481
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/32768/g6.dict",
+      "bytes": 9452,
+      "sha256": "a1d4f9d9adb985a01a66940f3734ffaffd2ae6cf45622a80a66988fc1b6cd9b8"
+     }
+    },
+    {
+     "size": 4106,
+     "calls": 20,
+     "params": {
+      "k": 800,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 693380,
+        "trainer_seconds": 0.02702
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 605454,
+        "trainer_seconds": 0.027276
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 725718,
+        "trainer_seconds": 0.027755
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 693003,
+        "trainer_seconds": 0.027832
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 731607,
+        "trainer_seconds": 0.026111
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 618771,
+        "trainer_seconds": 0.027175
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 9470,
+      "refinalized": true,
+      "refinal_judge_bytes": 600526
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/32768/g7.dict",
+      "bytes": 4106,
+      "sha256": "9544ed0e5cb6b588d6a98b7e57ac242e31b6164068e4e9d5c974d449c367221c"
+     }
+    }
+   ],
+   "compressed_bytes": 8236034,
+   "subblocks": [
+    412325,
+    411819,
+    411536,
+    413455,
+    413547,
+    412942,
+    409090,
+    408598,
+    409586,
+    412386,
+    410715,
+    410708,
+    415817,
+    413623,
+    410981,
+    409530,
+    411321,
+    414666,
+    411848,
+    411541
+   ],
+   "workflow_seconds": 12.91524279701116
+  },
+  {
+   "budget": 32768,
+   "variant": "label-dp",
+   "groups": [
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 788463,
+        "trainer_seconds": 0.029875
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1031062,
+        "trainer_seconds": 0.029606
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 792980,
+        "trainer_seconds": 0.029756
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 779178,
+        "trainer_seconds": 0.029884
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 783011,
+        "trainer_seconds": 0.032011
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 810466,
+        "trainer_seconds": 0.030871
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 21967,
+      "refinalized": true,
+      "refinal_judge_bytes": 778555
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/32768/g0.dict",
+      "bytes": 4096,
+      "sha256": "11835cdd4f9b7b4c0a495c1b0d9e585281a40e1180eaf9ff09dc346d7c47f413"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1039797,
+        "trainer_seconds": 0.032465
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1063004,
+        "trainer_seconds": 0.031093
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1032460,
+        "trainer_seconds": 0.031846
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1066333,
+        "trainer_seconds": 0.032587
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1030748,
+        "trainer_seconds": 0.032364
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1019089,
+        "trainer_seconds": 0.033146
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 29915,
+      "refinalized": false,
+      "refinal_judge_bytes": 1021443
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/32768/g1.dict",
+      "bytes": 4096,
+      "sha256": "20f0eb8271f6b7813a41c5bc0521da6bede7b7fb22387827b32aa48faca7f108"
+     }
+    },
+    {
+     "size": 16384,
+     "calls": 22,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 467557,
+        "trainer_seconds": 0.067117
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 500420,
+        "trainer_seconds": 0.06974
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 493374,
+        "trainer_seconds": 0.065689
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 496307,
+        "trainer_seconds": 0.083438
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 472939,
+        "trainer_seconds": 0.076413
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 519161,
+        "trainer_seconds": 0.080626
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 8677,
+      "refinalized": true,
+      "refinal_judge_bytes": 465899
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/32768/g2.dict",
+      "bytes": 16384,
+      "sha256": "955cd543d111c7bc6550173b70998b5da062a5c4d2f84c6a825935d9fd5ed235"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 204844,
+        "trainer_seconds": 0.010549
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 201544,
+        "trainer_seconds": 0.01
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 232444,
+        "trainer_seconds": 0.010271
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 394462,
+        "trainer_seconds": 0.010972
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 207825,
+        "trainer_seconds": 0.01054
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 204617,
+        "trainer_seconds": 0.01101
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 4902,
+      "refinalized": false,
+      "refinal_judge_bytes": 202872
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/32768/g3.dict",
+      "bytes": 1024,
+      "sha256": "f2fcdc416f0fd6adc10ac10a78430016ed550be4c90406ffc6803b5385c7ad33"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 151518,
+        "trainer_seconds": 0.017189
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 175646,
+        "trainer_seconds": 0.017691
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 168934,
+        "trainer_seconds": 0.017883
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 150308,
+        "trainer_seconds": 0.018262
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 192798,
+        "trainer_seconds": 0.018035
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 151047,
+        "trainer_seconds": 0.017396
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 3670,
+      "refinalized": true,
+      "refinal_judge_bytes": 148395
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/32768/g4.dict",
+      "bytes": 2048,
+      "sha256": "86548599fe67d97fe6cb8711d28cf10af9f8db3e1538ed5220dcfad3cda443a2"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 146762,
+        "trainer_seconds": 0.016103
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 148521,
+        "trainer_seconds": 0.019123
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 148046,
+        "trainer_seconds": 0.018852
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 141473,
+        "trainer_seconds": 0.017994
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 146121,
+        "trainer_seconds": 0.019046
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 150541,
+        "trainer_seconds": 0.019107
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 4409,
+      "refinalized": true,
+      "refinal_judge_bytes": 140363
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/32768/g5.dict",
+      "bytes": 2048,
+      "sha256": "63f611805c4d21f472b94e9839b78f484a020915fa4689e5cb7fba7a7b9dcc9d"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 800,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 45807,
+        "trainer_seconds": 0.013988
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 52401,
+        "trainer_seconds": 0.013388
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 52657,
+        "trainer_seconds": 0.011941
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 52544,
+        "trainer_seconds": 0.012351
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 60279,
+        "trainer_seconds": 0.01374
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 52532,
+        "trainer_seconds": 0.01295
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 793,
+      "refinalized": true,
+      "refinal_judge_bytes": 45317
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/32768/g6.dict",
+      "bytes": 1023,
+      "sha256": "0dd039ecab03ddea14fc77ba551c65605781523fbf2a4a0c0b111e6cb7865274"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 27825,
+        "trainer_seconds": 0.01026
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 49638,
+        "trainer_seconds": 0.010339
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 29881,
+        "trainer_seconds": 0.010363
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 37819,
+        "trainer_seconds": 0.010579
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 28503,
+        "trainer_seconds": 0.011734
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 28324,
+        "trainer_seconds": 0.011627
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 471,
+      "refinalized": false,
+      "refinal_judge_bytes": 27919
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/32768/g7.dict",
+      "bytes": 1024,
+      "sha256": "77226766c6b5cfd775d0f95cf2529896c438cc54d95cdeee8a7413f65e6ec4ed"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 11190,
+        "trainer_seconds": 0.009194
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 10884,
+        "trainer_seconds": 0.008739
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 11623,
+        "trainer_seconds": 0.008337
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 10863,
+        "trainer_seconds": 0.008869
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 11026,
+        "trainer_seconds": 0.008318
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 10789,
+        "trainer_seconds": 0.008334
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 244,
+      "refinalized": true,
+      "refinal_judge_bytes": 10757
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/32768/g8.dict",
+      "bytes": 1024,
+      "sha256": "583cc20c68ab19d4fd0957a95ce5b91377990867bdd23b95058f683b5e83743f"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    }
+   ],
+   "compressed_bytes": 8089010,
+   "subblocks": [
+    405263,
+    404080,
+    404263,
+    405776,
+    404716,
+    404933,
+    402654,
+    403700,
+    403408,
+    405045,
+    404063,
+    402897,
+    405024,
+    406053,
+    404546,
+    403171,
+    405000,
+    403896,
+    404021,
+    406501
+   ],
+   "workflow_seconds": 12.36319991700293
+  },
+  {
+   "budget": 65536,
+   "variant": "equal",
+   "groups": [
+    {
+     "size": 6559,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 795029,
+        "trainer_seconds": 0.047587
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 832208,
+        "trainer_seconds": 0.048775
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 778708,
+        "trainer_seconds": 0.039222
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 799172,
+        "trainer_seconds": 0.04821
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 787996,
+        "trainer_seconds": 0.047125
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 871582,
+        "trainer_seconds": 0.045734
+       }
+      ],
+      "chosen": "mining+100",
+      "judge_records": 21967,
+      "refinalized": false,
+      "refinal_judge_bytes": 780072
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/65536/g0.dict",
+      "bytes": 6559,
+      "sha256": "43dd87012e75235194be8e30ce3fb2579bf2d5cf7449ab2f53b94ec233b9bb31"
+     }
+    },
+    {
+     "size": 6553,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1018307,
+        "trainer_seconds": 0.047167
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1051109,
+        "trainer_seconds": 0.046404
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1426166,
+        "trainer_seconds": 0.050597
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1070880,
+        "trainer_seconds": 0.044727
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1106275,
+        "trainer_seconds": 0.049326
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1070015,
+        "trainer_seconds": 0.049806
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 29915,
+      "refinalized": true,
+      "refinal_judge_bytes": 1001342
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/65536/g1.dict",
+      "bytes": 6553,
+      "sha256": "d50db3f6431d2cbbbd2aa9a2883df51e31ae5dbd7624a525e488535651df6e20"
+     }
+    },
+    {
+     "size": 6553,
+     "calls": 22,
+     "params": {
+      "k": 800,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 622676,
+        "trainer_seconds": 0.035131
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 512296,
+        "trainer_seconds": 0.036152
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 644631,
+        "trainer_seconds": 0.035536
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 509858,
+        "trainer_seconds": 0.036056
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 612190,
+        "trainer_seconds": 0.037124
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 524464,
+        "trainer_seconds": 0.036972
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 8677,
+      "refinalized": true,
+      "refinal_judge_bytes": 507897
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/65536/g2.dict",
+      "bytes": 6553,
+      "sha256": "ce62cddce24dc6c62475a92cd5722d35841102512e05da346d324b30f872400b"
+     }
+    },
+    {
+     "size": 6553,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 208283,
+        "trainer_seconds": 0.037977
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 219688,
+        "trainer_seconds": 0.058642
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 203699,
+        "trainer_seconds": 0.043156
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 220332,
+        "trainer_seconds": 0.044481
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 221043,
+        "trainer_seconds": 0.044954
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 231677,
+        "trainer_seconds": 0.043726
+       }
+      ],
+      "chosen": "mining+100",
+      "judge_records": 4902,
+      "refinalized": true,
+      "refinal_judge_bytes": 202691
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/65536/g3.dict",
+      "bytes": 6553,
+      "sha256": "ae5576d4969e5a5b3b667c22a65a16c4c1abd11157a1dcab1765e83a4e3db484"
+     }
+    },
+    {
+     "size": 6553,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 148480,
+        "trainer_seconds": 0.038745
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 149969,
+        "trainer_seconds": 0.033383
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 157014,
+        "trainer_seconds": 0.030571
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 146628,
+        "trainer_seconds": 0.029538
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 149768,
+        "trainer_seconds": 0.028624
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 146510,
+        "trainer_seconds": 0.029956
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 3670,
+      "refinalized": false,
+      "refinal_judge_bytes": 146536
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/65536/g4.dict",
+      "bytes": 6553,
+      "sha256": "5f26d4596a58cb0581fb49b8299b8dcecb5b4293cc01ca5996ed4511e9f55638"
+     }
+    },
+    {
+     "size": 6553,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 145372,
+        "trainer_seconds": 0.047549
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 141406,
+        "trainer_seconds": 0.045917
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 144833,
+        "trainer_seconds": 0.048747
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 146131,
+        "trainer_seconds": 0.048937
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 154294,
+        "trainer_seconds": 0.050764
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 150706,
+        "trainer_seconds": 0.048653
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 4409,
+      "refinalized": true,
+      "refinal_judge_bytes": 141352
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/65536/g5.dict",
+      "bytes": 6553,
+      "sha256": "8c773ea79ce5c4a58c2e9f12d2bcf5d09c699f924eaf5e13d07277ec2598e2cd"
+     }
+    },
+    {
+     "size": 6553,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 42241,
+        "trainer_seconds": 0.045077
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 40670,
+        "trainer_seconds": 0.040983
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 45570,
+        "trainer_seconds": 0.040633
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 39934,
+        "trainer_seconds": 0.044857
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 44270,
+        "trainer_seconds": 0.042698
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 41598,
+        "trainer_seconds": 0.042393
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 793,
+      "refinalized": true,
+      "refinal_judge_bytes": 39422
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/65536/g6.dict",
+      "bytes": 6553,
+      "sha256": "47dff83772777bff96877b9e4ce945ca60163adda19d3f989ebdc47a47e8295f"
+     }
+    },
+    {
+     "size": 6553,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 26641,
+        "trainer_seconds": 0.039101
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 26454,
+        "trainer_seconds": 0.038678
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 27792,
+        "trainer_seconds": 0.039091
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 26792,
+        "trainer_seconds": 0.031519
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 26346,
+        "trainer_seconds": 0.037408
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 26884,
+        "trainer_seconds": 0.039598
+       }
+      ],
+      "chosen": "mining+200",
+      "judge_records": 471,
+      "refinalized": true,
+      "refinal_judge_bytes": 26301
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/65536/g7.dict",
+      "bytes": 6553,
+      "sha256": "0ea71d44247466e7411e2d2c221fc426b6fdc1c35d5f1085806094c8e31fa7f5"
+     }
+    },
+    {
+     "size": 6553,
+     "calls": 22,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 11071,
+        "trainer_seconds": 0.028873
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 11134,
+        "trainer_seconds": 0.021694
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 11048,
+        "trainer_seconds": 0.034121
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 11602,
+        "trainer_seconds": 0.025166
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 11174,
+        "trainer_seconds": 0.036845
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 11131,
+        "trainer_seconds": 0.02129
+       }
+      ],
+      "chosen": "mining+100",
+      "judge_records": 244,
+      "refinalized": true,
+      "refinal_judge_bytes": 11047
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/65536/g8.dict",
+      "bytes": 6553,
+      "sha256": "ffe940139346fc8fd4e255992621bb365f7079f0ae6d62483dbac20667ab2c59"
+     }
+    },
+    {
+     "size": 6553,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1214,
+        "trainer_seconds": 0.009257
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1216,
+        "trainer_seconds": 0.008934
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1214,
+        "trainer_seconds": 0.008529
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1216,
+        "trainer_seconds": 0.009046
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1214,
+        "trainer_seconds": 0.008884
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1216,
+        "trainer_seconds": 0.009148
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 29,
+      "refinalized": true,
+      "refinal_judge_bytes": 1199
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/65536/g9.dict",
+      "bytes": 6553,
+      "sha256": "20eb0bd7db43d175e85fb2cb65fdfd88963ccdc441154b7ab86929d68d7c09f2"
+     }
+    }
+   ],
+   "compressed_bytes": 7798180,
+   "subblocks": [
+    391143,
+    391713,
+    390564,
+    389709,
+    390230,
+    389597,
+    388985,
+    388302,
+    389479,
+    389839,
+    388090,
+    387954,
+    390176,
+    392356,
+    390230,
+    389263,
+    389833,
+    391321,
+    389224,
+    390172
+   ],
+   "workflow_seconds": 16.562363913995796
+  },
+  {
+   "budget": 65536,
+   "variant": "proportional",
+   "groups": [
+    {
+     "size": 19491,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 829223,
+        "trainer_seconds": 0.084973
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 850056,
+        "trainer_seconds": 0.082891
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 864020,
+        "trainer_seconds": 0.086572
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 823882,
+        "trainer_seconds": 0.087539
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 830293,
+        "trainer_seconds": 0.088451
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 886247,
+        "trainer_seconds": 0.089519
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 21967,
+      "refinalized": false,
+      "refinal_judge_bytes": 823888
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/65536/g0.dict",
+      "bytes": 19491,
+      "sha256": "b35e98a93f409d886a2123abe8bd435aa3b0d761618490bb1632e67e7ab29f8a"
+     }
+    },
+    {
+     "size": 19147,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1056266,
+        "trainer_seconds": 0.103589
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1064492,
+        "trainer_seconds": 0.118907
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1097277,
+        "trainer_seconds": 0.103423
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1036737,
+        "trainer_seconds": 0.099415
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1102718,
+        "trainer_seconds": 0.118047
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 998686,
+        "trainer_seconds": 0.110721
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 29915,
+      "refinalized": true,
+      "refinal_judge_bytes": 985036
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/65536/g1.dict",
+      "bytes": 19147,
+      "sha256": "045955daca0eb3b51f928e619ce84cd7b418d6fbfa2aaf574afcb0476573b2ec"
+     }
+    },
+    {
+     "size": 7488,
+     "calls": 22,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 597599,
+        "trainer_seconds": 0.041491
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 499217,
+        "trainer_seconds": 0.041933
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 606895,
+        "trainer_seconds": 0.041313
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 505585,
+        "trainer_seconds": 0.044107
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 604338,
+        "trainer_seconds": 0.043675
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 493932,
+        "trainer_seconds": 0.041819
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 8677,
+      "refinalized": false,
+      "refinal_judge_bytes": 494047
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/65536/g2.dict",
+      "bytes": 7488,
+      "sha256": "0b7332d0c69e87df22db27cd84142c9315d96dc1ffe7e43ef81577c61ed85f54"
+     }
+    },
+    {
+     "size": 6465,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 207448,
+        "trainer_seconds": 0.044943
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 203811,
+        "trainer_seconds": 0.045165
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 209624,
+        "trainer_seconds": 0.045213
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 208954,
+        "trainer_seconds": 0.045668
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 207731,
+        "trainer_seconds": 0.045428
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 219597,
+        "trainer_seconds": 0.04048
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 4902,
+      "refinalized": true,
+      "refinal_judge_bytes": 203582
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/65536/g3.dict",
+      "bytes": 6465,
+      "sha256": "378c4956f9bb6eb7bb383e62b36e34213bc47e051fc8df00460a968944edc300"
+     }
+    },
+    {
+     "size": 5180,
+     "calls": 20,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 155190,
+        "trainer_seconds": 0.022485
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 144798,
+        "trainer_seconds": 0.023112
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 158177,
+        "trainer_seconds": 0.021765
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 131927,
+        "trainer_seconds": 0.022988
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 175698,
+        "trainer_seconds": 0.023501
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 133600,
+        "trainer_seconds": 0.028738
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 3670,
+      "refinalized": false,
+      "refinal_judge_bytes": 132549
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/65536/g4.dict",
+      "bytes": 5180,
+      "sha256": "b89e3d36cfdc28839ef2e97a61b45c7169f6cf932783ef5941f2bf3a95510a64"
+     }
+    },
+    {
+     "size": 3669,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 145627,
+        "trainer_seconds": 0.02578
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 143335,
+        "trainer_seconds": 0.027671
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 142707,
+        "trainer_seconds": 0.027101
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 164411,
+        "trainer_seconds": 0.027093
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 147783,
+        "trainer_seconds": 0.029733
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 146102,
+        "trainer_seconds": 0.029907
+       }
+      ],
+      "chosen": "mining+100",
+      "judge_records": 4409,
+      "refinalized": false,
+      "refinal_judge_bytes": 143096
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/65536/g5.dict",
+      "bytes": 3669,
+      "sha256": "87b66ddb8b80b6026c464ec1c091bdaf02fe05272c2944222b06377a11ab4c5e"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 800,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 45807,
+        "trainer_seconds": 0.012642
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 52401,
+        "trainer_seconds": 0.011929
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 52657,
+        "trainer_seconds": 0.009558
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 52544,
+        "trainer_seconds": 0.010359
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 60279,
+        "trainer_seconds": 0.009738
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 52532,
+        "trainer_seconds": 0.010633
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 793,
+      "refinalized": true,
+      "refinal_judge_bytes": 45317
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/65536/g6.dict",
+      "bytes": 1023,
+      "sha256": "0dd039ecab03ddea14fc77ba551c65605781523fbf2a4a0c0b111e6cb7865274"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 27825,
+        "trainer_seconds": 0.010714
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 49638,
+        "trainer_seconds": 0.010957
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 29881,
+        "trainer_seconds": 0.010111
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 37819,
+        "trainer_seconds": 0.008053
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 28503,
+        "trainer_seconds": 0.008064
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 28324,
+        "trainer_seconds": 0.010655
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 471,
+      "refinalized": false,
+      "refinal_judge_bytes": 27919
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/65536/g7.dict",
+      "bytes": 1024,
+      "sha256": "77226766c6b5cfd775d0f95cf2529896c438cc54d95cdeee8a7413f65e6ec4ed"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 11190,
+        "trainer_seconds": 0.008563
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 10884,
+        "trainer_seconds": 0.00869
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 11623,
+        "trainer_seconds": 0.009884
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 10863,
+        "trainer_seconds": 0.011059
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 11026,
+        "trainer_seconds": 0.009141
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 10789,
+        "trainer_seconds": 0.009797
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 244,
+      "refinalized": true,
+      "refinal_judge_bytes": 10757
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/65536/g8.dict",
+      "bytes": 1024,
+      "sha256": "583cc20c68ab19d4fd0957a95ce5b91377990867bdd23b95058f683b5e83743f"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1478,
+        "trainer_seconds": 0.01112
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1487,
+        "trainer_seconds": 0.010519
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1478,
+        "trainer_seconds": 0.009055
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1651,
+        "trainer_seconds": 0.008053
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1478,
+        "trainer_seconds": 0.008401
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1438,
+        "trainer_seconds": 0.010423
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 29,
+      "refinalized": true,
+      "refinal_judge_bytes": 1374
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/65536/g9.dict",
+      "bytes": 1024,
+      "sha256": "08a040699cc923b271f71a7d78557360815c2567fe07359f1d7c6add3eca9c66"
+     }
+    }
+   ],
+   "compressed_bytes": 8064086,
+   "subblocks": [
+    403052,
+    401887,
+    401959,
+    406224,
+    404819,
+    405376,
+    402745,
+    403750,
+    402349,
+    404644,
+    401720,
+    401283,
+    404081,
+    404583,
+    403295,
+    401611,
+    403197,
+    402496,
+    402913,
+    402102
+   ],
+   "workflow_seconds": 15.929434318997664
+  },
+  {
+   "budget": 65536,
+   "variant": "label-dp",
+   "groups": [
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 788463,
+        "trainer_seconds": 0.028202
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1031062,
+        "trainer_seconds": 0.02474
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 792980,
+        "trainer_seconds": 0.030629
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 779178,
+        "trainer_seconds": 0.026948
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 783011,
+        "trainer_seconds": 0.030017
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 810466,
+        "trainer_seconds": 0.03151
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 21967,
+      "refinalized": true,
+      "refinal_judge_bytes": 778555
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/65536/g0.dict",
+      "bytes": 4096,
+      "sha256": "11835cdd4f9b7b4c0a495c1b0d9e585281a40e1180eaf9ff09dc346d7c47f413"
+     }
+    },
+    {
+     "size": 8192,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1076116,
+        "trainer_seconds": 0.056045
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 994277,
+        "trainer_seconds": 0.051001
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1115894,
+        "trainer_seconds": 0.05262
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1030614,
+        "trainer_seconds": 0.056357
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1092750,
+        "trainer_seconds": 0.056286
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1015550,
+        "trainer_seconds": 0.05358
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 29915,
+      "refinalized": true,
+      "refinal_judge_bytes": 986424
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/65536/g1.dict",
+      "bytes": 8192,
+      "sha256": "b200895a2ca2ba07cf4849631138d926b8bf9421afedcd77e5da69c71b226adc"
+     }
+    },
+    {
+     "size": 32768,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 388391,
+        "trainer_seconds": 0.148892
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 489339,
+        "trainer_seconds": 0.135916
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 404326,
+        "trainer_seconds": 0.147219
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 490989,
+        "trainer_seconds": 0.15054
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 402533,
+        "trainer_seconds": 0.162756
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 515623,
+        "trainer_seconds": 0.150208
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 8677,
+      "refinalized": true,
+      "refinal_judge_bytes": 388375
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/65536/g2.dict",
+      "bytes": 32768,
+      "sha256": "c26a7b85969a9c78c6e5a43260fbec6cf7311dc82bc33b3380b8569957433089"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 204844,
+        "trainer_seconds": 0.008049
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 201544,
+        "trainer_seconds": 0.010649
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 232444,
+        "trainer_seconds": 0.010056
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 394462,
+        "trainer_seconds": 0.008361
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 207825,
+        "trainer_seconds": 0.011306
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 204617,
+        "trainer_seconds": 0.008409
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 4902,
+      "refinalized": false,
+      "refinal_judge_bytes": 202872
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/65536/g3.dict",
+      "bytes": 1024,
+      "sha256": "f2fcdc416f0fd6adc10ac10a78430016ed550be4c90406ffc6803b5385c7ad33"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 151518,
+        "trainer_seconds": 0.016419
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 175646,
+        "trainer_seconds": 0.016336
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 168934,
+        "trainer_seconds": 0.013681
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 150308,
+        "trainer_seconds": 0.016403
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 192798,
+        "trainer_seconds": 0.017576
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 151047,
+        "trainer_seconds": 0.016924
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 3670,
+      "refinalized": true,
+      "refinal_judge_bytes": 148395
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/65536/g4.dict",
+      "bytes": 2048,
+      "sha256": "86548599fe67d97fe6cb8711d28cf10af9f8db3e1538ed5220dcfad3cda443a2"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 146762,
+        "trainer_seconds": 0.016142
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 148521,
+        "trainer_seconds": 0.018674
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 148046,
+        "trainer_seconds": 0.018588
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 141473,
+        "trainer_seconds": 0.018505
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 146121,
+        "trainer_seconds": 0.018916
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 150541,
+        "trainer_seconds": 0.019535
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 4409,
+      "refinalized": true,
+      "refinal_judge_bytes": 140363
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/65536/g5.dict",
+      "bytes": 2048,
+      "sha256": "63f611805c4d21f472b94e9839b78f484a020915fa4689e5cb7fba7a7b9dcc9d"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 42194,
+        "trainer_seconds": 0.034911
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 42018,
+        "trainer_seconds": 0.034902
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 44351,
+        "trainer_seconds": 0.032152
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 47946,
+        "trainer_seconds": 0.03321
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 44559,
+        "trainer_seconds": 0.032756
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 42355,
+        "trainer_seconds": 0.032916
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 793,
+      "refinalized": true,
+      "refinal_judge_bytes": 41767
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/65536/g6.dict",
+      "bytes": 4096,
+      "sha256": "28a2d527987ab1234d62065d20df77940d1ff9f40c8a65df7802572e71f87c14"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 26077,
+        "trainer_seconds": 0.016594
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 37467,
+        "trainer_seconds": 0.017656
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 29236,
+        "trainer_seconds": 0.017719
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 28018,
+        "trainer_seconds": 0.016688
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 40041,
+        "trainer_seconds": 0.016488
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 25822,
+        "trainer_seconds": 0.01659
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 471,
+      "refinalized": true,
+      "refinal_judge_bytes": 25719
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/65536/g7.dict",
+      "bytes": 2048,
+      "sha256": "2e758b0fec4b9acb24f3df9e096693925c441c09b1a095ca324a3a2ace387c2f"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 10707,
+        "trainer_seconds": 0.013855
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 11429,
+        "trainer_seconds": 0.011902
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 10890,
+        "trainer_seconds": 0.016188
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 11143,
+        "trainer_seconds": 0.016362
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 11363,
+        "trainer_seconds": 0.016262
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 10724,
+        "trainer_seconds": 0.015999
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 244,
+      "refinalized": false,
+      "refinal_judge_bytes": 10748
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/65536/g8.dict",
+      "bytes": 2048,
+      "sha256": "13cd25e7cb2945fdedc7f5b8e89046dc630855413907f125819f9ff0ad308837"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1254,
+        "trainer_seconds": 0.0084
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1259,
+        "trainer_seconds": 0.009364
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1254,
+        "trainer_seconds": 0.010491
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1259,
+        "trainer_seconds": 0.010436
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1254,
+        "trainer_seconds": 0.010574
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1259,
+        "trainer_seconds": 0.009472
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 29,
+      "refinalized": true,
+      "refinal_judge_bytes": 1250
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/65536/g9.dict",
+      "bytes": 2048,
+      "sha256": "e7fbe99387e68157d41be1bf28df787322922bae14ba3cd36e665e76e8080e7c"
+     }
+    }
+   ],
+   "compressed_bytes": 7817203,
+   "subblocks": [
+    391112,
+    390807,
+    390077,
+    391527,
+    390568,
+    390516,
+    389809,
+    390556,
+    390088,
+    391349,
+    389953,
+    389843,
+    390940,
+    392219,
+    391355,
+    390236,
+    390366,
+    391841,
+    391620,
+    392421
+   ],
+   "workflow_seconds": 15.555005517002428
+  },
+  {
+   "budget": 131072,
+   "variant": "equal",
+   "groups": [
+    {
+     "size": 13109,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 829561,
+        "trainer_seconds": 0.076046
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 812149,
+        "trainer_seconds": 0.073769
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 817939,
+        "trainer_seconds": 0.078556
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 876852,
+        "trainer_seconds": 0.078031
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 833031,
+        "trainer_seconds": 0.076924
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 787389,
+        "trainer_seconds": 0.08048
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 21967,
+      "refinalized": false,
+      "refinal_judge_bytes": 787644
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/131072/g0.dict",
+      "bytes": 13109,
+      "sha256": "b69ef28a48fc5fab767c88a8b92f65bbc12e9bfb94c4c45bf06cb2dc00676022"
+     }
+    },
+    {
+     "size": 13107,
+     "calls": 22,
+     "params": {
+      "k": 800,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1089521,
+        "trainer_seconds": 0.069692
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1094808,
+        "trainer_seconds": 0.07466
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1112246,
+        "trainer_seconds": 0.073802
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1130971,
+        "trainer_seconds": 0.069713
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1100755,
+        "trainer_seconds": 0.068664
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1103609,
+        "trainer_seconds": 0.069836
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 29915,
+      "refinalized": true,
+      "refinal_judge_bytes": 1087940
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/131072/g1.dict",
+      "bytes": 13107,
+      "sha256": "bc3f7b1612596484103da317b8cce540a9b508f0b1543a98756ecb3a0aa9dd29"
+     }
+    },
+    {
+     "size": 13107,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 506473,
+        "trainer_seconds": 0.059039
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 477492,
+        "trainer_seconds": 0.071195
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 515637,
+        "trainer_seconds": 0.067063
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 487136,
+        "trainer_seconds": 0.076823
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 579687,
+        "trainer_seconds": 0.074959
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 499263,
+        "trainer_seconds": 0.072245
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 8677,
+      "refinalized": false,
+      "refinal_judge_bytes": 477570
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/131072/g2.dict",
+      "bytes": 13107,
+      "sha256": "10f330142c5107ec41657e0099d90807454b5cb7216c56bedae2acf26fcea0b8"
+     }
+    },
+    {
+     "size": 13107,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 212899,
+        "trainer_seconds": 0.06107
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 213385,
+        "trainer_seconds": 0.070679
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 217097,
+        "trainer_seconds": 0.070708
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 218374,
+        "trainer_seconds": 0.061051
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 231624,
+        "trainer_seconds": 0.06859
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 206749,
+        "trainer_seconds": 0.071354
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 4902,
+      "refinalized": true,
+      "refinal_judge_bytes": 205993
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/131072/g3.dict",
+      "bytes": 13107,
+      "sha256": "698bab9614b421fc2f568bb1ff2679764a6a79c88c39714163288cc6e369200d"
+     }
+    },
+    {
+     "size": 13107,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 158033,
+        "trainer_seconds": 0.061725
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 139089,
+        "trainer_seconds": 0.065365
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 151613,
+        "trainer_seconds": 0.060081
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 143065,
+        "trainer_seconds": 0.068062
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 158753,
+        "trainer_seconds": 0.067203
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 143232,
+        "trainer_seconds": 0.067105
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 3670,
+      "refinalized": true,
+      "refinal_judge_bytes": 135788
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/131072/g4.dict",
+      "bytes": 13107,
+      "sha256": "37f0616951adea4fc63bebcf09dd5222e512e3ae7d26c390ae4235bc34c9eb82"
+     }
+    },
+    {
+     "size": 13107,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 157621,
+        "trainer_seconds": 0.072879
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 148139,
+        "trainer_seconds": 0.073029
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 155896,
+        "trainer_seconds": 0.07157
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 153689,
+        "trainer_seconds": 0.07034
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 156647,
+        "trainer_seconds": 0.07653
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 151518,
+        "trainer_seconds": 0.072504
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 4409,
+      "refinalized": true,
+      "refinal_judge_bytes": 145066
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/131072/g5.dict",
+      "bytes": 13107,
+      "sha256": "366be9a353faf4383f4614200eaaf018aa8abcf700bdbf5dac6321d381b7e976"
+     }
+    },
+    {
+     "size": 13107,
+     "calls": 22,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 42539,
+        "trainer_seconds": 0.065159
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 40282,
+        "trainer_seconds": 0.045297
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 43275,
+        "trainer_seconds": 0.070009
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 39975,
+        "trainer_seconds": 0.055662
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 43113,
+        "trainer_seconds": 0.061527
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 40333,
+        "trainer_seconds": 0.051689
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 793,
+      "refinalized": true,
+      "refinal_judge_bytes": 39971
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/131072/g6.dict",
+      "bytes": 13107,
+      "sha256": "179b895e2015d626a281d7c0baef81b5ff2b515317545d70a02cfaf26499d42a"
+     }
+    },
+    {
+     "size": 13107,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 26717,
+        "trainer_seconds": 0.075404
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 26555,
+        "trainer_seconds": 0.056691
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 26855,
+        "trainer_seconds": 0.076775
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 26983,
+        "trainer_seconds": 0.057547
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 26334,
+        "trainer_seconds": 0.076057
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 26596,
+        "trainer_seconds": 0.054095
+       }
+      ],
+      "chosen": "mining+200",
+      "judge_records": 471,
+      "refinalized": true,
+      "refinal_judge_bytes": 26046
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/131072/g7.dict",
+      "bytes": 13107,
+      "sha256": "4012657cf1a6f8eb9778a0542d56225de00796954d1397be7d579919af7f7d83"
+     }
+    },
+    {
+     "size": 13107,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 11323,
+        "trainer_seconds": 0.036035
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 11546,
+        "trainer_seconds": 0.037772
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 11323,
+        "trainer_seconds": 0.037804
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 11535,
+        "trainer_seconds": 0.041031
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 11323,
+        "trainer_seconds": 0.044675
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 11396,
+        "trainer_seconds": 0.039368
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 244,
+      "refinalized": true,
+      "refinal_judge_bytes": 11321
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/131072/g8.dict",
+      "bytes": 13107,
+      "sha256": "d9218082f4199261b6ae30f6926307f0be73b98a3417e0198800aa7bbe0060e7"
+     }
+    },
+    {
+     "size": 13107,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1244,
+        "trainer_seconds": 0.008897
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1245,
+        "trainer_seconds": 0.009863
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1244,
+        "trainer_seconds": 0.012092
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1245,
+        "trainer_seconds": 0.011818
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1244,
+        "trainer_seconds": 0.011514
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1245,
+        "trainer_seconds": 0.01274
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 29,
+      "refinalized": true,
+      "refinal_judge_bytes": 1227
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/131072/g9.dict",
+      "bytes": 13107,
+      "sha256": "0820e9acb9cbcd485a785ceb8778d1d8840dfbc9bc7c7b210f5c64f20aecd474"
+     }
+    }
+   ],
+   "compressed_bytes": 7963219,
+   "subblocks": [
+    398558,
+    397503,
+    398075,
+    398921,
+    397658,
+    398540,
+    397236,
+    398506,
+    397301,
+    398738,
+    396792,
+    397517,
+    399540,
+    399144,
+    398391,
+    396962,
+    397999,
+    398995,
+    398483,
+    398360
+   ],
+   "workflow_seconds": 22.304601762996754
+  },
+  {
+   "budget": 131072,
+   "variant": "proportional",
+   "groups": [
+    {
+     "size": 39890,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 840138,
+        "trainer_seconds": 0.164186
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 843127,
+        "trainer_seconds": 0.188093
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 840547,
+        "trainer_seconds": 0.188939
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 816355,
+        "trainer_seconds": 0.18036
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 839530,
+        "trainer_seconds": 0.208344
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 815387,
+        "trainer_seconds": 0.171308
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 21967,
+      "refinalized": true,
+      "refinal_judge_bytes": 814963
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/131072/g0.dict",
+      "bytes": 39890,
+      "sha256": "930c86c88c27a3ae14132e943847f3d51c8e4bf47883a243f5bf96f37cece9c8"
+     }
+    },
+    {
+     "size": 39192,
+     "calls": 22,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1096587,
+        "trainer_seconds": 0.181141
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1100635,
+        "trainer_seconds": 0.175537
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1099687,
+        "trainer_seconds": 0.181999
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1080879,
+        "trainer_seconds": 0.192749
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1099421,
+        "trainer_seconds": 0.159575
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1081619,
+        "trainer_seconds": 0.173671
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 29915,
+      "refinalized": true,
+      "refinal_judge_bytes": 1073100
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/131072/g1.dict",
+      "bytes": 39192,
+      "sha256": "7be28dc4948a87c4f993d73341b1daa1a85b9c9a273291e995d7622a45b991b3"
+     }
+    },
+    {
+     "size": 15328,
+     "calls": 22,
+     "params": {
+      "k": 800,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 449999,
+        "trainer_seconds": 0.061145
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 491881,
+        "trainer_seconds": 0.058419
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 532373,
+        "trainer_seconds": 0.058431
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 507214,
+        "trainer_seconds": 0.065933
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 463841,
+        "trainer_seconds": 0.065634
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 493783,
+        "trainer_seconds": 0.080478
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 8677,
+      "refinalized": true,
+      "refinal_judge_bytes": 449686
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/131072/g2.dict",
+      "bytes": 15328,
+      "sha256": "c5f0e5362567b473c0934ebc1a4f4e16c5883c319b5695b67a8c3d2e5482a97a"
+     }
+    },
+    {
+     "size": 13234,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 213637,
+        "trainer_seconds": 0.068408
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 207044,
+        "trainer_seconds": 0.076111
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 231722,
+        "trainer_seconds": 0.069689
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 206474,
+        "trainer_seconds": 0.066212
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 235722,
+        "trainer_seconds": 0.067748
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 206639,
+        "trainer_seconds": 0.069912
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 4902,
+      "refinalized": true,
+      "refinal_judge_bytes": 204473
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/131072/g3.dict",
+      "bytes": 13234,
+      "sha256": "29cac3cefd3c489c77e90696b57c60549658ae07fb4258b24ee80d2f5ee66f8d"
+     }
+    },
+    {
+     "size": 10604,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 152417,
+        "trainer_seconds": 0.052443
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 133932,
+        "trainer_seconds": 0.055744
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 158279,
+        "trainer_seconds": 0.054344
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 136226,
+        "trainer_seconds": 0.05398
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 168720,
+        "trainer_seconds": 0.052388
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 139313,
+        "trainer_seconds": 0.056566
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 3670,
+      "refinalized": true,
+      "refinal_judge_bytes": 133049
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/131072/g4.dict",
+      "bytes": 10604,
+      "sha256": "c71aac4cdd5ee992184effc97d2e27b899ebeadad174bb638befc9dff3282bd8"
+     }
+    },
+    {
+     "size": 7511,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 148834,
+        "trainer_seconds": 0.044161
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 149090,
+        "trainer_seconds": 0.052758
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 202023,
+        "trainer_seconds": 0.040731
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 149466,
+        "trainer_seconds": 0.049748
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 155242,
+        "trainer_seconds": 0.051463
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 150946,
+        "trainer_seconds": 0.052306
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 4409,
+      "refinalized": true,
+      "refinal_judge_bytes": 148440
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/131072/g5.dict",
+      "bytes": 7511,
+      "sha256": "72c82ad16a14e20660b127a91e0cf8b79d1daf0c50bc1a3af43e5dc8b2a458a0"
+     }
+    },
+    {
+     "size": 1719,
+     "calls": 18,
+     "params": {
+      "k": 200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 44158,
+        "trainer_seconds": 0.013999
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 47614,
+        "trainer_seconds": 0.014136
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 44521,
+        "trainer_seconds": 0.013582
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 47644,
+        "trainer_seconds": 0.014651
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 46773,
+        "trainer_seconds": 0.013849
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 45674,
+        "trainer_seconds": 0.013854
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 793,
+      "refinalized": true,
+      "refinal_judge_bytes": 43986
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/131072/g6.dict",
+      "bytes": 1719,
+      "sha256": "04ddefd0634ef1a3d39002c2afc35a3a8e21df76988aef36ba580bc3289afbc5"
+     }
+    },
+    {
+     "size": 1546,
+     "calls": 16,
+     "params": {
+      "k": 200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 28641,
+        "trainer_seconds": 0.013786
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 48492,
+        "trainer_seconds": 0.013786
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 28533,
+        "trainer_seconds": 0.012912
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 48052,
+        "trainer_seconds": 0.012809
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 29797,
+        "trainer_seconds": 0.012598
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 47974,
+        "trainer_seconds": 0.012814
+       }
+      ],
+      "chosen": "mining+100",
+      "judge_records": 471,
+      "refinalized": true,
+      "refinal_judge_bytes": 28484
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/131072/g7.dict",
+      "bytes": 1546,
+      "sha256": "a53cb98d8359022018524d56db22166ff04c16948e96a9e8bfe28908a67e1698"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 11190,
+        "trainer_seconds": 0.010198
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 10884,
+        "trainer_seconds": 0.01029
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 11623,
+        "trainer_seconds": 0.010555
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 10863,
+        "trainer_seconds": 0.010684
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 11026,
+        "trainer_seconds": 0.010122
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 10789,
+        "trainer_seconds": 0.010433
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 244,
+      "refinalized": true,
+      "refinal_judge_bytes": 10757
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/131072/g8.dict",
+      "bytes": 1024,
+      "sha256": "583cc20c68ab19d4fd0957a95ce5b91377990867bdd23b95058f683b5e83743f"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1478,
+        "trainer_seconds": 0.010986
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1487,
+        "trainer_seconds": 0.00998
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1478,
+        "trainer_seconds": 0.011072
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1651,
+        "trainer_seconds": 0.009489
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1478,
+        "trainer_seconds": 0.011136
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1438,
+        "trainer_seconds": 0.010074
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 29,
+      "refinalized": true,
+      "refinal_judge_bytes": 1374
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/131072/g9.dict",
+      "bytes": 1024,
+      "sha256": "08a040699cc923b271f71a7d78557360815c2567fe07359f1d7c6add3eca9c66"
+     }
+    }
+   ],
+   "compressed_bytes": 8372877,
+   "subblocks": [
+    419899,
+    417424,
+    416458,
+    421488,
+    417632,
+    418449,
+    417624,
+    420980,
+    417228,
+    419902,
+    418604,
+    416424,
+    420926,
+    419335,
+    417104,
+    416618,
+    419877,
+    419380,
+    418758,
+    418767
+   ],
+   "workflow_seconds": 22.92530832400371
+  },
+  {
+   "budget": 131072,
+   "variant": "label-dp",
+   "groups": [
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 788463,
+        "trainer_seconds": 0.03081
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1031062,
+        "trainer_seconds": 0.030585
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 792980,
+        "trainer_seconds": 0.032001
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 779178,
+        "trainer_seconds": 0.029198
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 783011,
+        "trainer_seconds": 0.031026
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 810466,
+        "trainer_seconds": 0.031254
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 21967,
+      "refinalized": true,
+      "refinal_judge_bytes": 778555
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/131072/g0.dict",
+      "bytes": 4096,
+      "sha256": "11835cdd4f9b7b4c0a495c1b0d9e585281a40e1180eaf9ff09dc346d7c47f413"
+     }
+    },
+    {
+     "size": 8192,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1076116,
+        "trainer_seconds": 0.04467
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 994277,
+        "trainer_seconds": 0.042274
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1115894,
+        "trainer_seconds": 0.045644
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1030614,
+        "trainer_seconds": 0.054445
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1092750,
+        "trainer_seconds": 0.0532
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1015550,
+        "trainer_seconds": 0.051328
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 29915,
+      "refinalized": true,
+      "refinal_judge_bytes": 986424
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/131072/g1.dict",
+      "bytes": 8192,
+      "sha256": "b200895a2ca2ba07cf4849631138d926b8bf9421afedcd77e5da69c71b226adc"
+     }
+    },
+    {
+     "size": 32768,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 388391,
+        "trainer_seconds": 0.154277
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 489339,
+        "trainer_seconds": 0.12373
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 404326,
+        "trainer_seconds": 0.129175
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 490989,
+        "trainer_seconds": 0.146978
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 402533,
+        "trainer_seconds": 0.158335
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 515623,
+        "trainer_seconds": 0.150187
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 8677,
+      "refinalized": true,
+      "refinal_judge_bytes": 388375
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/131072/g2.dict",
+      "bytes": 32768,
+      "sha256": "c26a7b85969a9c78c6e5a43260fbec6cf7311dc82bc33b3380b8569957433089"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 204844,
+        "trainer_seconds": 0.010944
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 201544,
+        "trainer_seconds": 0.011021
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 232444,
+        "trainer_seconds": 0.011096
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 394462,
+        "trainer_seconds": 0.010567
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 207825,
+        "trainer_seconds": 0.00824
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 204617,
+        "trainer_seconds": 0.008143
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 4902,
+      "refinalized": false,
+      "refinal_judge_bytes": 202872
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/131072/g3.dict",
+      "bytes": 1024,
+      "sha256": "f2fcdc416f0fd6adc10ac10a78430016ed550be4c90406ffc6803b5385c7ad33"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 151518,
+        "trainer_seconds": 0.012106
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 175646,
+        "trainer_seconds": 0.016031
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 168934,
+        "trainer_seconds": 0.017138
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 150308,
+        "trainer_seconds": 0.016539
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 192798,
+        "trainer_seconds": 0.01275
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 151047,
+        "trainer_seconds": 0.016141
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 3670,
+      "refinalized": true,
+      "refinal_judge_bytes": 148395
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/131072/g4.dict",
+      "bytes": 2048,
+      "sha256": "86548599fe67d97fe6cb8711d28cf10af9f8db3e1538ed5220dcfad3cda443a2"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 146762,
+        "trainer_seconds": 0.017851
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 148521,
+        "trainer_seconds": 0.017399
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 148046,
+        "trainer_seconds": 0.019634
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 141473,
+        "trainer_seconds": 0.019397
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 146121,
+        "trainer_seconds": 0.017744
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 150541,
+        "trainer_seconds": 0.019121
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 4409,
+      "refinalized": true,
+      "refinal_judge_bytes": 140363
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/131072/g5.dict",
+      "bytes": 2048,
+      "sha256": "63f611805c4d21f472b94e9839b78f484a020915fa4689e5cb7fba7a7b9dcc9d"
+     }
+    },
+    {
+     "size": 65536,
+     "calls": 22,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 39168,
+        "trainer_seconds": 0.128199
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 39180,
+        "trainer_seconds": 0.141068
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 39168,
+        "trainer_seconds": 0.125752
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 39180,
+        "trainer_seconds": 0.133056
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 39168,
+        "trainer_seconds": 0.12342
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 39180,
+        "trainer_seconds": 0.138399
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 793,
+      "refinalized": true,
+      "refinal_judge_bytes": 39156
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/131072/g6.dict",
+      "bytes": 65536,
+      "sha256": "3f123583a6096a4ab68efb3e222f7af1a28d1382e4fcb1e5fda2395e7d878eb2"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 26077,
+        "trainer_seconds": 0.017131
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 37467,
+        "trainer_seconds": 0.016736
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 29236,
+        "trainer_seconds": 0.017334
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 28018,
+        "trainer_seconds": 0.016968
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 40041,
+        "trainer_seconds": 0.016817
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 25822,
+        "trainer_seconds": 0.016986
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 471,
+      "refinalized": true,
+      "refinal_judge_bytes": 25719
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/131072/g7.dict",
+      "bytes": 2048,
+      "sha256": "2e758b0fec4b9acb24f3df9e096693925c441c09b1a095ca324a3a2ace387c2f"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 10707,
+        "trainer_seconds": 0.016049
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 11429,
+        "trainer_seconds": 0.015649
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 10890,
+        "trainer_seconds": 0.015516
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 11143,
+        "trainer_seconds": 0.015947
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 11363,
+        "trainer_seconds": 0.015742
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 10724,
+        "trainer_seconds": 0.015053
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 244,
+      "refinalized": false,
+      "refinal_judge_bytes": 10748
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/131072/g8.dict",
+      "bytes": 2048,
+      "sha256": "13cd25e7cb2945fdedc7f5b8e89046dc630855413907f125819f9ff0ad308837"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1254,
+        "trainer_seconds": 0.010021
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1259,
+        "trainer_seconds": 0.010541
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1254,
+        "trainer_seconds": 0.010026
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1259,
+        "trainer_seconds": 0.010763
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1254,
+        "trainer_seconds": 0.010445
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1259,
+        "trainer_seconds": 0.011174
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 29,
+      "refinalized": true,
+      "refinal_judge_bytes": 1250
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/131072/g9.dict",
+      "bytes": 2048,
+      "sha256": "e7fbe99387e68157d41be1bf28df787322922bae14ba3cd36e665e76e8080e7c"
+     }
+    }
+   ],
+   "compressed_bytes": 7805996,
+   "subblocks": [
+    390755,
+    390352,
+    389806,
+    390946,
+    390338,
+    390168,
+    389608,
+    390198,
+    389849,
+    390655,
+    389502,
+    389599,
+    390050,
+    391682,
+    391039,
+    389860,
+    389564,
+    390373,
+    390448,
+    391204
+   ],
+   "workflow_seconds": 17.10193756199442
+  },
+  {
+   "budget": 262144,
+   "variant": "equal",
+   "groups": [
+    {
+     "size": 26218,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 832181,
+        "trainer_seconds": 0.132318
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 808576,
+        "trainer_seconds": 0.148778
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 837067,
+        "trainer_seconds": 0.139866
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 796731,
+        "trainer_seconds": 0.14131
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 831723,
+        "trainer_seconds": 0.147977
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 812919,
+        "trainer_seconds": 0.14365
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 21967,
+      "refinalized": false,
+      "refinal_judge_bytes": 797351
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/262144/g0.dict",
+      "bytes": 26218,
+      "sha256": "0c64207c53e6aac1472b5956bea502b8eb001c1b78a9272b0931b83590623b05"
+     }
+    },
+    {
+     "size": 26214,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1093847,
+        "trainer_seconds": 0.147769
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1059896,
+        "trainer_seconds": 0.133899
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1125231,
+        "trainer_seconds": 0.127763
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1062001,
+        "trainer_seconds": 0.14849
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1104550,
+        "trainer_seconds": 0.125221
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1063711,
+        "trainer_seconds": 0.121149
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 29915,
+      "refinalized": true,
+      "refinal_judge_bytes": 1056809
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/262144/g1.dict",
+      "bytes": 26214,
+      "sha256": "93e634af9fb01ca8041e69b8319c1bfe45fe16f93c2f81a6db73d6e8492723ad"
+     }
+    },
+    {
+     "size": 26214,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 402522,
+        "trainer_seconds": 0.133819
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 515286,
+        "trainer_seconds": 0.11457
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 408068,
+        "trainer_seconds": 0.126581
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 510148,
+        "trainer_seconds": 0.12585
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 479535,
+        "trainer_seconds": 0.123018
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 491988,
+        "trainer_seconds": 0.133359
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 8677,
+      "refinalized": true,
+      "refinal_judge_bytes": 394537
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/262144/g2.dict",
+      "bytes": 26213,
+      "sha256": "c2f927308551e165655f5789a512d89d1aa3a40d5939161e97f832809f6f010e"
+     }
+    },
+    {
+     "size": 26214,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 224245,
+        "trainer_seconds": 0.105549
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 221750,
+        "trainer_seconds": 0.098931
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 234325,
+        "trainer_seconds": 0.128763
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 232646,
+        "trainer_seconds": 0.130146
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 226606,
+        "trainer_seconds": 0.108468
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 221005,
+        "trainer_seconds": 0.111716
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 4902,
+      "refinalized": true,
+      "refinal_judge_bytes": 220001
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/262144/g3.dict",
+      "bytes": 26214,
+      "sha256": "996c8b20f996b83b76074929205b8b713df6177db1c8e79f8f5d7b7d63fee447"
+     }
+    },
+    {
+     "size": 26214,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 160638,
+        "trainer_seconds": 0.112351
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 137633,
+        "trainer_seconds": 0.112316
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 164077,
+        "trainer_seconds": 0.095455
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 137028,
+        "trainer_seconds": 0.09854
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 161526,
+        "trainer_seconds": 0.096839
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 138342,
+        "trainer_seconds": 0.110835
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 3670,
+      "refinalized": true,
+      "refinal_judge_bytes": 137021
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/262144/g4.dict",
+      "bytes": 26214,
+      "sha256": "efc0b37bc4a00812e9fa3dc04520d1e358d2e2965ef02ad1ab037b744d0f7e13"
+     }
+    },
+    {
+     "size": 26214,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 158398,
+        "trainer_seconds": 0.131108
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 154081,
+        "trainer_seconds": 0.128081
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 157123,
+        "trainer_seconds": 0.105861
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 154304,
+        "trainer_seconds": 0.12142
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 159671,
+        "trainer_seconds": 0.110478
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 154412,
+        "trainer_seconds": 0.125903
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 4409,
+      "refinalized": true,
+      "refinal_judge_bytes": 153265
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/262144/g5.dict",
+      "bytes": 26214,
+      "sha256": "5cf5748d7abc563a86c5027efb365b4f18ffc9e007df95b40c102542af6436df"
+     }
+    },
+    {
+     "size": 26214,
+     "calls": 22,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 41001,
+        "trainer_seconds": 0.130395
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 39107,
+        "trainer_seconds": 0.070953
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 41001,
+        "trainer_seconds": 0.10478
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 39032,
+        "trainer_seconds": 0.065322
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 41001,
+        "trainer_seconds": 0.105687
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 39061,
+        "trainer_seconds": 0.067431
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 793,
+      "refinalized": true,
+      "refinal_judge_bytes": 38664
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/262144/g6.dict",
+      "bytes": 26214,
+      "sha256": "498e0bbc9d0a0b5d344ceb28e9cb590b7bd901406ce8975ef0346443611d9218"
+     }
+    },
+    {
+     "size": 26214,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 26997,
+        "trainer_seconds": 0.095987
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 27034,
+        "trainer_seconds": 0.080414
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 26997,
+        "trainer_seconds": 0.096523
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 27501,
+        "trainer_seconds": 0.077654
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 26997,
+        "trainer_seconds": 0.093987
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 27209,
+        "trainer_seconds": 0.080427
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 471,
+      "refinalized": true,
+      "refinal_judge_bytes": 26681
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/262144/g7.dict",
+      "bytes": 26214,
+      "sha256": "133c6b9ef95ca55f80c908a5935272aa89e11d37a2737830151cb69b31ac3b72"
+     }
+    },
+    {
+     "size": 26214,
+     "calls": 22,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 11228,
+        "trainer_seconds": 0.027859
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 11175,
+        "trainer_seconds": 0.039328
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 11228,
+        "trainer_seconds": 0.031076
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 11175,
+        "trainer_seconds": 0.035218
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 11228,
+        "trainer_seconds": 0.02861
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 11175,
+        "trainer_seconds": 0.032047
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 244,
+      "refinalized": true,
+      "refinal_judge_bytes": 11121
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/262144/g8.dict",
+      "bytes": 26214,
+      "sha256": "43997099cd6b0ce98a8f8704f008a61b0592c978cc7bc8ffb2d437c66187d5b0"
+     }
+    },
+    {
+     "size": 26214,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1247,
+        "trainer_seconds": 0.013935
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1249,
+        "trainer_seconds": 0.011009
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1247,
+        "trainer_seconds": 0.013028
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1249,
+        "trainer_seconds": 0.014472
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1247,
+        "trainer_seconds": 0.013536
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1249,
+        "trainer_seconds": 0.010965
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 29,
+      "refinalized": true,
+      "refinal_judge_bytes": 1230
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/262144/g9.dict",
+      "bytes": 26214,
+      "sha256": "0bb8d4648d1860f5937fe339134d866e7e5bb9f2f60d4401566243aeffa67e7b"
+     }
+    }
+   ],
+   "compressed_bytes": 8189971,
+   "subblocks": [
+    408787,
+    407509,
+    406847,
+    409828,
+    407926,
+    412878,
+    407733,
+    414489,
+    409562,
+    411844,
+    409713,
+    408598,
+    410210,
+    411221,
+    409402,
+    407786,
+    409570,
+    408322,
+    409038,
+    408708
+   ],
+   "workflow_seconds": 30.178278928011423
+  },
+  {
+   "budget": 262144,
+   "variant": "proportional",
+   "groups": [
+    {
+     "size": 80413,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 845455,
+        "trainer_seconds": 0.315466
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 838896,
+        "trainer_seconds": 0.410905
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 848538,
+        "trainer_seconds": 0.419396
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 825459,
+        "trainer_seconds": 0.440291
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 847243,
+        "trainer_seconds": 0.429049
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 834565,
+        "trainer_seconds": 0.415255
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 21967,
+      "refinalized": true,
+      "refinal_judge_bytes": 825362
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/262144/g0.dict",
+      "bytes": 80413,
+      "sha256": "8fbb913edd72b32aa8c2849599bf8aaa576d21fbea1e1c7b76f55149ecae7d2c"
+     }
+    },
+    {
+     "size": 79006,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1101894,
+        "trainer_seconds": 0.418764
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1111517,
+        "trainer_seconds": 0.40199
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1135064,
+        "trainer_seconds": 0.405284
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1104925,
+        "trainer_seconds": 0.381638
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1151663,
+        "trainer_seconds": 0.420764
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1128762,
+        "trainer_seconds": 0.431935
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 29915,
+      "refinalized": true,
+      "refinal_judge_bytes": 1101583
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/262144/g1.dict",
+      "bytes": 79006,
+      "sha256": "7612a8af42be5a56ae90285a50578b5942ab6d90f12ffae50c5ece2a52ac8dc1"
+     }
+    },
+    {
+     "size": 30899,
+     "calls": 22,
+     "params": {
+      "k": 800,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 395422,
+        "trainer_seconds": 0.157435
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 405897,
+        "trainer_seconds": 0.14771
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 404828,
+        "trainer_seconds": 0.159785
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 399359,
+        "trainer_seconds": 0.145935
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 398585,
+        "trainer_seconds": 0.147965
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 496181,
+        "trainer_seconds": 0.15495
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 8677,
+      "refinalized": true,
+      "refinal_judge_bytes": 395210
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/262144/g2.dict",
+      "bytes": 30899,
+      "sha256": "6b05b14b9a9bffd48e12d9c38b92e2a0521ab2ebf3a7452b57fa60680cfb8ae2"
+     }
+    },
+    {
+     "size": 26678,
+     "calls": 22,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 222470,
+        "trainer_seconds": 0.126476
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 231500,
+        "trainer_seconds": 0.130512
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 226015,
+        "trainer_seconds": 0.126259
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 221826,
+        "trainer_seconds": 0.128662
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 227246,
+        "trainer_seconds": 0.112573
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 226157,
+        "trainer_seconds": 0.095008
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 4902,
+      "refinalized": true,
+      "refinal_judge_bytes": 220594
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/262144/g3.dict",
+      "bytes": 26678,
+      "sha256": "317d34fedf2cc1abf556ae0caefe937fac52bbec21de393fffbd6c302a0a4795"
+     }
+    },
+    {
+     "size": 21376,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 156052,
+        "trainer_seconds": 0.106017
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 131576,
+        "trainer_seconds": 0.102262
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 158590,
+        "trainer_seconds": 0.098394
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 136180,
+        "trainer_seconds": 0.106822
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 168944,
+        "trainer_seconds": 0.104651
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 143543,
+        "trainer_seconds": 0.108056
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 3670,
+      "refinalized": true,
+      "refinal_judge_bytes": 131322
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/262144/g4.dict",
+      "bytes": 21376,
+      "sha256": "73a30fe281bd8f23f44be412c3cdfca7bd185d01e0d42ef353d3f8dfb874f86e"
+     }
+    },
+    {
+     "size": 15141,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 158978,
+        "trainer_seconds": 0.086039
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 155596,
+        "trainer_seconds": 0.086174
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 162370,
+        "trainer_seconds": 0.066914
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 156579,
+        "trainer_seconds": 0.066966
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 159776,
+        "trainer_seconds": 0.085907
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 159123,
+        "trainer_seconds": 0.086826
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 4409,
+      "refinalized": true,
+      "refinal_judge_bytes": 155138
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/262144/g5.dict",
+      "bytes": 15140,
+      "sha256": "1e694fafa5568aad20b48d33d44571b8d185e692301606626844ab12bb9fb8a1"
+     }
+    },
+    {
+     "size": 3467,
+     "calls": 20,
+     "params": {
+      "k": 1600,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 43269,
+        "trainer_seconds": 0.026898
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 40388,
+        "trainer_seconds": 0.027757
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 44079,
+        "trainer_seconds": 0.027192
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 42044,
+        "trainer_seconds": 0.027868
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 43055,
+        "trainer_seconds": 0.026953
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 41077,
+        "trainer_seconds": 0.031984
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 793,
+      "refinalized": true,
+      "refinal_judge_bytes": 40106
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/262144/g6.dict",
+      "bytes": 3467,
+      "sha256": "7638acf0ddabc27e57ca8dcbb5f7bd4be7768a002c14ca3b68df92f17a365301"
+     }
+    },
+    {
+     "size": 3116,
+     "calls": 18,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 26213,
+        "trainer_seconds": 0.026625
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 26958,
+        "trainer_seconds": 0.026552
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 27433,
+        "trainer_seconds": 0.027185
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 27106,
+        "trainer_seconds": 0.030303
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 32298,
+        "trainer_seconds": 0.027181
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 28981,
+        "trainer_seconds": 0.030131
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 471,
+      "refinalized": true,
+      "refinal_judge_bytes": 25954
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/262144/g7.dict",
+      "bytes": 3115,
+      "sha256": "fd0ac91cb69552090e18c7f5f635093a0924adc08d11b78e660993215a57d9d5"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 11190,
+        "trainer_seconds": 0.012256
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 10884,
+        "trainer_seconds": 0.012421
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 11623,
+        "trainer_seconds": 0.012291
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 10863,
+        "trainer_seconds": 0.011619
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 11026,
+        "trainer_seconds": 0.011727
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 10789,
+        "trainer_seconds": 0.011749
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 244,
+      "refinalized": true,
+      "refinal_judge_bytes": 10757
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/262144/g8.dict",
+      "bytes": 1024,
+      "sha256": "583cc20c68ab19d4fd0957a95ce5b91377990867bdd23b95058f683b5e83743f"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1478,
+        "trainer_seconds": 0.009122
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1487,
+        "trainer_seconds": 0.00783
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1478,
+        "trainer_seconds": 0.008407
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1651,
+        "trainer_seconds": 0.007814
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1478,
+        "trainer_seconds": 0.009211
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1438,
+        "trainer_seconds": 0.008012
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 29,
+      "refinalized": true,
+      "refinal_judge_bytes": 1374
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/262144/g9.dict",
+      "bytes": 1024,
+      "sha256": "08a040699cc923b271f71a7d78557360815c2567fe07359f1d7c6add3eca9c66"
+     }
+    }
+   ],
+   "compressed_bytes": 8394220,
+   "subblocks": [
+    419206,
+    417806,
+    418282,
+    423503,
+    419503,
+    420149,
+    419087,
+    421690,
+    418820,
+    420784,
+    419393,
+    419668,
+    420738,
+    419646,
+    417969,
+    418341,
+    421673,
+    419307,
+    419329,
+    419326
+   ],
+   "workflow_seconds": 40.47554777500045
+  },
+  {
+   "budget": 262144,
+   "variant": "label-dp",
+   "groups": [
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 788463,
+        "trainer_seconds": 0.024927
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1031062,
+        "trainer_seconds": 0.032737
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 792980,
+        "trainer_seconds": 0.032921
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 779178,
+        "trainer_seconds": 0.033044
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 783011,
+        "trainer_seconds": 0.033669
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 810466,
+        "trainer_seconds": 0.030775
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 21967,
+      "refinalized": true,
+      "refinal_judge_bytes": 778555
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/262144/g0.dict",
+      "bytes": 4096,
+      "sha256": "11835cdd4f9b7b4c0a495c1b0d9e585281a40e1180eaf9ff09dc346d7c47f413"
+     }
+    },
+    {
+     "size": 8192,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1076116,
+        "trainer_seconds": 0.053678
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 994277,
+        "trainer_seconds": 0.056426
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1115894,
+        "trainer_seconds": 0.065234
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1030614,
+        "trainer_seconds": 0.062905
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1092750,
+        "trainer_seconds": 0.066251
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1015550,
+        "trainer_seconds": 0.056708
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 29915,
+      "refinalized": true,
+      "refinal_judge_bytes": 986424
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/262144/g1.dict",
+      "bytes": 8192,
+      "sha256": "b200895a2ca2ba07cf4849631138d926b8bf9421afedcd77e5da69c71b226adc"
+     }
+    },
+    {
+     "size": 32768,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 388391,
+        "trainer_seconds": 0.164282
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 489339,
+        "trainer_seconds": 0.140009
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 404326,
+        "trainer_seconds": 0.138956
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 490989,
+        "trainer_seconds": 0.16809
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 402533,
+        "trainer_seconds": 0.15598
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 515623,
+        "trainer_seconds": 0.142514
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 8677,
+      "refinalized": true,
+      "refinal_judge_bytes": 388375
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/262144/g2.dict",
+      "bytes": 32768,
+      "sha256": "c26a7b85969a9c78c6e5a43260fbec6cf7311dc82bc33b3380b8569957433089"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 204844,
+        "trainer_seconds": 0.009703
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 201544,
+        "trainer_seconds": 0.009334
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 232444,
+        "trainer_seconds": 0.009366
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 394462,
+        "trainer_seconds": 0.009113
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 207825,
+        "trainer_seconds": 0.009397
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 204617,
+        "trainer_seconds": 0.010489
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 4902,
+      "refinalized": false,
+      "refinal_judge_bytes": 202872
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/262144/g3.dict",
+      "bytes": 1024,
+      "sha256": "f2fcdc416f0fd6adc10ac10a78430016ed550be4c90406ffc6803b5385c7ad33"
+     }
+    },
+    {
+     "size": 32768,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 160943,
+        "trainer_seconds": 0.152357
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 138561,
+        "trainer_seconds": 0.131134
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 161592,
+        "trainer_seconds": 0.127109
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 135671,
+        "trainer_seconds": 0.139376
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 169177,
+        "trainer_seconds": 0.163245
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 136171,
+        "trainer_seconds": 0.147926
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 3670,
+      "refinalized": false,
+      "refinal_judge_bytes": 135742
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/262144/g4.dict",
+      "bytes": 32768,
+      "sha256": "41664fbd71c5b82bab6f0a5de5cef1d578b8db47ceee7e01799ead4cd004f895"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 146762,
+        "trainer_seconds": 0.020233
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 148521,
+        "trainer_seconds": 0.021584
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 148046,
+        "trainer_seconds": 0.01842
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 141473,
+        "trainer_seconds": 0.01829
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 146121,
+        "trainer_seconds": 0.018697
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 150541,
+        "trainer_seconds": 0.018249
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 4409,
+      "refinalized": true,
+      "refinal_judge_bytes": 140363
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/262144/g5.dict",
+      "bytes": 2048,
+      "sha256": "63f611805c4d21f472b94e9839b78f484a020915fa4689e5cb7fba7a7b9dcc9d"
+     }
+    },
+    {
+     "size": 65536,
+     "calls": 22,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 39168,
+        "trainer_seconds": 0.149201
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 39180,
+        "trainer_seconds": 0.148385
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 39168,
+        "trainer_seconds": 0.1196
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 39180,
+        "trainer_seconds": 0.144583
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 39168,
+        "trainer_seconds": 0.124854
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 39180,
+        "trainer_seconds": 0.145115
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 793,
+      "refinalized": true,
+      "refinal_judge_bytes": 39156
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/262144/g6.dict",
+      "bytes": 65536,
+      "sha256": "3f123583a6096a4ab68efb3e222f7af1a28d1382e4fcb1e5fda2395e7d878eb2"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 26077,
+        "trainer_seconds": 0.023676
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 37467,
+        "trainer_seconds": 0.018077
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 29236,
+        "trainer_seconds": 0.017463
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 28018,
+        "trainer_seconds": 0.017347
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 40041,
+        "trainer_seconds": 0.016708
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 25822,
+        "trainer_seconds": 0.017329
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 471,
+      "refinalized": true,
+      "refinal_judge_bytes": 25719
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/262144/g7.dict",
+      "bytes": 2048,
+      "sha256": "2e758b0fec4b9acb24f3df9e096693925c441c09b1a095ca324a3a2ace387c2f"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 10707,
+        "trainer_seconds": 0.015826
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 11429,
+        "trainer_seconds": 0.015592
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 10890,
+        "trainer_seconds": 0.01568
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 11143,
+        "trainer_seconds": 0.016351
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 11363,
+        "trainer_seconds": 0.016587
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 10724,
+        "trainer_seconds": 0.017067
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 244,
+      "refinalized": false,
+      "refinal_judge_bytes": 10748
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/262144/g8.dict",
+      "bytes": 2048,
+      "sha256": "13cd25e7cb2945fdedc7f5b8e89046dc630855413907f125819f9ff0ad308837"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1254,
+        "trainer_seconds": 0.010431
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1259,
+        "trainer_seconds": 0.011364
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1254,
+        "trainer_seconds": 0.010544
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1259,
+        "trainer_seconds": 0.010236
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1254,
+        "trainer_seconds": 0.010648
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1259,
+        "trainer_seconds": 0.010206
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 29,
+      "refinalized": true,
+      "refinal_judge_bytes": 1250
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/262144/g9.dict",
+      "bytes": 2048,
+      "sha256": "e7fbe99387e68157d41be1bf28df787322922bae14ba3cd36e665e76e8080e7c"
+     }
+    }
+   ],
+   "compressed_bytes": 7758918,
+   "subblocks": [
+    388094,
+    387966,
+    387442,
+    388493,
+    388082,
+    387679,
+    387022,
+    387993,
+    387662,
+    388357,
+    387035,
+    387338,
+    387690,
+    389393,
+    388882,
+    387320,
+    387256,
+    388028,
+    388279,
+    388907
+   ],
+   "workflow_seconds": 21.833266401998117
+  },
+  {
+   "budget": 524288,
+   "variant": "equal",
+   "groups": [
+    {
+     "size": 52436,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 844405,
+        "trainer_seconds": 0.25452
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 824907,
+        "trainer_seconds": 0.25651
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 842514,
+        "trainer_seconds": 0.265081
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 823113,
+        "trainer_seconds": 0.258385
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 841700,
+        "trainer_seconds": 0.251824
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 852398,
+        "trainer_seconds": 0.273342
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 21967,
+      "refinalized": false,
+      "refinal_judge_bytes": 823113
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/524288/g0.dict",
+      "bytes": 52436,
+      "sha256": "94ff91b9948c6e708d2625651854a5d8dc12024744cc4c724279b0f8bd667231"
+     }
+    },
+    {
+     "size": 52428,
+     "calls": 22,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1093502,
+        "trainer_seconds": 0.295875
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1102845,
+        "trainer_seconds": 0.291293
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1107192,
+        "trainer_seconds": 0.290042
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1099027,
+        "trainer_seconds": 0.28424
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1122024,
+        "trainer_seconds": 0.291487
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1077605,
+        "trainer_seconds": 0.255019
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 29915,
+      "refinalized": true,
+      "refinal_judge_bytes": 1075181
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/524288/g1.dict",
+      "bytes": 52428,
+      "sha256": "312f69c42b13a176b75faa0b11d4152aef18cd24c425491a401e1e469b9e2f18"
+     }
+    },
+    {
+     "size": 52428,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 391357,
+        "trainer_seconds": 0.236969
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 509857,
+        "trainer_seconds": 0.260757
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 400511,
+        "trainer_seconds": 0.256213
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 383488,
+        "trainer_seconds": 0.260798
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 398782,
+        "trainer_seconds": 0.261685
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 416788,
+        "trainer_seconds": 0.263263
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 8677,
+      "refinalized": false,
+      "refinal_judge_bytes": 383511
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/524288/g2.dict",
+      "bytes": 52428,
+      "sha256": "9394be9279dc5f2fa4a021a40e6cc798b49a00e948fce262881827ba7c8089d9"
+     }
+    },
+    {
+     "size": 52428,
+     "calls": 22,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 225421,
+        "trainer_seconds": 0.246077
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 228617,
+        "trainer_seconds": 0.237701
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 230747,
+        "trainer_seconds": 0.241644
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 227684,
+        "trainer_seconds": 0.236728
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 227922,
+        "trainer_seconds": 0.247168
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 225586,
+        "trainer_seconds": 0.243869
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 4902,
+      "refinalized": true,
+      "refinal_judge_bytes": 223783
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/524288/g3.dict",
+      "bytes": 52428,
+      "sha256": "1e6625dbb8c5a3d1c74047856544d10b81259acb50d6cbe30fae4c746960d13a"
+     }
+    },
+    {
+     "size": 52428,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 166002,
+        "trainer_seconds": 0.242377
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 142302,
+        "trainer_seconds": 0.174035
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 168024,
+        "trainer_seconds": 0.239384
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 139912,
+        "trainer_seconds": 0.188603
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 166198,
+        "trainer_seconds": 0.240275
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 143594,
+        "trainer_seconds": 0.186642
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 3670,
+      "refinalized": false,
+      "refinal_judge_bytes": 140534
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/524288/g4.dict",
+      "bytes": 52428,
+      "sha256": "807a0239117baaef568ce64f5244faab002aa7be784ef02a729e2a28fae360bd"
+     }
+    },
+    {
+     "size": 52428,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 158957,
+        "trainer_seconds": 0.267089
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 159038,
+        "trainer_seconds": 0.201271
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 158233,
+        "trainer_seconds": 0.272675
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 158032,
+        "trainer_seconds": 0.209483
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 158779,
+        "trainer_seconds": 0.257396
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 155360,
+        "trainer_seconds": 0.213699
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 4409,
+      "refinalized": false,
+      "refinal_judge_bytes": 155369
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/524288/g5.dict",
+      "bytes": 52428,
+      "sha256": "2d08101766c278aa1f8cab8875215e32f55f762ffe47711cfbf9b1cad5193565"
+     }
+    },
+    {
+     "size": 52428,
+     "calls": 22,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 39553,
+        "trainer_seconds": 0.13247
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 39219,
+        "trainer_seconds": 0.130604
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 39553,
+        "trainer_seconds": 0.102722
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 39219,
+        "trainer_seconds": 0.120626
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 39553,
+        "trainer_seconds": 0.128362
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 39219,
+        "trainer_seconds": 0.147904
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 793,
+      "refinalized": true,
+      "refinal_judge_bytes": 38896
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/524288/g6.dict",
+      "bytes": 52428,
+      "sha256": "db24caf6ba8f924453b6a92c919ab2d5f97429e0add5e365db237d2e8adcd70b"
+     }
+    },
+    {
+     "size": 52428,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 27059,
+        "trainer_seconds": 0.119774
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 26790,
+        "trainer_seconds": 0.127905
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 27059,
+        "trainer_seconds": 0.119651
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 26790,
+        "trainer_seconds": 0.127234
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 27059,
+        "trainer_seconds": 0.118691
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 26790,
+        "trainer_seconds": 0.127253
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 471,
+      "refinalized": false,
+      "refinal_judge_bytes": 26796
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/524288/g7.dict",
+      "bytes": 52428,
+      "sha256": "bb8372e794fab04a006cfeb841006f04b9a6448fe500bed9cd8ec35457807e1d"
+     }
+    },
+    {
+     "size": 52428,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 11222,
+        "trainer_seconds": 0.042901
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 11075,
+        "trainer_seconds": 0.050304
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 11222,
+        "trainer_seconds": 0.036165
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 11075,
+        "trainer_seconds": 0.036624
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 11222,
+        "trainer_seconds": 0.034359
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 11075,
+        "trainer_seconds": 0.039258
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 244,
+      "refinalized": false,
+      "refinal_judge_bytes": 11077
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/524288/g8.dict",
+      "bytes": 52428,
+      "sha256": "fb279697484b6bba221ea539e9041405ccfe2aa538835b53948cb5779304fe70"
+     }
+    },
+    {
+     "size": 52428,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1296,
+        "trainer_seconds": 0.017087
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1291,
+        "trainer_seconds": 0.019319
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1296,
+        "trainer_seconds": 0.019109
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1291,
+        "trainer_seconds": 0.01936
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1296,
+        "trainer_seconds": 0.018654
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1291,
+        "trainer_seconds": 0.019062
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 29,
+      "refinalized": true,
+      "refinal_judge_bytes": 1272
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/equal/524288/g9.dict",
+      "bytes": 52428,
+      "sha256": "de054f60d47b7287c0664d5102057a7f7b82e0c62ca0f59f2f10d456aa13de7d"
+     }
+    }
+   ],
+   "compressed_bytes": 8288258,
+   "subblocks": [
+    413825,
+    413122,
+    412417,
+    416751,
+    413719,
+    414778,
+    413090,
+    417366,
+    413431,
+    415158,
+    413612,
+    413115,
+    416864,
+    416101,
+    414642,
+    413916,
+    416267,
+    413413,
+    413011,
+    413660
+   ],
+   "workflow_seconds": 52.00721170401084
+  },
+  {
+   "budget": 524288,
+   "variant": "proportional",
+   "groups": [
+    {
+     "size": 161160,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 885908,
+        "trainer_seconds": 0.780193
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 895879,
+        "trainer_seconds": 0.729679
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 916163,
+        "trainer_seconds": 0.765803
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 896667,
+        "trainer_seconds": 0.685752
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 918397,
+        "trainer_seconds": 0.686046
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 892309,
+        "trainer_seconds": 0.790233
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 21967,
+      "refinalized": true,
+      "refinal_judge_bytes": 885893
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/524288/g0.dict",
+      "bytes": 161160,
+      "sha256": "95abcbacfe72f02ba6d912f4f8361d9e6640eb6bc131d50f18dd3283bb558f73"
+     }
+    },
+    {
+     "size": 158349,
+     "calls": 22,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1172349,
+        "trainer_seconds": 0.800724
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1152525,
+        "trainer_seconds": 0.772174
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1183453,
+        "trainer_seconds": 0.828145
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1166000,
+        "trainer_seconds": 0.812176
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1166306,
+        "trainer_seconds": 0.839776
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1175072,
+        "trainer_seconds": 0.704634
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 29915,
+      "refinalized": true,
+      "refinal_judge_bytes": 1149609
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/524288/g1.dict",
+      "bytes": 158349,
+      "sha256": "c39f74bc5510a197998fa8fc7307369b787bb0b18caff58c2e31fb3eb64ad1bb"
+     }
+    },
+    {
+     "size": 61931,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 396484,
+        "trainer_seconds": 0.261889
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 390817,
+        "trainer_seconds": 0.291279
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 397702,
+        "trainer_seconds": 0.232656
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 393433,
+        "trainer_seconds": 0.298766
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 394512,
+        "trainer_seconds": 0.290305
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 392107,
+        "trainer_seconds": 0.281257
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 8677,
+      "refinalized": true,
+      "refinal_judge_bytes": 385935
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/524288/g2.dict",
+      "bytes": 61931,
+      "sha256": "3fe8b3521c3741abf66db142992b6b1af0aea078e40b7669329703922db80597"
+     }
+    },
+    {
+     "size": 53470,
+     "calls": 22,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 228193,
+        "trainer_seconds": 0.233041
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 227352,
+        "trainer_seconds": 0.209909
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 244896,
+        "trainer_seconds": 0.215766
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 244416,
+        "trainer_seconds": 0.232914
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 243095,
+        "trainer_seconds": 0.244237
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 224709,
+        "trainer_seconds": 0.234499
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 4902,
+      "refinalized": false,
+      "refinal_judge_bytes": 227602
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/524288/g3.dict",
+      "bytes": 53470,
+      "sha256": "0d26aa0854634b5a582d56e8990f46473c857c0d4d3011a88536a3ef45167480"
+     }
+    },
+    {
+     "size": 42844,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 159427,
+        "trainer_seconds": 0.177762
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 137210,
+        "trainer_seconds": 0.152262
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 167324,
+        "trainer_seconds": 0.197875
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 137284,
+        "trainer_seconds": 0.143662
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 163742,
+        "trainer_seconds": 0.191586
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 134906,
+        "trainer_seconds": 0.162689
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 3670,
+      "refinalized": true,
+      "refinal_judge_bytes": 134897
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/524288/g4.dict",
+      "bytes": 42844,
+      "sha256": "021abc36eb668f8b04ebb1f2a72336bba3db76a031f5057ff3db4fd466c8eef7"
+     }
+    },
+    {
+     "size": 30348,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 156428,
+        "trainer_seconds": 0.145102
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 161133,
+        "trainer_seconds": 0.135214
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 163431,
+        "trainer_seconds": 0.128673
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 156892,
+        "trainer_seconds": 0.126371
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 159536,
+        "trainer_seconds": 0.134822
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 154635,
+        "trainer_seconds": 0.138485
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 4409,
+      "refinalized": true,
+      "refinal_judge_bytes": 153947
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/524288/g5.dict",
+      "bytes": 30348,
+      "sha256": "586e2a117561cc5092f0852cbfd08e9b4b6e1539efe6508fa3026fbf16a72926"
+     }
+    },
+    {
+     "size": 6949,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 42419,
+        "trainer_seconds": 0.045271
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 39765,
+        "trainer_seconds": 0.042636
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 44500,
+        "trainer_seconds": 0.046709
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 42063,
+        "trainer_seconds": 0.046018
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 45207,
+        "trainer_seconds": 0.046541
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 42512,
+        "trainer_seconds": 0.045766
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 793,
+      "refinalized": true,
+      "refinal_judge_bytes": 39482
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/524288/g6.dict",
+      "bytes": 6948,
+      "sha256": "fb4623906a323f2c3d26159bc8f50841d11b2f1475097d4ee9c2635ebc58eecb"
+     }
+    },
+    {
+     "size": 6247,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 26465,
+        "trainer_seconds": 0.047072
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 25664,
+        "trainer_seconds": 0.046101
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 25924,
+        "trainer_seconds": 0.04819
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 26187,
+        "trainer_seconds": 0.046616
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 27169,
+        "trainer_seconds": 0.054967
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 26840,
+        "trainer_seconds": 0.049084
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 471,
+      "refinalized": true,
+      "refinal_judge_bytes": 25575
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/524288/g7.dict",
+      "bytes": 6247,
+      "sha256": "cf54126f15244f104313f132235ec170267cc7b9a15aa08037e51a10af7692e9"
+     }
+    },
+    {
+     "size": 1966,
+     "calls": 18,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 10787,
+        "trainer_seconds": 0.016769
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 10608,
+        "trainer_seconds": 0.016863
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 11807,
+        "trainer_seconds": 0.016555
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 10701,
+        "trainer_seconds": 0.016652
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 12275,
+        "trainer_seconds": 0.016768
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 11150,
+        "trainer_seconds": 0.0169
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 244,
+      "refinalized": true,
+      "refinal_judge_bytes": 10599
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/524288/g8.dict",
+      "bytes": 1966,
+      "sha256": "1bdd38b2abe0b0d6f4fd3f757e105a027f87434cf7e9a4f76badf280c95ce71b"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1478,
+        "trainer_seconds": 0.010575
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1487,
+        "trainer_seconds": 0.010315
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1478,
+        "trainer_seconds": 0.010693
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1651,
+        "trainer_seconds": 0.010569
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1478,
+        "trainer_seconds": 0.010991
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1438,
+        "trainer_seconds": 0.010458
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 29,
+      "refinalized": true,
+      "refinal_judge_bytes": 1374
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/proportional/524288/g9.dict",
+      "bytes": 1024,
+      "sha256": "08a040699cc923b271f71a7d78557360815c2567fe07359f1d7c6add3eca9c66"
+     }
+    }
+   ],
+   "compressed_bytes": 8721356,
+   "subblocks": [
+    436070,
+    434483,
+    435690,
+    438989,
+    437836,
+    438534,
+    435715,
+    437222,
+    435455,
+    436386,
+    435776,
+    435088,
+    437625,
+    435653,
+    435057,
+    434677,
+    436458,
+    434485,
+    435132,
+    435025
+   ],
+   "workflow_seconds": 69.10843847999058
+  },
+  {
+   "budget": 524288,
+   "variant": "label-dp",
+   "groups": [
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 788463,
+        "trainer_seconds": 0.03109
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1031062,
+        "trainer_seconds": 0.033074
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 792980,
+        "trainer_seconds": 0.03282
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 779178,
+        "trainer_seconds": 0.032837
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 783011,
+        "trainer_seconds": 0.034577
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 810466,
+        "trainer_seconds": 0.033999
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 21967,
+      "refinalized": true,
+      "refinal_judge_bytes": 778555
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/524288/g0.dict",
+      "bytes": 4096,
+      "sha256": "11835cdd4f9b7b4c0a495c1b0d9e585281a40e1180eaf9ff09dc346d7c47f413"
+     }
+    },
+    {
+     "size": 8192,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1076116,
+        "trainer_seconds": 0.064376
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 994277,
+        "trainer_seconds": 0.053679
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1115894,
+        "trainer_seconds": 0.059501
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1030614,
+        "trainer_seconds": 0.056497
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1092750,
+        "trainer_seconds": 0.057177
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1015550,
+        "trainer_seconds": 0.060605
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 29915,
+      "refinalized": true,
+      "refinal_judge_bytes": 986424
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/524288/g1.dict",
+      "bytes": 8192,
+      "sha256": "b200895a2ca2ba07cf4849631138d926b8bf9421afedcd77e5da69c71b226adc"
+     }
+    },
+    {
+     "size": 32768,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 388391,
+        "trainer_seconds": 0.166761
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 489339,
+        "trainer_seconds": 0.171042
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 404326,
+        "trainer_seconds": 0.170451
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 490989,
+        "trainer_seconds": 0.168124
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 402533,
+        "trainer_seconds": 0.160142
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 515623,
+        "trainer_seconds": 0.159382
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 8677,
+      "refinalized": true,
+      "refinal_judge_bytes": 388375
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/524288/g2.dict",
+      "bytes": 32768,
+      "sha256": "c26a7b85969a9c78c6e5a43260fbec6cf7311dc82bc33b3380b8569957433089"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 204844,
+        "trainer_seconds": 0.011212
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 201544,
+        "trainer_seconds": 0.011388
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 232444,
+        "trainer_seconds": 0.008888
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 394462,
+        "trainer_seconds": 0.011992
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 207825,
+        "trainer_seconds": 0.012199
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 204617,
+        "trainer_seconds": 0.011749
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 4902,
+      "refinalized": false,
+      "refinal_judge_bytes": 202872
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/524288/g3.dict",
+      "bytes": 1024,
+      "sha256": "f2fcdc416f0fd6adc10ac10a78430016ed550be4c90406ffc6803b5385c7ad33"
+     }
+    },
+    {
+     "size": 32768,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 160943,
+        "trainer_seconds": 0.166867
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 138561,
+        "trainer_seconds": 0.117282
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 161592,
+        "trainer_seconds": 0.131269
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 135671,
+        "trainer_seconds": 0.124319
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 169177,
+        "trainer_seconds": 0.144679
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 136171,
+        "trainer_seconds": 0.117016
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 3670,
+      "refinalized": false,
+      "refinal_judge_bytes": 135742
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/524288/g4.dict",
+      "bytes": 32768,
+      "sha256": "41664fbd71c5b82bab6f0a5de5cef1d578b8db47ceee7e01799ead4cd004f895"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 146762,
+        "trainer_seconds": 0.020737
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 148521,
+        "trainer_seconds": 0.020449
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 148046,
+        "trainer_seconds": 0.020825
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 141473,
+        "trainer_seconds": 0.019627
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 146121,
+        "trainer_seconds": 0.020381
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 150541,
+        "trainer_seconds": 0.019601
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 4409,
+      "refinalized": true,
+      "refinal_judge_bytes": 140363
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/524288/g5.dict",
+      "bytes": 2048,
+      "sha256": "63f611805c4d21f472b94e9839b78f484a020915fa4689e5cb7fba7a7b9dcc9d"
+     }
+    },
+    {
+     "size": 65536,
+     "calls": 22,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 39168,
+        "trainer_seconds": 0.104447
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 39180,
+        "trainer_seconds": 0.148903
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 39168,
+        "trainer_seconds": 0.123925
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 39180,
+        "trainer_seconds": 0.150582
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 39168,
+        "trainer_seconds": 0.133706
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 39180,
+        "trainer_seconds": 0.150401
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 793,
+      "refinalized": true,
+      "refinal_judge_bytes": 39156
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/524288/g6.dict",
+      "bytes": 65536,
+      "sha256": "3f123583a6096a4ab68efb3e222f7af1a28d1382e4fcb1e5fda2395e7d878eb2"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 26077,
+        "trainer_seconds": 0.018078
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 37467,
+        "trainer_seconds": 0.017445
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 29236,
+        "trainer_seconds": 0.017829
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 28018,
+        "trainer_seconds": 0.021084
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 40041,
+        "trainer_seconds": 0.017776
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 25822,
+        "trainer_seconds": 0.017753
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 471,
+      "refinalized": true,
+      "refinal_judge_bytes": 25719
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/524288/g7.dict",
+      "bytes": 2048,
+      "sha256": "2e758b0fec4b9acb24f3df9e096693925c441c09b1a095ca324a3a2ace387c2f"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 10707,
+        "trainer_seconds": 0.017634
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 11429,
+        "trainer_seconds": 0.017713
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 10890,
+        "trainer_seconds": 0.017852
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 11143,
+        "trainer_seconds": 0.017823
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 11363,
+        "trainer_seconds": 0.018025
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 10724,
+        "trainer_seconds": 0.018387
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 244,
+      "refinalized": false,
+      "refinal_judge_bytes": 10748
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/524288/g8.dict",
+      "bytes": 2048,
+      "sha256": "13cd25e7cb2945fdedc7f5b8e89046dc630855413907f125819f9ff0ad308837"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1254,
+        "trainer_seconds": 0.010605
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1259,
+        "trainer_seconds": 0.011329
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1254,
+        "trainer_seconds": 0.010903
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1259,
+        "trainer_seconds": 0.011215
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1254,
+        "trainer_seconds": 0.010564
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1259,
+        "trainer_seconds": 0.011058
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 29,
+      "refinalized": true,
+      "refinal_judge_bytes": 1250
+     },
+     "dictionary": {
+      "path": "revision-ablation-rcaeval-re3-logs-s3/dicts/label-dp/524288/g9.dict",
+      "bytes": 2048,
+      "sha256": "e7fbe99387e68157d41be1bf28df787322922bae14ba3cd36e665e76e8080e7c"
+     }
+    }
+   ],
+   "compressed_bytes": 7758918,
+   "subblocks": [
+    388094,
+    387966,
+    387442,
+    388493,
+    388082,
+    387679,
+    387022,
+    387993,
+    387662,
+    388357,
+    387035,
+    387338,
+    387690,
+    389393,
+    388882,
+    387320,
+    387256,
+    388028,
+    388279,
+    388907
+   ],
+   "workflow_seconds": 22.8985726969986
+  }
+ ],
+ "label_grouping": "source:16",
+ "label_curves": [
+  {
+   "0": 3936366,
+   "1024": 873364,
+   "2048": 896411,
+   "4096": 769661,
+   "8192": 855200,
+   "16384": 866554,
+   "32768": 843117,
+   "65536": 861016,
+   "131072": 901112,
+   "262144": 871105,
+   "524288": 882177
+  },
+  {
+   "0": 4421760,
+   "1024": 1094662,
+   "2048": 1075046,
+   "4096": 1035149,
+   "8192": 1023012,
+   "16384": 1034828,
+   "32768": 1046039,
+   "65536": 1065254,
+   "131072": 1118912,
+   "262144": 1080735,
+   "524288": 1080011
+  },
+  {
+   "0": 1700558,
+   "1024": 568758,
+   "2048": 537526,
+   "4096": 543348,
+   "8192": 505667,
+   "16384": 423564,
+   "32768": 340900,
+   "65536": 348589,
+   "131072": 355043,
+   "262144": 352471,
+   "524288": 353149
+  },
+  {
+   "0": 1253479,
+   "1024": 218705,
+   "2048": 219618,
+   "4096": 229579,
+   "8192": 225442,
+   "16384": 238065,
+   "32768": 242062,
+   "65536": 245434,
+   "131072": 253573,
+   "262144": 247913,
+   "524288": 250055
+  },
+  {
+   "0": 671436,
+   "1024": 172411,
+   "2048": 155505,
+   "4096": 167266,
+   "8192": 157121,
+   "16384": 159888,
+   "32768": 154579,
+   "65536": 160734,
+   "131072": 168835,
+   "262144": 160926,
+   "524288": 165812
+  },
+  {
+   "0": 773256,
+   "1024": 169627,
+   "2048": 156412,
+   "4096": 169754,
+   "8192": 164505,
+   "16384": 167676,
+   "32768": 166488,
+   "65536": 165993,
+   "131072": 172061,
+   "262144": 167648,
+   "524288": 169468
+  },
+  {
+   "0": 161845,
+   "1024": 47907,
+   "2048": 46486,
+   "4096": 42055,
+   "8192": 44400,
+   "16384": 42685,
+   "32768": 42409,
+   "65536": 40540
+  },
+  {
+   "0": 126403,
+   "1024": 28384,
+   "2048": 26793,
+   "4096": 26905,
+   "8192": 27761,
+   "16384": 28123,
+   "32768": 28633,
+   "65536": 28916
+  },
+  {
+   "0": 51889,
+   "1024": 12538,
+   "2048": 11391,
+   "4096": 11670,
+   "8192": 11745,
+   "16384": 11529,
+   "32768": 11500
+  },
+  {
+   "0": 5749,
+   "1024": 1389,
+   "2048": 1224
+  }
+ ],
+ "curve_calls": 226,
+ "roundtrip": true,
+ "provenance": {
+  "script": "scripts/paper_ablation.py",
+  "git_commit": "d1a25e4e3dbcd86993664762ca49ef3a786c32e4",
+  "created_utc": "2026-12-24T07:24:18+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "compression_level": 3,
+ "protocol_version": "v1-draft.2",
+ "frame": {
+  "format": "zstd1",
+  "magic_number": true,
+  "checksum": false,
+  "content_size": true,
+  "dict_id": true
+ }
+}

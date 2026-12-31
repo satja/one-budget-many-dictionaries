@@ -1,0 +1,4795 @@
+{
+ "run_id": "2026-12-01-default-otel-demo-logs-64k-s1",
+ "kind": "diagnostic",
+ "script": "scripts/multidict.py",
+ "dataset": {
+  "corpus_id": "otel-demo-logs",
+  "records_sha256": "9b208eaef9e30fe53178c4fb10830b12c6ae09fe83ecb4de25cc374d386eb4c4",
+  "split_version": "v1"
+ },
+ "data_scored": {
+  "block": "validation",
+  "start": 423164,
+  "end": 507797,
+  "n_records": 84633
+ },
+ "seed": 1,
+ "development_size": 65536,
+ "sample_multiple": 100,
+ "trainer": "default",
+ "exclude_heldout": false,
+ "protocol_version": "v1-draft.2",
+ "compression_level": 3,
+ "frame_settings": {
+  "format": "zstd1",
+  "magic_number": true,
+  "checksum": false,
+  "content_size": true,
+  "dict_id": true
+ },
+ "zstd": {
+  "libzstd": "1.5.7"
+ },
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "load_average": {
+  "start": [
+   3.58,
+   3.92,
+   3.83
+  ],
+  "end": [
+   3.23,
+   3.82,
+   3.8
+  ]
+ },
+ "provenance": {
+  "script": "scripts/multidict.py",
+  "git_commit": "a74883764ea6fb9a39da573b84147e749c64cef9",
+  "created_utc": "2026-12-01T14:24:20+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "wall_seconds": 13.4,
+ "skipped": [],
+ "results": [
+  {
+   "label": "mining-source1-total",
+   "training": "mining",
+   "grouping": "source:1",
+   "budget": "total",
+   "n_groups": 1,
+   "dict_bytes_total": 65536,
+   "compressed_bytes": 8883816,
+   "raw_bytes": 78563851,
+   "n_records": 84633,
+   "seconds": 1.0,
+   "groups": [
+    {
+     "group": "*rest*",
+     "n_members": 14,
+     "members": [
+      "frontend-proxy",
+      "product-catalog",
+      "frontend",
+      "load-generator",
+      "otelcol-contrib",
+      "recommendation",
+      "cart",
+      "currency",
+      "ad",
+      "shipping",
+      "checkout",
+      "payment",
+      "quote",
+      "email"
+     ],
+     "members_sha256": "f4cc6cd79071142203abb972a04aa488813cccf441f3c72c331ab3ff9e51fba8",
+     "mining_bytes": 307625183,
+     "dict_size": 65536,
+     "train_records": 7213,
+     "train_bytes": 6569038,
+     "feedback_records": 18124,
+     "eval_records": 84633,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.347887
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source1-total/g0.dict",
+      "bytes": 65536,
+      "dict_id": 32768,
+      "sha256": "19d9e9c45d28b2b96116fe870cbb2b703fb36bf0348c3053fedf49432f97187d"
+     },
+     "eval": {
+      "n_records": 84633,
+      "raw_bytes": 78563851,
+      "compressed_bytes": 8883816,
+      "frame_header_bytes": 761579,
+      "compressed_bytes_excl_header": 8122237,
+      "ratio": 8.843480211656793,
+      "sections": {
+       "frame_header": 761579,
+       "block_headers": 253899,
+       "literals_section": 4398815,
+       "sequences_section": 3469523
+      },
+      "literal_bytes_regenerated": 7383509
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source2-total",
+   "training": "mining",
+   "grouping": "source:2",
+   "budget": "total",
+   "n_groups": 2,
+   "dict_bytes_total": 65536,
+   "compressed_bytes": 8698015,
+   "raw_bytes": 78563851,
+   "n_records": 84633,
+   "seconds": 0.9,
+   "groups": [
+    {
+     "group": "frontend-proxy",
+     "n_members": 1,
+     "members": [
+      "frontend-proxy"
+     ],
+     "members_sha256": "bbee76fb31a958f6b6914e05b487db72f2f47c3173c981fc1fbf9fa6c7cc9101",
+     "mining_bytes": 211755779,
+     "dict_size": 45113,
+     "train_records": 3173,
+     "train_bytes": 4506599,
+     "feedback_records": 8351,
+     "eval_records": 39019,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.23319
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source2-total/g0.dict",
+      "bytes": 45113,
+      "dict_id": 32769,
+      "sha256": "6183a08ebd9a222c05b14edec1ad275fd74568829fec15b54bfb13432d0fc43a"
+     },
+     "eval": {
+      "n_records": 39019,
+      "raw_bytes": 55666873,
+      "compressed_bytes": 5010201,
+      "frame_header_bytes": 351171,
+      "compressed_bytes_excl_header": 4659030,
+      "ratio": 11.110706536524184,
+      "sections": {
+       "frame_header": 351171,
+       "block_headers": 117057,
+       "literals_section": 2691289,
+       "sequences_section": 1850684
+      },
+      "literal_bytes_regenerated": 4608468
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 13,
+     "members": [
+      "product-catalog",
+      "frontend",
+      "load-generator",
+      "otelcol-contrib",
+      "recommendation",
+      "cart",
+      "currency",
+      "ad",
+      "shipping",
+      "checkout",
+      "payment",
+      "quote",
+      "email"
+     ],
+     "members_sha256": "982fd01c86f114d7d6681cfabe000042e7eff6656c44994978d2c0ae4e7d10e5",
+     "mining_bytes": 95869404,
+     "dict_size": 20423,
+     "train_records": 4040,
+     "train_bytes": 2050654,
+     "feedback_records": 9773,
+     "eval_records": 45614,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.146589
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source2-total/g1.dict",
+      "bytes": 20423,
+      "dict_id": 32768,
+      "sha256": "974b1a5817b30b472014bb009f15443c2ed83c1f42d605d30c2563dc0ae2639f"
+     },
+     "eval": {
+      "n_records": 45614,
+      "raw_bytes": 22896978,
+      "compressed_bytes": 3687814,
+      "frame_header_bytes": 410408,
+      "compressed_bytes_excl_header": 3277406,
+      "ratio": 6.208821269185485,
+      "sections": {
+       "frame_header": 410408,
+       "block_headers": 136842,
+       "literals_section": 1732941,
+       "sequences_section": 1407623
+      },
+      "literal_bytes_regenerated": 2843350
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source2-equal",
+   "training": "mining",
+   "grouping": "source:2",
+   "budget": "equal",
+   "n_groups": 2,
+   "dict_bytes_total": 65536,
+   "compressed_bytes": 8632285,
+   "raw_bytes": 78563851,
+   "n_records": 84633,
+   "seconds": 1.0,
+   "groups": [
+    {
+     "group": "frontend-proxy",
+     "n_members": 1,
+     "members": [
+      "frontend-proxy"
+     ],
+     "members_sha256": "bbee76fb31a958f6b6914e05b487db72f2f47c3173c981fc1fbf9fa6c7cc9101",
+     "mining_bytes": 211755779,
+     "dict_size": 32768,
+     "train_records": 2305,
+     "train_bytes": 3280552,
+     "feedback_records": 8351,
+     "eval_records": 39019,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.173594
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source2-equal/g0.dict",
+      "bytes": 32768,
+      "dict_id": 32769,
+      "sha256": "627926302021757e680e0dd75e46e67be06a6ff63958d8fdca84a7334b3716f2"
+     },
+     "eval": {
+      "n_records": 39019,
+      "raw_bytes": 55666873,
+      "compressed_bytes": 5002761,
+      "frame_header_bytes": 351171,
+      "compressed_bytes_excl_header": 4651590,
+      "ratio": 11.127230143514751,
+      "sections": {
+       "frame_header": 351171,
+       "block_headers": 117057,
+       "literals_section": 2770492,
+       "sequences_section": 1764041
+      },
+      "literal_bytes_regenerated": 4714719
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 13,
+     "members": [
+      "product-catalog",
+      "frontend",
+      "load-generator",
+      "otelcol-contrib",
+      "recommendation",
+      "cart",
+      "currency",
+      "ad",
+      "shipping",
+      "checkout",
+      "payment",
+      "quote",
+      "email"
+     ],
+     "members_sha256": "982fd01c86f114d7d6681cfabe000042e7eff6656c44994978d2c0ae4e7d10e5",
+     "mining_bytes": 95869404,
+     "dict_size": 32768,
+     "train_records": 6482,
+     "train_bytes": 3269847,
+     "feedback_records": 9773,
+     "eval_records": 45614,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.235784
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source2-equal/g1.dict",
+      "bytes": 32768,
+      "dict_id": 32768,
+      "sha256": "c2b70c4acc91557b8b9252debc87105e80c8eb481cfeeb7c076c776b26f4530f"
+     },
+     "eval": {
+      "n_records": 45614,
+      "raw_bytes": 22896978,
+      "compressed_bytes": 3629524,
+      "frame_header_bytes": 410408,
+      "compressed_bytes_excl_header": 3219116,
+      "ratio": 6.308534672866194,
+      "sections": {
+       "frame_header": 410408,
+       "block_headers": 136842,
+       "literals_section": 1667762,
+       "sequences_section": 1414512
+      },
+      "literal_bytes_regenerated": 2763619
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source4-total",
+   "training": "mining",
+   "grouping": "source:4",
+   "budget": "total",
+   "n_groups": 4,
+   "dict_bytes_total": 65536,
+   "compressed_bytes": 8630797,
+   "raw_bytes": 78563851,
+   "n_records": 84633,
+   "seconds": 1.0,
+   "groups": [
+    {
+     "group": "frontend-proxy",
+     "n_members": 1,
+     "members": [
+      "frontend-proxy"
+     ],
+     "members_sha256": "bbee76fb31a958f6b6914e05b487db72f2f47c3173c981fc1fbf9fa6c7cc9101",
+     "mining_bytes": 211755779,
+     "dict_size": 45114,
+     "train_records": 3173,
+     "train_bytes": 4506599,
+     "feedback_records": 8351,
+     "eval_records": 39019,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.303123
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source4-total/g0.dict",
+      "bytes": 45114,
+      "dict_id": 32771,
+      "sha256": "f0920a39321b5ae108a9d64cb08c88a9b8782c86b7affe1f9a54ceee6691d375"
+     },
+     "eval": {
+      "n_records": 39019,
+      "raw_bytes": 55666873,
+      "compressed_bytes": 4954112,
+      "frame_header_bytes": 351171,
+      "compressed_bytes_excl_header": 4602941,
+      "ratio": 11.23649869038084,
+      "sections": {
+       "frame_header": 351171,
+       "block_headers": 117057,
+       "literals_section": 2691498,
+       "sequences_section": 1794386
+      },
+      "literal_bytes_regenerated": 4612377
+     }
+    },
+    {
+     "group": "product-catalog",
+     "n_members": 1,
+     "members": [
+      "product-catalog"
+     ],
+     "members_sha256": "ab9d6a000a5b70559eca4668faadf02604d7bec0b0460771be8cca69c98f69ab",
+     "mining_bytes": 21279262,
+     "dict_size": 4533,
+     "train_records": 1030,
+     "train_bytes": 453686,
+     "feedback_records": 2699,
+     "eval_records": 12313,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.047049
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source4-total/g1.dict",
+      "bytes": 4533,
+      "dict_id": 32769,
+      "sha256": "375a30802599eba96ad02eaeae36b0dff2e8b9e0684ccf49a1cdb43fe5921b00"
+     },
+     "eval": {
+      "n_records": 12313,
+      "raw_bytes": 5411446,
+      "compressed_bytes": 908947,
+      "frame_header_bytes": 110817,
+      "compressed_bytes_excl_header": 798130,
+      "ratio": 5.95353304428091,
+      "sections": {
+       "frame_header": 110817,
+       "block_headers": 36939,
+       "literals_section": 506188,
+       "sequences_section": 255003
+      },
+      "literal_bytes_regenerated": 850973
+     }
+    },
+    {
+     "group": "frontend",
+     "n_members": 1,
+     "members": [
+      "frontend"
+     ],
+     "members_sha256": "1cf387c012cd2d02f1923e589f86df4a4802427057dbc90f47b87f04d29d54bc",
+     "mining_bytes": 17216274,
+     "dict_size": 3667,
+     "train_records": 708,
+     "train_bytes": 366917,
+     "feedback_records": 1843,
+     "eval_records": 8352,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.044053
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source4-total/g2.dict",
+      "bytes": 3667,
+      "dict_id": 32768,
+      "sha256": "5aac15af482167bfe3aa21c650d6e69a5e40c7406039edd0897c02349c7811e9"
+     },
+     "eval": {
+      "n_records": 8352,
+      "raw_bytes": 4330368,
+      "compressed_bytes": 578116,
+      "frame_header_bytes": 75168,
+      "compressed_bytes_excl_header": 502948,
+      "ratio": 7.490482878868601,
+      "sections": {
+       "frame_header": 75168,
+       "block_headers": 25056,
+       "literals_section": 302018,
+       "sequences_section": 175874
+      },
+      "literal_bytes_regenerated": 493938
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 11,
+     "members": [
+      "load-generator",
+      "otelcol-contrib",
+      "recommendation",
+      "cart",
+      "currency",
+      "ad",
+      "shipping",
+      "checkout",
+      "payment",
+      "quote",
+      "email"
+     ],
+     "members_sha256": "b5b152413db11b22efe5d7d62262e771742e85c3f8d27cdfe12f7cba334245e1",
+     "mining_bytes": 57373868,
+     "dict_size": 12222,
+     "train_records": 2303,
+     "train_bytes": 1230740,
+     "feedback_records": 5231,
+     "eval_records": 24949,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.11924
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source4-total/g3.dict",
+      "bytes": 12222,
+      "dict_id": 32770,
+      "sha256": "dea232ea929d12900bfa3c6d77c88299ca0459de68648cbdac8a1ad0230ce3bc"
+     },
+     "eval": {
+      "n_records": 24949,
+      "raw_bytes": 13155164,
+      "compressed_bytes": 2189622,
+      "frame_header_bytes": 224423,
+      "compressed_bytes_excl_header": 1965199,
+      "ratio": 6.007961191475058,
+      "sections": {
+       "frame_header": 224423,
+       "block_headers": 74847,
+       "literals_section": 1007119,
+       "sequences_section": 883233
+      },
+      "literal_bytes_regenerated": 1556844
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source4-equal",
+   "training": "mining",
+   "grouping": "source:4",
+   "budget": "equal",
+   "n_groups": 4,
+   "dict_bytes_total": 65536,
+   "compressed_bytes": 8771153,
+   "raw_bytes": 78563851,
+   "n_records": 84633,
+   "seconds": 0.9,
+   "groups": [
+    {
+     "group": "frontend-proxy",
+     "n_members": 1,
+     "members": [
+      "frontend-proxy"
+     ],
+     "members_sha256": "bbee76fb31a958f6b6914e05b487db72f2f47c3173c981fc1fbf9fa6c7cc9101",
+     "mining_bytes": 211755779,
+     "dict_size": 16384,
+     "train_records": 1153,
+     "train_bytes": 1635168,
+     "feedback_records": 8351,
+     "eval_records": 39019,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.178603
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source4-equal/g0.dict",
+      "bytes": 16384,
+      "dict_id": 32771,
+      "sha256": "8bbcfda0ccec10561af581b92a984348a03420c664ab9ddaba97d7df7cba3e01"
+     },
+     "eval": {
+      "n_records": 39019,
+      "raw_bytes": 55666873,
+      "compressed_bytes": 5267932,
+      "frame_header_bytes": 351171,
+      "compressed_bytes_excl_header": 4916761,
+      "ratio": 10.567120646204241,
+      "sections": {
+       "frame_header": 351171,
+       "block_headers": 117057,
+       "literals_section": 3002102,
+       "sequences_section": 1797602
+      },
+      "literal_bytes_regenerated": 4983375
+     }
+    },
+    {
+     "group": "product-catalog",
+     "n_members": 1,
+     "members": [
+      "product-catalog"
+     ],
+     "members_sha256": "ab9d6a000a5b70559eca4668faadf02604d7bec0b0460771be8cca69c98f69ab",
+     "mining_bytes": 21279262,
+     "dict_size": 16384,
+     "train_records": 3723,
+     "train_bytes": 1639247,
+     "feedback_records": 2699,
+     "eval_records": 12313,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.145065
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source4-equal/g1.dict",
+      "bytes": 16384,
+      "dict_id": 32768,
+      "sha256": "34761d3e7d57666a72df77692010c85d8bcf4b80e836316b289048c2931c3bbd"
+     },
+     "eval": {
+      "n_records": 12313,
+      "raw_bytes": 5411446,
+      "compressed_bytes": 895348,
+      "frame_header_bytes": 110817,
+      "compressed_bytes_excl_header": 784531,
+      "ratio": 6.043958326818176,
+      "sections": {
+       "frame_header": 110817,
+       "block_headers": 36939,
+       "literals_section": 492456,
+       "sequences_section": 255136
+      },
+      "literal_bytes_regenerated": 833106
+     }
+    },
+    {
+     "group": "frontend",
+     "n_members": 1,
+     "members": [
+      "frontend"
+     ],
+     "members_sha256": "1cf387c012cd2d02f1923e589f86df4a4802427057dbc90f47b87f04d29d54bc",
+     "mining_bytes": 17216274,
+     "dict_size": 16384,
+     "train_records": 3162,
+     "train_bytes": 1639632,
+     "feedback_records": 1843,
+     "eval_records": 8352,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.094868
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source4-equal/g2.dict",
+      "bytes": 16384,
+      "dict_id": 32769,
+      "sha256": "c5939311364b5e59bf5189e27e2dc04531f14fe81651364d16de6744dcfb36f5"
+     },
+     "eval": {
+      "n_records": 8352,
+      "raw_bytes": 4330368,
+      "compressed_bytes": 551891,
+      "frame_header_bytes": 75168,
+      "compressed_bytes_excl_header": 476723,
+      "ratio": 7.8464189486692115,
+      "sections": {
+       "frame_header": 75168,
+       "block_headers": 25056,
+       "literals_section": 292556,
+       "sequences_section": 159111
+      },
+      "literal_bytes_regenerated": 481798
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 11,
+     "members": [
+      "load-generator",
+      "otelcol-contrib",
+      "recommendation",
+      "cart",
+      "currency",
+      "ad",
+      "shipping",
+      "checkout",
+      "payment",
+      "quote",
+      "email"
+     ],
+     "members_sha256": "b5b152413db11b22efe5d7d62262e771742e85c3f8d27cdfe12f7cba334245e1",
+     "mining_bytes": 57373868,
+     "dict_size": 16384,
+     "train_records": 3087,
+     "train_bytes": 1631753,
+     "feedback_records": 5231,
+     "eval_records": 24949,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.209353
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source4-equal/g3.dict",
+      "bytes": 16384,
+      "dict_id": 32770,
+      "sha256": "9810e8b83a2f512fdca6daf3f844679bdaa92504e4a2ce2b2ef6aefd5c40b174"
+     },
+     "eval": {
+      "n_records": 24949,
+      "raw_bytes": 13155164,
+      "compressed_bytes": 2055982,
+      "frame_header_bytes": 224423,
+      "compressed_bytes_excl_header": 1831559,
+      "ratio": 6.398482087878201,
+      "sections": {
+       "frame_header": 224423,
+       "block_headers": 74847,
+       "literals_section": 920410,
+       "sequences_section": 836302
+      },
+      "literal_bytes_regenerated": 1499876
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source8-total",
+   "training": "mining",
+   "grouping": "source:8",
+   "budget": "total",
+   "n_groups": 8,
+   "dict_bytes_total": 65536,
+   "compressed_bytes": 8436237,
+   "raw_bytes": 78563851,
+   "n_records": 84633,
+   "seconds": 1.1,
+   "groups": [
+    {
+     "group": "frontend-proxy",
+     "n_members": 1,
+     "members": [
+      "frontend-proxy"
+     ],
+     "members_sha256": "bbee76fb31a958f6b6914e05b487db72f2f47c3173c981fc1fbf9fa6c7cc9101",
+     "mining_bytes": 211755779,
+     "dict_size": 45115,
+     "train_records": 3173,
+     "train_bytes": 4506599,
+     "feedback_records": 8351,
+     "eval_records": 39019,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.35632
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-total/g0.dict",
+      "bytes": 45115,
+      "dict_id": 32771,
+      "sha256": "e6b39f2a020dd53156f30c8e07eca7fbee6f4b380d101d7db4524aef735b2cf3"
+     },
+     "eval": {
+      "n_records": 39019,
+      "raw_bytes": 55666873,
+      "compressed_bytes": 4926407,
+      "frame_header_bytes": 351171,
+      "compressed_bytes_excl_header": 4575236,
+      "ratio": 11.299690220479144,
+      "sections": {
+       "frame_header": 351171,
+       "block_headers": 117057,
+       "literals_section": 2687870,
+       "sequences_section": 1770309
+      },
+      "literal_bytes_regenerated": 4603654
+     }
+    },
+    {
+     "group": "product-catalog",
+     "n_members": 1,
+     "members": [
+      "product-catalog"
+     ],
+     "members_sha256": "ab9d6a000a5b70559eca4668faadf02604d7bec0b0460771be8cca69c98f69ab",
+     "mining_bytes": 21279262,
+     "dict_size": 4533,
+     "train_records": 1030,
+     "train_bytes": 453686,
+     "feedback_records": 2699,
+     "eval_records": 12313,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.065061
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-total/g1.dict",
+      "bytes": 4533,
+      "dict_id": 32770,
+      "sha256": "0e6c6883e50df37bc8acc19bcf81f39f2f80f10f5f0e059b7baed1b50c17f598"
+     },
+     "eval": {
+      "n_records": 12313,
+      "raw_bytes": 5411446,
+      "compressed_bytes": 908947,
+      "frame_header_bytes": 110817,
+      "compressed_bytes_excl_header": 798130,
+      "ratio": 5.95353304428091,
+      "sections": {
+       "frame_header": 110817,
+       "block_headers": 36939,
+       "literals_section": 506188,
+       "sequences_section": 255003
+      },
+      "literal_bytes_regenerated": 850973
+     }
+    },
+    {
+     "group": "frontend",
+     "n_members": 1,
+     "members": [
+      "frontend"
+     ],
+     "members_sha256": "1cf387c012cd2d02f1923e589f86df4a4802427057dbc90f47b87f04d29d54bc",
+     "mining_bytes": 17216274,
+     "dict_size": 3667,
+     "train_records": 708,
+     "train_bytes": 366917,
+     "feedback_records": 1843,
+     "eval_records": 8352,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.051521
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-total/g2.dict",
+      "bytes": 3667,
+      "dict_id": 32769,
+      "sha256": "8efb2a836c240330f30e5871e9934a9061d363c95fc5527ca3d902d89e773e31"
+     },
+     "eval": {
+      "n_records": 8352,
+      "raw_bytes": 4330368,
+      "compressed_bytes": 578116,
+      "frame_header_bytes": 75168,
+      "compressed_bytes_excl_header": 502948,
+      "ratio": 7.490482878868601,
+      "sections": {
+       "frame_header": 75168,
+       "block_headers": 25056,
+       "literals_section": 302018,
+       "sequences_section": 175874
+      },
+      "literal_bytes_regenerated": 493938
+     }
+    },
+    {
+     "group": "load-generator",
+     "n_members": 1,
+     "members": [
+      "load-generator"
+     ],
+     "members_sha256": "cddceb54e86b35d8548973c8f02c5fccffe059db690ab4beefe95f9861df3a80",
+     "mining_bytes": 15253609,
+     "dict_size": 3249,
+     "train_records": 463,
+     "train_bytes": 325085,
+     "feedback_records": 1050,
+     "eval_records": 4948,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.037276
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-total/g3.dict",
+      "bytes": 3249,
+      "dict_id": 32768,
+      "sha256": "f7e7c2c21a7a87c619be3a4cf7700e69714310eff1d269f3c31e922a6eff3503"
+     },
+     "eval": {
+      "n_records": 4948,
+      "raw_bytes": 3467333,
+      "compressed_bytes": 483344,
+      "frame_header_bytes": 44532,
+      "compressed_bytes_excl_header": 438812,
+      "ratio": 7.173634099109537,
+      "sections": {
+       "frame_header": 44532,
+       "block_headers": 14844,
+       "literals_section": 248339,
+       "sequences_section": 175629
+      },
+      "literal_bytes_regenerated": 392863
+     }
+    },
+    {
+     "group": "otelcol-contrib",
+     "n_members": 1,
+     "members": [
+      "otelcol-contrib"
+     ],
+     "members_sha256": "0cc452255ca420f4bedbb699961fc1abe22ffd9abc64b9a101a15afe03684a0c",
+     "mining_bytes": 11866983,
+     "dict_size": 2528,
+     "train_records": 717,
+     "train_bytes": 253644,
+     "feedback_records": 1490,
+     "eval_records": 7070,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.026273
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-total/g4.dict",
+      "bytes": 2528,
+      "dict_id": 32772,
+      "sha256": "7365a2b5b561358a8e57b1ced7f516e7da22c284275ae2680a347a02c0f2c2af"
+     },
+     "eval": {
+      "n_records": 7070,
+      "raw_bytes": 2488286,
+      "compressed_bytes": 318605,
+      "frame_header_bytes": 63630,
+      "compressed_bytes_excl_header": 254975,
+      "ratio": 7.8099402080946625,
+      "sections": {
+       "frame_header": 63630,
+       "block_headers": 21210,
+       "literals_section": 109159,
+       "sequences_section": 124606
+      },
+      "literal_bytes_regenerated": 174521
+     }
+    },
+    {
+     "group": "recommendation",
+     "n_members": 1,
+     "members": [
+      "recommendation"
+     ],
+     "members_sha256": "dbfe937585b4147cb6f305277685021c22cafe00bdc241fd870c500d3e87cb2b",
+     "mining_bytes": 11569600,
+     "dict_size": 2464,
+     "train_records": 319,
+     "train_bytes": 246752,
+     "feedback_records": 817,
+     "eval_records": 3886,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.028468
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-total/g5.dict",
+      "bytes": 2464,
+      "dict_id": 32773,
+      "sha256": "5084ed1c9778554bf2de1aa189f5659ac38ad5570968c5a948c27c22d71060bd"
+     },
+     "eval": {
+      "n_records": 3886,
+      "raw_bytes": 3009707,
+      "compressed_bytes": 357899,
+      "frame_header_bytes": 34974,
+      "compressed_bytes_excl_header": 322925,
+      "ratio": 8.409375270676923,
+      "sections": {
+       "frame_header": 34974,
+       "block_headers": 11658,
+       "literals_section": 151652,
+       "sequences_section": 159615
+      },
+      "literal_bytes_regenerated": 261648
+     }
+    },
+    {
+     "group": "cart",
+     "n_members": 1,
+     "members": [
+      "cart"
+     ],
+     "members_sha256": "1c42ddc0285b9c25135be3bf345e6a041271b784b22a6f6cab6588dab93c5980",
+     "mining_bytes": 7056459,
+     "dict_size": 1503,
+     "train_records": 312,
+     "train_bytes": 150149,
+     "feedback_records": 730,
+     "eval_records": 3552,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.017094
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-total/g6.dict",
+      "bytes": 1503,
+      "dict_id": 32774,
+      "sha256": "4dd43194f3692a90623df24972bec88a1b5b1cbc440a511fd4e9757e678cbdf2"
+     },
+     "eval": {
+      "n_records": 3552,
+      "raw_bytes": 1710781,
+      "compressed_bytes": 310207,
+      "frame_header_bytes": 31968,
+      "compressed_bytes_excl_header": 278239,
+      "ratio": 5.514965813150574,
+      "sections": {
+       "frame_header": 31968,
+       "block_headers": 10656,
+       "literals_section": 187743,
+       "sequences_section": 79840
+      },
+      "literal_bytes_regenerated": 317592
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 7,
+     "members": [
+      "currency",
+      "ad",
+      "shipping",
+      "checkout",
+      "payment",
+      "quote",
+      "email"
+     ],
+     "members_sha256": "3cbf8011c2089b1f9f95ec86b9eee545c4b5a7227553d0531113e0021dc13466",
+     "mining_bytes": 11627217,
+     "dict_size": 2477,
+     "train_records": 493,
+     "train_bytes": 236709,
+     "feedback_records": 1144,
+     "eval_records": 5493,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.030638
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-total/g7.dict",
+      "bytes": 2477,
+      "dict_id": 32775,
+      "sha256": "2a588b34311419890f132da4b88817778325e5e8a5fae2c377e89e6e0fa49486"
+     },
+     "eval": {
+      "n_records": 5493,
+      "raw_bytes": 2479057,
+      "compressed_bytes": 552712,
+      "frame_header_bytes": 49319,
+      "compressed_bytes_excl_header": 503393,
+      "ratio": 4.485259954551376,
+      "sections": {
+       "frame_header": 49319,
+       "block_headers": 16479,
+       "literals_section": 300204,
+       "sequences_section": 186710
+      },
+      "literal_bytes_regenerated": 458282
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source8-equal",
+   "training": "mining",
+   "grouping": "source:8",
+   "budget": "equal",
+   "n_groups": 8,
+   "dict_bytes_total": 65536,
+   "compressed_bytes": 8887666,
+   "raw_bytes": 78563851,
+   "n_records": 84633,
+   "seconds": 1.1,
+   "groups": [
+    {
+     "group": "frontend-proxy",
+     "n_members": 1,
+     "members": [
+      "frontend-proxy"
+     ],
+     "members_sha256": "bbee76fb31a958f6b6914e05b487db72f2f47c3173c981fc1fbf9fa6c7cc9101",
+     "mining_bytes": 211755779,
+     "dict_size": 8192,
+     "train_records": 577,
+     "train_bytes": 818781,
+     "feedback_records": 8351,
+     "eval_records": 39019,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.085475
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-equal/g0.dict",
+      "bytes": 8192,
+      "dict_id": 32771,
+      "sha256": "8c9f56567b8372448b015077dc1b16ee0a55458a298d7712749be4a4a6df6277"
+     },
+     "eval": {
+      "n_records": 39019,
+      "raw_bytes": 55666873,
+      "compressed_bytes": 5558383,
+      "frame_header_bytes": 351171,
+      "compressed_bytes_excl_header": 5207212,
+      "ratio": 10.014940136366997,
+      "sections": {
+       "frame_header": 351171,
+       "block_headers": 117057,
+       "literals_section": 3169153,
+       "sequences_section": 1921002
+      },
+      "literal_bytes_regenerated": 5147592
+     }
+    },
+    {
+     "group": "product-catalog",
+     "n_members": 1,
+     "members": [
+      "product-catalog"
+     ],
+     "members_sha256": "ab9d6a000a5b70559eca4668faadf02604d7bec0b0460771be8cca69c98f69ab",
+     "mining_bytes": 21279262,
+     "dict_size": 8192,
+     "train_records": 1862,
+     "train_bytes": 819435,
+     "feedback_records": 2699,
+     "eval_records": 12313,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.10457
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-equal/g1.dict",
+      "bytes": 8192,
+      "dict_id": 32768,
+      "sha256": "4a12ebc5fffa5529056da7ec483e57e77309491dc22c04c0836b48a26b458237"
+     },
+     "eval": {
+      "n_records": 12313,
+      "raw_bytes": 5411446,
+      "compressed_bytes": 896021,
+      "frame_header_bytes": 110817,
+      "compressed_bytes_excl_header": 785204,
+      "ratio": 6.039418718980917,
+      "sections": {
+       "frame_header": 110817,
+       "block_headers": 36939,
+       "literals_section": 486505,
+       "sequences_section": 261760
+      },
+      "literal_bytes_regenerated": 821534
+     }
+    },
+    {
+     "group": "frontend",
+     "n_members": 1,
+     "members": [
+      "frontend"
+     ],
+     "members_sha256": "1cf387c012cd2d02f1923e589f86df4a4802427057dbc90f47b87f04d29d54bc",
+     "mining_bytes": 17216274,
+     "dict_size": 8192,
+     "train_records": 1581,
+     "train_bytes": 820207,
+     "feedback_records": 1843,
+     "eval_records": 8352,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.052212
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-equal/g2.dict",
+      "bytes": 8192,
+      "dict_id": 32770,
+      "sha256": "26426c0837036175271756231e7bbaa97e162620ccb2f56f0e3b516e1215f293"
+     },
+     "eval": {
+      "n_records": 8352,
+      "raw_bytes": 4330368,
+      "compressed_bytes": 578938,
+      "frame_header_bytes": 75168,
+      "compressed_bytes_excl_header": 503770,
+      "ratio": 7.479847582988161,
+      "sections": {
+       "frame_header": 75168,
+       "block_headers": 25056,
+       "literals_section": 294609,
+       "sequences_section": 184105
+      },
+      "literal_bytes_regenerated": 480786
+     }
+    },
+    {
+     "group": "load-generator",
+     "n_members": 1,
+     "members": [
+      "load-generator"
+     ],
+     "members_sha256": "cddceb54e86b35d8548973c8f02c5fccffe059db690ab4beefe95f9861df3a80",
+     "mining_bytes": 15253609,
+     "dict_size": 8192,
+     "train_records": 1168,
+     "train_bytes": 817736,
+     "feedback_records": 1050,
+     "eval_records": 4948,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.061908
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-equal/g3.dict",
+      "bytes": 8192,
+      "dict_id": 32769,
+      "sha256": "73e5a15499fe76abb9cab0625e541bb553a8db18b3f6f1e83307feeab70fbb7e"
+     },
+     "eval": {
+      "n_records": 4948,
+      "raw_bytes": 3467333,
+      "compressed_bytes": 439409,
+      "frame_header_bytes": 44532,
+      "compressed_bytes_excl_header": 394877,
+      "ratio": 7.8909011877317035,
+      "sections": {
+       "frame_header": 44532,
+       "block_headers": 14844,
+       "literals_section": 205458,
+       "sequences_section": 174575
+      },
+      "literal_bytes_regenerated": 345930
+     }
+    },
+    {
+     "group": "otelcol-contrib",
+     "n_members": 1,
+     "members": [
+      "otelcol-contrib"
+     ],
+     "members_sha256": "0cc452255ca420f4bedbb699961fc1abe22ffd9abc64b9a101a15afe03684a0c",
+     "mining_bytes": 11866983,
+     "dict_size": 8192,
+     "train_records": 2324,
+     "train_bytes": 819863,
+     "feedback_records": 1490,
+     "eval_records": 7070,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.054109
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-equal/g4.dict",
+      "bytes": 8192,
+      "dict_id": 32772,
+      "sha256": "362a215e042b3f454e68738ce5ecb336cf5b9540f6713c5bf5e8c868693041ad"
+     },
+     "eval": {
+      "n_records": 7070,
+      "raw_bytes": 2488286,
+      "compressed_bytes": 319631,
+      "frame_header_bytes": 63630,
+      "compressed_bytes_excl_header": 256001,
+      "ratio": 7.784870679001724,
+      "sections": {
+       "frame_header": 63630,
+       "block_headers": 21210,
+       "literals_section": 104421,
+       "sequences_section": 130370
+      },
+      "literal_bytes_regenerated": 163139
+     }
+    },
+    {
+     "group": "recommendation",
+     "n_members": 1,
+     "members": [
+      "recommendation"
+     ],
+     "members_sha256": "dbfe937585b4147cb6f305277685021c22cafe00bdc241fd870c500d3e87cb2b",
+     "mining_bytes": 11569600,
+     "dict_size": 8192,
+     "train_records": 1058,
+     "train_bytes": 814196,
+     "feedback_records": 817,
+     "eval_records": 3886,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.06138
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-equal/g5.dict",
+      "bytes": 8192,
+      "dict_id": 32773,
+      "sha256": "cbd1ab7301a9ab6d3205452dd2bbe76075a9f377bac91b94ec7daa0ab1cbdc90"
+     },
+     "eval": {
+      "n_records": 3886,
+      "raw_bytes": 3009707,
+      "compressed_bytes": 352099,
+      "frame_header_bytes": 34974,
+      "compressed_bytes_excl_header": 317125,
+      "ratio": 8.547899880431356,
+      "sections": {
+       "frame_header": 34974,
+       "block_headers": 11658,
+       "literals_section": 145693,
+       "sequences_section": 159774
+      },
+      "literal_bytes_regenerated": 249963
+     }
+    },
+    {
+     "group": "cart",
+     "n_members": 1,
+     "members": [
+      "cart"
+     ],
+     "members_sha256": "1c42ddc0285b9c25135be3bf345e6a041271b784b22a6f6cab6588dab93c5980",
+     "mining_bytes": 7056459,
+     "dict_size": 8192,
+     "train_records": 1697,
+     "train_bytes": 820610,
+     "feedback_records": 730,
+     "eval_records": 3552,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.075662
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-equal/g6.dict",
+      "bytes": 8192,
+      "dict_id": 32774,
+      "sha256": "9a5a69bb31525fcfd00d2b5bb44451f56113081a90887906cb0eab9e4261a3c2"
+     },
+     "eval": {
+      "n_records": 3552,
+      "raw_bytes": 1710781,
+      "compressed_bytes": 310047,
+      "frame_header_bytes": 31968,
+      "compressed_bytes_excl_header": 278079,
+      "ratio": 5.517811815627953,
+      "sections": {
+       "frame_header": 31968,
+       "block_headers": 10656,
+       "literals_section": 180366,
+       "sequences_section": 87057
+      },
+      "literal_bytes_regenerated": 306019
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 7,
+     "members": [
+      "currency",
+      "ad",
+      "shipping",
+      "checkout",
+      "payment",
+      "quote",
+      "email"
+     ],
+     "members_sha256": "3cbf8011c2089b1f9f95ec86b9eee545c4b5a7227553d0531113e0021dc13466",
+     "mining_bytes": 11627217,
+     "dict_size": 8192,
+     "train_records": 1630,
+     "train_bytes": 811685,
+     "feedback_records": 1144,
+     "eval_records": 5493,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.067647
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source8-equal/g7.dict",
+      "bytes": 8192,
+      "dict_id": 32775,
+      "sha256": "7238c76395d90525c6333dd544cf5914f916daefd6f3d1447ce33bcffc87490a"
+     },
+     "eval": {
+      "n_records": 5493,
+      "raw_bytes": 2479057,
+      "compressed_bytes": 433138,
+      "frame_header_bytes": 49319,
+      "compressed_bytes_excl_header": 383819,
+      "ratio": 5.723480738240468,
+      "sections": {
+       "frame_header": 49319,
+       "block_headers": 16479,
+       "literals_section": 220111,
+       "sequences_section": 147229
+      },
+      "literal_bytes_regenerated": 368109
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source16-total",
+   "training": "mining",
+   "grouping": "source:16",
+   "budget": "total",
+   "n_groups": 14,
+   "dict_bytes_total": 65536,
+   "compressed_bytes": 8473405,
+   "raw_bytes": 78563851,
+   "n_records": 84633,
+   "seconds": 1.1,
+   "groups": [
+    {
+     "group": "frontend-proxy",
+     "n_members": 1,
+     "members": [
+      "frontend-proxy"
+     ],
+     "members_sha256": "bbee76fb31a958f6b6914e05b487db72f2f47c3173c981fc1fbf9fa6c7cc9101",
+     "mining_bytes": 211755779,
+     "dict_size": 41759,
+     "train_records": 2937,
+     "train_bytes": 4185401,
+     "feedback_records": 8351,
+     "eval_records": 39019,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.255109
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-total/g0.dict",
+      "bytes": 41759,
+      "dict_id": 32771,
+      "sha256": "3339d88b075348fc34de852129e10b6441954d8860a0bd4a5efc4ac9fb1d66b6"
+     },
+     "eval": {
+      "n_records": 39019,
+      "raw_bytes": 55666873,
+      "compressed_bytes": 5041226,
+      "frame_header_bytes": 351171,
+      "compressed_bytes_excl_header": 4690055,
+      "ratio": 11.042328393926399,
+      "sections": {
+       "frame_header": 351171,
+       "block_headers": 117057,
+       "literals_section": 2703663,
+       "sequences_section": 1869335
+      },
+      "literal_bytes_regenerated": 4628320
+     }
+    },
+    {
+     "group": "product-catalog",
+     "n_members": 1,
+     "members": [
+      "product-catalog"
+     ],
+     "members_sha256": "ab9d6a000a5b70559eca4668faadf02604d7bec0b0460771be8cca69c98f69ab",
+     "mining_bytes": 21279262,
+     "dict_size": 4196,
+     "train_records": 954,
+     "train_bytes": 419812,
+     "feedback_records": 2699,
+     "eval_records": 12313,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.044351
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-total/g1.dict",
+      "bytes": 4196,
+      "dict_id": 32770,
+      "sha256": "555f3f9a5336cae1936c7468a9d92d2f892bea43fa9ffd8d849f9d6aeee2387d"
+     },
+     "eval": {
+      "n_records": 12313,
+      "raw_bytes": 5411446,
+      "compressed_bytes": 907239,
+      "frame_header_bytes": 110817,
+      "compressed_bytes_excl_header": 796422,
+      "ratio": 5.9647413746543085,
+      "sections": {
+       "frame_header": 110817,
+       "block_headers": 36939,
+       "literals_section": 506640,
+       "sequences_section": 252843
+      },
+      "literal_bytes_regenerated": 850556
+     }
+    },
+    {
+     "group": "frontend",
+     "n_members": 1,
+     "members": [
+      "frontend"
+     ],
+     "members_sha256": "1cf387c012cd2d02f1923e589f86df4a4802427057dbc90f47b87f04d29d54bc",
+     "mining_bytes": 17216274,
+     "dict_size": 3394,
+     "train_records": 655,
+     "train_bytes": 339900,
+     "feedback_records": 1843,
+     "eval_records": 8352,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.032829
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-total/g2.dict",
+      "bytes": 3394,
+      "dict_id": 32769,
+      "sha256": "897f945a2fc4dda4d4247619b5fad6b4e608a49d0aedeffa7ca39114100386a2"
+     },
+     "eval": {
+      "n_records": 8352,
+      "raw_bytes": 4330368,
+      "compressed_bytes": 559217,
+      "frame_header_bytes": 75168,
+      "compressed_bytes_excl_header": 484049,
+      "ratio": 7.743627250244538,
+      "sections": {
+       "frame_header": 75168,
+       "block_headers": 25056,
+       "literals_section": 306375,
+       "sequences_section": 152618
+      },
+      "literal_bytes_regenerated": 498340
+     }
+    },
+    {
+     "group": "load-generator",
+     "n_members": 1,
+     "members": [
+      "load-generator"
+     ],
+     "members_sha256": "cddceb54e86b35d8548973c8f02c5fccffe059db690ab4beefe95f9861df3a80",
+     "mining_bytes": 15253609,
+     "dict_size": 3007,
+     "train_records": 429,
+     "train_bytes": 301342,
+     "feedback_records": 1050,
+     "eval_records": 4948,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.04644
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-total/g3.dict",
+      "bytes": 3007,
+      "dict_id": 32768,
+      "sha256": "6d62436b92239ff2aa63fad84981dd99eeab035add422b3b4f1ed126977af8c7"
+     },
+     "eval": {
+      "n_records": 4948,
+      "raw_bytes": 3467333,
+      "compressed_bytes": 506696,
+      "frame_header_bytes": 44532,
+      "compressed_bytes_excl_header": 462164,
+      "ratio": 6.843024219650442,
+      "sections": {
+       "frame_header": 44532,
+       "block_headers": 14844,
+       "literals_section": 272959,
+       "sequences_section": 174361
+      },
+      "literal_bytes_regenerated": 426381
+     }
+    },
+    {
+     "group": "otelcol-contrib",
+     "n_members": 1,
+     "members": [
+      "otelcol-contrib"
+     ],
+     "members_sha256": "0cc452255ca420f4bedbb699961fc1abe22ffd9abc64b9a101a15afe03684a0c",
+     "mining_bytes": 11866983,
+     "dict_size": 2340,
+     "train_records": 664,
+     "train_bytes": 235782,
+     "feedback_records": 1490,
+     "eval_records": 7070,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.033622
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-total/g4.dict",
+      "bytes": 2340,
+      "dict_id": 32772,
+      "sha256": "5a35ce050178a6bde2f891c074acfc9910c151401825f415a536bd813514536c"
+     },
+     "eval": {
+      "n_records": 7070,
+      "raw_bytes": 2488286,
+      "compressed_bytes": 309829,
+      "frame_header_bytes": 63630,
+      "compressed_bytes_excl_header": 246199,
+      "ratio": 8.031159123258313,
+      "sections": {
+       "frame_header": 63630,
+       "block_headers": 21210,
+       "literals_section": 107731,
+       "sequences_section": 117258
+      },
+      "literal_bytes_regenerated": 171057
+     }
+    },
+    {
+     "group": "recommendation",
+     "n_members": 1,
+     "members": [
+      "recommendation"
+     ],
+     "members_sha256": "dbfe937585b4147cb6f305277685021c22cafe00bdc241fd870c500d3e87cb2b",
+     "mining_bytes": 11569600,
+     "dict_size": 2281,
+     "train_records": 295,
+     "train_bytes": 227537,
+     "feedback_records": 817,
+     "eval_records": 3886,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.030664
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-total/g5.dict",
+      "bytes": 2281,
+      "dict_id": 32773,
+      "sha256": "3f40e87afb487e7db32dd149807c1afd0a3e818192635edc3d3587b5553142b0"
+     },
+     "eval": {
+      "n_records": 3886,
+      "raw_bytes": 3009707,
+      "compressed_bytes": 348709,
+      "frame_header_bytes": 34974,
+      "compressed_bytes_excl_header": 313735,
+      "ratio": 8.630998913133874,
+      "sections": {
+       "frame_header": 34974,
+       "block_headers": 11658,
+       "literals_section": 152210,
+       "sequences_section": 149867
+      },
+      "literal_bytes_regenerated": 262240
+     }
+    },
+    {
+     "group": "cart",
+     "n_members": 1,
+     "members": [
+      "cart"
+     ],
+     "members_sha256": "1c42ddc0285b9c25135be3bf345e6a041271b784b22a6f6cab6588dab93c5980",
+     "mining_bytes": 7056459,
+     "dict_size": 1391,
+     "train_records": 289,
+     "train_bytes": 138306,
+     "feedback_records": 730,
+     "eval_records": 3552,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.019807
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-total/g6.dict",
+      "bytes": 1391,
+      "dict_id": 32774,
+      "sha256": "f9004f2f21a92970e2d74a2bf9a9c86f99d2555a2b88c70a0ab854305ce4ebc7"
+     },
+     "eval": {
+      "n_records": 3552,
+      "raw_bytes": 1710781,
+      "compressed_bytes": 310252,
+      "frame_header_bytes": 31968,
+      "compressed_bytes_excl_header": 278284,
+      "ratio": 5.514165903845906,
+      "sections": {
+       "frame_header": 31968,
+       "block_headers": 10656,
+       "literals_section": 189437,
+       "sequences_section": 78191
+      },
+      "literal_bytes_regenerated": 319182
+     }
+    },
+    {
+     "group": "currency",
+     "n_members": 1,
+     "members": [
+      "currency"
+     ],
+     "members_sha256": "466e5b9cd57fa444cceaa8e5b053ddd58d05cbbcf162a54d6ccd08492ef36dfd",
+     "mining_bytes": 3831280,
+     "dict_size": 1024,
+     "train_records": 263,
+     "train_bytes": 102371,
+     "feedback_records": 501,
+     "eval_records": 2466,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.017038
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-total/g7.dict",
+      "bytes": 1024,
+      "dict_id": 32775,
+      "sha256": "aa98eec6fe34a688f6d2bcc0578de818c8117741eae8d6c2a11e286ea81d9ca0"
+     },
+     "eval": {
+      "n_records": 2466,
+      "raw_bytes": 957852,
+      "compressed_bytes": 157940,
+      "frame_header_bytes": 22194,
+      "compressed_bytes_excl_header": 135746,
+      "ratio": 6.0646574648600735,
+      "sections": {
+       "frame_header": 22194,
+       "block_headers": 7398,
+       "literals_section": 90131,
+       "sequences_section": 38217
+      },
+      "literal_bytes_regenerated": 153341
+     }
+    },
+    {
+     "group": "ad",
+     "n_members": 1,
+     "members": [
+      "ad"
+     ],
+     "members_sha256": "70ba33708cbfb103f1a8e34afef333ba7dc021022b2d9aaa583aabb8058d8d67",
+     "mining_bytes": 3313566,
+     "dict_size": 1024,
+     "train_records": 107,
+     "train_bytes": 108641,
+     "feedback_records": 165,
+     "eval_records": 798,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32776,
+       "train_seconds": 0.012746
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-total/g8.dict",
+      "bytes": 1024,
+      "dict_id": 32776,
+      "sha256": "bd81fdda460bdfb40344e94380e331605432857a220c97c21803a8ad79f667f1"
+     },
+     "eval": {
+      "n_records": 798,
+      "raw_bytes": 513809,
+      "compressed_bytes": 143543,
+      "frame_header_bytes": 7182,
+      "compressed_bytes_excl_header": 136361,
+      "ratio": 3.5794779264749934,
+      "sections": {
+       "frame_header": 7182,
+       "block_headers": 2394,
+       "literals_section": 74271,
+       "sequences_section": 59696
+      },
+      "literal_bytes_regenerated": 101153
+     }
+    },
+    {
+     "group": "shipping",
+     "n_members": 1,
+     "members": [
+      "shipping"
+     ],
+     "members_sha256": "740062676a3134f36f0f0fc90152e91a417d0d363bf2441ebd6a5103f562dacf",
+     "mining_bytes": 1664057,
+     "dict_size": 1024,
+     "train_records": 250,
+     "train_bytes": 102529,
+     "feedback_records": 212,
+     "eval_records": 979,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32777,
+       "train_seconds": 0.01541
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-total/g9.dict",
+      "bytes": 1024,
+      "dict_id": 32777,
+      "sha256": "37617ea3c40b603932e73a862418fbf52849f4d6eb06be803e79e948c1b04f79"
+     },
+     "eval": {
+      "n_records": 979,
+      "raw_bytes": 400906,
+      "compressed_bytes": 68621,
+      "frame_header_bytes": 8811,
+      "compressed_bytes_excl_header": 59810,
+      "ratio": 5.842322321155332,
+      "sections": {
+       "frame_header": 8811,
+       "block_headers": 2937,
+       "literals_section": 40168,
+       "sequences_section": 16705
+      },
+      "literal_bytes_regenerated": 67501
+     }
+    },
+    {
+     "group": "checkout",
+     "n_members": 1,
+     "members": [
+      "checkout"
+     ],
+     "members_sha256": "c7761e58969f7edd498186641b2021e8477e1bcd230de4cf3435242da4a40d14",
+     "mining_bytes": 998740,
+     "dict_size": 1024,
+     "train_records": 239,
+     "train_bytes": 103438,
+     "feedback_records": 102,
+     "eval_records": 472,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32778,
+       "train_seconds": 0.014046
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-total/g10.dict",
+      "bytes": 1024,
+      "dict_id": 32778,
+      "sha256": "ba05ee3ad7bbc332bb9ee326aab505d1e2265542ffd0e047b3ad0b208e41e0b2"
+     },
+     "eval": {
+      "n_records": 472,
+      "raw_bytes": 202325,
+      "compressed_bytes": 46454,
+      "frame_header_bytes": 4130,
+      "compressed_bytes_excl_header": 42324,
+      "ratio": 4.355383820553666,
+      "sections": {
+       "frame_header": 4130,
+       "block_headers": 1416,
+       "literals_section": 27454,
+       "sequences_section": 13454
+      },
+      "literal_bytes_regenerated": 43768
+     }
+    },
+    {
+     "group": "payment",
+     "n_members": 1,
+     "members": [
+      "payment"
+     ],
+     "members_sha256": "040ffd5925d40e11c67b7238a7fc9957850b8b9a46e9729fab88c24d6a98aff2",
+     "mining_bytes": 800272,
+     "dict_size": 1024,
+     "train_records": 150,
+     "train_bytes": 101904,
+     "feedback_records": 55,
+     "eval_records": 236,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32779,
+       "train_seconds": 0.012642
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-total/g11.dict",
+      "bytes": 1024,
+      "dict_id": 32779,
+      "sha256": "3a8f035fb9ed25548f2d8de1697b4c77320f5af5565aeee5dbf659eac6d17d77"
+     },
+     "eval": {
+      "n_records": 236,
+      "raw_bytes": 162213,
+      "compressed_bytes": 34528,
+      "frame_header_bytes": 2124,
+      "compressed_bytes_excl_header": 32404,
+      "ratio": 4.6980132066728455,
+      "sections": {
+       "frame_header": 2124,
+       "block_headers": 708,
+       "literals_section": 23250,
+       "sequences_section": 8446
+      },
+      "literal_bytes_regenerated": 31395
+     }
+    },
+    {
+     "group": "quote",
+     "n_members": 1,
+     "members": [
+      "quote"
+     ],
+     "members_sha256": "6327245c3a45d3d9ea72b70fbb671926e7b80f63d311bfd73dde876d5df02b26",
+     "mining_bytes": 776608,
+     "dict_size": 1024,
+     "train_records": 226,
+     "train_bytes": 102748,
+     "feedback_records": 81,
+     "eval_records": 424,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32780,
+       "train_seconds": 0.019118
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-total/g12.dict",
+      "bytes": 1024,
+      "dict_id": 32780,
+      "sha256": "9b4c90960f38e706bb6179c0d8d16328aaa2033e2778df31e80b2e240807aeec"
+     },
+     "eval": {
+      "n_records": 424,
+      "raw_bytes": 192746,
+      "compressed_bytes": 29993,
+      "frame_header_bytes": 3816,
+      "compressed_bytes_excl_header": 26177,
+      "ratio": 6.426366152102157,
+      "sections": {
+       "frame_header": 3816,
+       "block_headers": 1272,
+       "literals_section": 16996,
+       "sequences_section": 7909
+      },
+      "literal_bytes_regenerated": 28751
+     }
+    },
+    {
+     "group": "email",
+     "n_members": 1,
+     "members": [
+      "email"
+     ],
+     "members_sha256": "82244417f956ac7c599f191593f7e441a4fafa20a4158fd52e154f1dc4c8ed92",
+     "mining_bytes": 242694,
+     "dict_size": 1024,
+     "train_records": 246,
+     "train_bytes": 102582,
+     "feedback_records": 28,
+     "eval_records": 118,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32781,
+       "train_seconds": 0.013884
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-total/g13.dict",
+      "bytes": 1024,
+      "dict_id": 32781,
+      "sha256": "cad9f32218ef0043cd76b790a018915fb8fdd5242395027f99d74f32eba9dea2"
+     },
+     "eval": {
+      "n_records": 118,
+      "raw_bytes": 49206,
+      "compressed_bytes": 9158,
+      "frame_header_bytes": 1062,
+      "compressed_bytes_excl_header": 8096,
+      "ratio": 5.373007206813715,
+      "sections": {
+       "frame_header": 1062,
+       "block_headers": 354,
+       "literals_section": 5396,
+       "sequences_section": 2346
+      },
+      "literal_bytes_regenerated": 9277
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source16-equal",
+   "training": "mining",
+   "grouping": "source:16",
+   "budget": "equal",
+   "n_groups": 14,
+   "dict_bytes_total": 65536,
+   "compressed_bytes": 9001278,
+   "raw_bytes": 78563851,
+   "n_records": 84633,
+   "seconds": 1.2,
+   "groups": [
+    {
+     "group": "frontend-proxy",
+     "n_members": 1,
+     "members": [
+      "frontend-proxy"
+     ],
+     "members_sha256": "bbee76fb31a958f6b6914e05b487db72f2f47c3173c981fc1fbf9fa6c7cc9101",
+     "mining_bytes": 211755779,
+     "dict_size": 4683,
+     "train_records": 330,
+     "train_bytes": 469517,
+     "feedback_records": 8351,
+     "eval_records": 39019,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.055163
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-equal/g0.dict",
+      "bytes": 4683,
+      "dict_id": 32771,
+      "sha256": "04fa35b44e73340d9f7ed6822a805f43766a37bcdaa7ae7c97501cf8ac3df787"
+     },
+     "eval": {
+      "n_records": 39019,
+      "raw_bytes": 55666873,
+      "compressed_bytes": 5666009,
+      "frame_header_bytes": 351171,
+      "compressed_bytes_excl_header": 5314838,
+      "ratio": 9.824706067357111,
+      "sections": {
+       "frame_header": 351171,
+       "block_headers": 117057,
+       "literals_section": 3393651,
+       "sequences_section": 1804130
+      },
+      "literal_bytes_regenerated": 5426220
+     }
+    },
+    {
+     "group": "product-catalog",
+     "n_members": 1,
+     "members": [
+      "product-catalog"
+     ],
+     "members_sha256": "ab9d6a000a5b70559eca4668faadf02604d7bec0b0460771be8cca69c98f69ab",
+     "mining_bytes": 21279262,
+     "dict_size": 4681,
+     "train_records": 1064,
+     "train_bytes": 467366,
+     "feedback_records": 2699,
+     "eval_records": 12313,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.047431
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-equal/g1.dict",
+      "bytes": 4681,
+      "dict_id": 32768,
+      "sha256": "da05a89c918d50e57742e7bc45fb1d69d0bd3c5a93eea9fb3ddba092a67c25c9"
+     },
+     "eval": {
+      "n_records": 12313,
+      "raw_bytes": 5411446,
+      "compressed_bytes": 931891,
+      "frame_header_bytes": 110817,
+      "compressed_bytes_excl_header": 821074,
+      "ratio": 5.806951671386461,
+      "sections": {
+       "frame_header": 110817,
+       "block_headers": 36939,
+       "literals_section": 517991,
+       "sequences_section": 266144
+      },
+      "literal_bytes_regenerated": 858490
+     }
+    },
+    {
+     "group": "frontend",
+     "n_members": 1,
+     "members": [
+      "frontend"
+     ],
+     "members_sha256": "1cf387c012cd2d02f1923e589f86df4a4802427057dbc90f47b87f04d29d54bc",
+     "mining_bytes": 17216274,
+     "dict_size": 4681,
+     "train_records": 904,
+     "train_bytes": 468983,
+     "feedback_records": 1843,
+     "eval_records": 8352,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.042256
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-equal/g2.dict",
+      "bytes": 4681,
+      "dict_id": 32770,
+      "sha256": "95ae7423c705c20391fddcf1f6e86332e60532072dce040b6db986fdc5b042e0"
+     },
+     "eval": {
+      "n_records": 8352,
+      "raw_bytes": 4330368,
+      "compressed_bytes": 578214,
+      "frame_header_bytes": 75168,
+      "compressed_bytes_excl_header": 503046,
+      "ratio": 7.489213336238832,
+      "sections": {
+       "frame_header": 75168,
+       "block_headers": 25056,
+       "literals_section": 299331,
+       "sequences_section": 178659
+      },
+      "literal_bytes_regenerated": 490908
+     }
+    },
+    {
+     "group": "load-generator",
+     "n_members": 1,
+     "members": [
+      "load-generator"
+     ],
+     "members_sha256": "cddceb54e86b35d8548973c8f02c5fccffe059db690ab4beefe95f9861df3a80",
+     "mining_bytes": 15253609,
+     "dict_size": 4681,
+     "train_records": 668,
+     "train_bytes": 469171,
+     "feedback_records": 1050,
+     "eval_records": 4948,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.057097
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-equal/g3.dict",
+      "bytes": 4681,
+      "dict_id": 32769,
+      "sha256": "5346c447593f27192dbd4978f3700302e9691b05100a8af196d7e58320d84f62"
+     },
+     "eval": {
+      "n_records": 4948,
+      "raw_bytes": 3467333,
+      "compressed_bytes": 466404,
+      "frame_header_bytes": 44532,
+      "compressed_bytes_excl_header": 421872,
+      "ratio": 7.434183669093747,
+      "sections": {
+       "frame_header": 44532,
+       "block_headers": 14844,
+       "literals_section": 234265,
+       "sequences_section": 172763
+      },
+      "literal_bytes_regenerated": 375951
+     }
+    },
+    {
+     "group": "otelcol-contrib",
+     "n_members": 1,
+     "members": [
+      "otelcol-contrib"
+     ],
+     "members_sha256": "0cc452255ca420f4bedbb699961fc1abe22ffd9abc64b9a101a15afe03684a0c",
+     "mining_bytes": 11866983,
+     "dict_size": 4681,
+     "train_records": 1328,
+     "train_bytes": 470913,
+     "feedback_records": 1490,
+     "eval_records": 7070,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.034598
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-equal/g4.dict",
+      "bytes": 4681,
+      "dict_id": 32772,
+      "sha256": "0de8881d377e50ba6748e4c8deceeb9d5d40aebaf115a620a6e1ed75b6021200"
+     },
+     "eval": {
+      "n_records": 7070,
+      "raw_bytes": 2488286,
+      "compressed_bytes": 320080,
+      "frame_header_bytes": 63630,
+      "compressed_bytes_excl_header": 256450,
+      "ratio": 7.773950262434392,
+      "sections": {
+       "frame_header": 63630,
+       "block_headers": 21210,
+       "literals_section": 103375,
+       "sequences_section": 131865
+      },
+      "literal_bytes_regenerated": 161324
+     }
+    },
+    {
+     "group": "recommendation",
+     "n_members": 1,
+     "members": [
+      "recommendation"
+     ],
+     "members_sha256": "dbfe937585b4147cb6f305277685021c22cafe00bdc241fd870c500d3e87cb2b",
+     "mining_bytes": 11569600,
+     "dict_size": 4681,
+     "train_records": 605,
+     "train_bytes": 467423,
+     "feedback_records": 817,
+     "eval_records": 3886,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.038037
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-equal/g5.dict",
+      "bytes": 4681,
+      "dict_id": 32773,
+      "sha256": "4b95088bffab94654628c79c51ab6d32fc2504d4ff7822b137c0df746d2c1cbb"
+     },
+     "eval": {
+      "n_records": 3886,
+      "raw_bytes": 3009707,
+      "compressed_bytes": 349560,
+      "frame_header_bytes": 34974,
+      "compressed_bytes_excl_header": 314586,
+      "ratio": 8.60998684059961,
+      "sections": {
+       "frame_header": 34974,
+       "block_headers": 11658,
+       "literals_section": 150330,
+       "sequences_section": 152598
+      },
+      "literal_bytes_regenerated": 258948
+     }
+    },
+    {
+     "group": "cart",
+     "n_members": 1,
+     "members": [
+      "cart"
+     ],
+     "members_sha256": "1c42ddc0285b9c25135be3bf345e6a041271b784b22a6f6cab6588dab93c5980",
+     "mining_bytes": 7056459,
+     "dict_size": 4681,
+     "train_records": 970,
+     "train_bytes": 467121,
+     "feedback_records": 730,
+     "eval_records": 3552,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.04806
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-equal/g6.dict",
+      "bytes": 4681,
+      "dict_id": 32774,
+      "sha256": "cbc57c4aafad3b6e9798ebb5b84a712148151ca8db222e2b1f01d453c4ab9673"
+     },
+     "eval": {
+      "n_records": 3552,
+      "raw_bytes": 1710781,
+      "compressed_bytes": 304935,
+      "frame_header_bytes": 31968,
+      "compressed_bytes_excl_header": 272967,
+      "ratio": 5.610313673405808,
+      "sections": {
+       "frame_header": 31968,
+       "block_headers": 10656,
+       "literals_section": 184693,
+       "sequences_section": 77618
+      },
+      "literal_bytes_regenerated": 314810
+     }
+    },
+    {
+     "group": "currency",
+     "n_members": 1,
+     "members": [
+      "currency"
+     ],
+     "members_sha256": "466e5b9cd57fa444cceaa8e5b053ddd58d05cbbcf162a54d6ccd08492ef36dfd",
+     "mining_bytes": 3831280,
+     "dict_size": 4681,
+     "train_records": 1202,
+     "train_bytes": 467579,
+     "feedback_records": 501,
+     "eval_records": 2466,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.039046
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-equal/g7.dict",
+      "bytes": 4681,
+      "dict_id": 32775,
+      "sha256": "6e79826c9fb5ee054fcda53653aff76b653412bcc272c61b2a9af9d894e0e313"
+     },
+     "eval": {
+      "n_records": 2466,
+      "raw_bytes": 957852,
+      "compressed_bytes": 161340,
+      "frame_header_bytes": 22194,
+      "compressed_bytes_excl_header": 139146,
+      "ratio": 5.936853849014503,
+      "sections": {
+       "frame_header": 22194,
+       "block_headers": 7398,
+       "literals_section": 87579,
+       "sequences_section": 44169
+      },
+      "literal_bytes_regenerated": 150268
+     }
+    },
+    {
+     "group": "ad",
+     "n_members": 1,
+     "members": [
+      "ad"
+     ],
+     "members_sha256": "70ba33708cbfb103f1a8e34afef333ba7dc021022b2d9aaa583aabb8058d8d67",
+     "mining_bytes": 3313566,
+     "dict_size": 4681,
+     "train_records": 487,
+     "train_bytes": 496274,
+     "feedback_records": 165,
+     "eval_records": 798,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32776,
+       "train_seconds": 0.035246
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-equal/g8.dict",
+      "bytes": 4681,
+      "dict_id": 32776,
+      "sha256": "31b3da768658ff4f6256c4620689800dc6f960df3bc5bf31e528d8d7ca492dc9"
+     },
+     "eval": {
+      "n_records": 798,
+      "raw_bytes": 513809,
+      "compressed_bytes": 57315,
+      "frame_header_bytes": 7182,
+      "compressed_bytes_excl_header": 50133,
+      "ratio": 8.964651487394224,
+      "sections": {
+       "frame_header": 7182,
+       "block_headers": 2394,
+       "literals_section": 30252,
+       "sequences_section": 17487
+      },
+      "literal_bytes_regenerated": 50511
+     }
+    },
+    {
+     "group": "shipping",
+     "n_members": 1,
+     "members": [
+      "shipping"
+     ],
+     "members_sha256": "740062676a3134f36f0f0fc90152e91a417d0d363bf2441ebd6a5103f562dacf",
+     "mining_bytes": 1664057,
+     "dict_size": 4681,
+     "train_records": 1143,
+     "train_bytes": 468541,
+     "feedback_records": 212,
+     "eval_records": 979,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32777,
+       "train_seconds": 0.044631
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-equal/g9.dict",
+      "bytes": 4681,
+      "dict_id": 32777,
+      "sha256": "9a11e3d4faad9a0ac12001503469afeed79d9fd04027e9e8e757b240267505cd"
+     },
+     "eval": {
+      "n_records": 979,
+      "raw_bytes": 400906,
+      "compressed_bytes": 67052,
+      "frame_header_bytes": 8811,
+      "compressed_bytes_excl_header": 58241,
+      "ratio": 5.979031199665931,
+      "sections": {
+       "frame_header": 8811,
+       "block_headers": 2937,
+       "literals_section": 37327,
+       "sequences_section": 17977
+      },
+      "literal_bytes_regenerated": 63918
+     }
+    },
+    {
+     "group": "checkout",
+     "n_members": 1,
+     "members": [
+      "checkout"
+     ],
+     "members_sha256": "c7761e58969f7edd498186641b2021e8477e1bcd230de4cf3435242da4a40d14",
+     "mining_bytes": 998740,
+     "dict_size": 4681,
+     "train_records": 1093,
+     "train_bytes": 468153,
+     "feedback_records": 102,
+     "eval_records": 472,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32778,
+       "train_seconds": 0.06378
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-equal/g10.dict",
+      "bytes": 4681,
+      "dict_id": 32778,
+      "sha256": "ad0c53f728793c33bedd568faf7717576df66612b5855b08764e48a67ee8e76d"
+     },
+     "eval": {
+      "n_records": 472,
+      "raw_bytes": 202325,
+      "compressed_bytes": 39305,
+      "frame_header_bytes": 4130,
+      "compressed_bytes_excl_header": 35175,
+      "ratio": 5.1475639231649915,
+      "sections": {
+       "frame_header": 4130,
+       "block_headers": 1416,
+       "literals_section": 22663,
+       "sequences_section": 11096
+      },
+      "literal_bytes_regenerated": 38684
+     }
+    },
+    {
+     "group": "payment",
+     "n_members": 1,
+     "members": [
+      "payment"
+     ],
+     "members_sha256": "040ffd5925d40e11c67b7238a7fc9957850b8b9a46e9729fab88c24d6a98aff2",
+     "mining_bytes": 800272,
+     "dict_size": 4681,
+     "train_records": 682,
+     "train_bytes": 466285,
+     "feedback_records": 55,
+     "eval_records": 236,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32779,
+       "train_seconds": 0.038808
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-equal/g11.dict",
+      "bytes": 4681,
+      "dict_id": 32779,
+      "sha256": "4593698aa2c52a8ec5c6dbb2a46045118e886b74dc45f36285d08868265de3cf"
+     },
+     "eval": {
+      "n_records": 236,
+      "raw_bytes": 162213,
+      "compressed_bytes": 19749,
+      "frame_header_bytes": 2124,
+      "compressed_bytes_excl_header": 17625,
+      "ratio": 8.21373234087802,
+      "sections": {
+       "frame_header": 2124,
+       "block_headers": 708,
+       "literals_section": 11142,
+       "sequences_section": 5775
+      },
+      "literal_bytes_regenerated": 18709
+     }
+    },
+    {
+     "group": "quote",
+     "n_members": 1,
+     "members": [
+      "quote"
+     ],
+     "members_sha256": "6327245c3a45d3d9ea72b70fbb671926e7b80f63d311bfd73dde876d5df02b26",
+     "mining_bytes": 776608,
+     "dict_size": 4681,
+     "train_records": 1030,
+     "train_bytes": 468326,
+     "feedback_records": 81,
+     "eval_records": 424,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32781,
+       "train_seconds": 0.043904
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-equal/g12.dict",
+      "bytes": 4681,
+      "dict_id": 32781,
+      "sha256": "7d3a98cbe9ea744a5929852434ccc95a898e067239f99f2e90eded60c9c52175"
+     },
+     "eval": {
+      "n_records": 424,
+      "raw_bytes": 192746,
+      "compressed_bytes": 30177,
+      "frame_header_bytes": 3816,
+      "compressed_bytes_excl_header": 26361,
+      "ratio": 6.387182291148888,
+      "sections": {
+       "frame_header": 3816,
+       "block_headers": 1272,
+       "literals_section": 16416,
+       "sequences_section": 8673
+      },
+      "literal_bytes_regenerated": 27638
+     }
+    },
+    {
+     "group": "email",
+     "n_members": 1,
+     "members": [
+      "email"
+     ],
+     "members_sha256": "82244417f956ac7c599f191593f7e441a4fafa20a4158fd52e154f1dc4c8ed92",
+     "mining_bytes": 242694,
+     "dict_size": 4681,
+     "train_records": 582,
+     "train_bytes": 242694,
+     "feedback_records": 28,
+     "eval_records": 118,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32780,
+       "train_seconds": 0.032451
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source16-equal/g13.dict",
+      "bytes": 4681,
+      "dict_id": 32780,
+      "sha256": "f6fe81de55511f2081d83f44bdf0207712dfcd8b74ede2ea2d01674990b569af"
+     },
+     "eval": {
+      "n_records": 118,
+      "raw_bytes": 49206,
+      "compressed_bytes": 9247,
+      "frame_header_bytes": 1062,
+      "compressed_bytes_excl_header": 8185,
+      "ratio": 5.321293392451606,
+      "sections": {
+       "frame_header": 1062,
+       "block_headers": 354,
+       "literals_section": 5196,
+       "sequences_section": 2635
+      },
+      "literal_bytes_regenerated": 8942
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source-total",
+   "training": "mining",
+   "grouping": "source",
+   "budget": "total",
+   "n_groups": 14,
+   "dict_bytes_total": 65536,
+   "compressed_bytes": 8473405,
+   "raw_bytes": 78563851,
+   "n_records": 84633,
+   "seconds": 1.2,
+   "groups": [
+    {
+     "group": "frontend-proxy",
+     "n_members": 1,
+     "members": [
+      "frontend-proxy"
+     ],
+     "members_sha256": "bbee76fb31a958f6b6914e05b487db72f2f47c3173c981fc1fbf9fa6c7cc9101",
+     "mining_bytes": 211755779,
+     "dict_size": 41759,
+     "train_records": 2937,
+     "train_bytes": 4185401,
+     "feedback_records": 8351,
+     "eval_records": 39019,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.273148
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-total/g0.dict",
+      "bytes": 41759,
+      "dict_id": 32771,
+      "sha256": "3339d88b075348fc34de852129e10b6441954d8860a0bd4a5efc4ac9fb1d66b6"
+     },
+     "eval": {
+      "n_records": 39019,
+      "raw_bytes": 55666873,
+      "compressed_bytes": 5041226,
+      "frame_header_bytes": 351171,
+      "compressed_bytes_excl_header": 4690055,
+      "ratio": 11.042328393926399,
+      "sections": {
+       "frame_header": 351171,
+       "block_headers": 117057,
+       "literals_section": 2703663,
+       "sequences_section": 1869335
+      },
+      "literal_bytes_regenerated": 4628320
+     }
+    },
+    {
+     "group": "product-catalog",
+     "n_members": 1,
+     "members": [
+      "product-catalog"
+     ],
+     "members_sha256": "ab9d6a000a5b70559eca4668faadf02604d7bec0b0460771be8cca69c98f69ab",
+     "mining_bytes": 21279262,
+     "dict_size": 4196,
+     "train_records": 954,
+     "train_bytes": 419812,
+     "feedback_records": 2699,
+     "eval_records": 12313,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.061166
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-total/g1.dict",
+      "bytes": 4196,
+      "dict_id": 32770,
+      "sha256": "555f3f9a5336cae1936c7468a9d92d2f892bea43fa9ffd8d849f9d6aeee2387d"
+     },
+     "eval": {
+      "n_records": 12313,
+      "raw_bytes": 5411446,
+      "compressed_bytes": 907239,
+      "frame_header_bytes": 110817,
+      "compressed_bytes_excl_header": 796422,
+      "ratio": 5.9647413746543085,
+      "sections": {
+       "frame_header": 110817,
+       "block_headers": 36939,
+       "literals_section": 506640,
+       "sequences_section": 252843
+      },
+      "literal_bytes_regenerated": 850556
+     }
+    },
+    {
+     "group": "frontend",
+     "n_members": 1,
+     "members": [
+      "frontend"
+     ],
+     "members_sha256": "1cf387c012cd2d02f1923e589f86df4a4802427057dbc90f47b87f04d29d54bc",
+     "mining_bytes": 17216274,
+     "dict_size": 3394,
+     "train_records": 655,
+     "train_bytes": 339900,
+     "feedback_records": 1843,
+     "eval_records": 8352,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.028875
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-total/g2.dict",
+      "bytes": 3394,
+      "dict_id": 32769,
+      "sha256": "897f945a2fc4dda4d4247619b5fad6b4e608a49d0aedeffa7ca39114100386a2"
+     },
+     "eval": {
+      "n_records": 8352,
+      "raw_bytes": 4330368,
+      "compressed_bytes": 559217,
+      "frame_header_bytes": 75168,
+      "compressed_bytes_excl_header": 484049,
+      "ratio": 7.743627250244538,
+      "sections": {
+       "frame_header": 75168,
+       "block_headers": 25056,
+       "literals_section": 306375,
+       "sequences_section": 152618
+      },
+      "literal_bytes_regenerated": 498340
+     }
+    },
+    {
+     "group": "load-generator",
+     "n_members": 1,
+     "members": [
+      "load-generator"
+     ],
+     "members_sha256": "cddceb54e86b35d8548973c8f02c5fccffe059db690ab4beefe95f9861df3a80",
+     "mining_bytes": 15253609,
+     "dict_size": 3007,
+     "train_records": 429,
+     "train_bytes": 301342,
+     "feedback_records": 1050,
+     "eval_records": 4948,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.050456
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-total/g3.dict",
+      "bytes": 3007,
+      "dict_id": 32768,
+      "sha256": "6d62436b92239ff2aa63fad84981dd99eeab035add422b3b4f1ed126977af8c7"
+     },
+     "eval": {
+      "n_records": 4948,
+      "raw_bytes": 3467333,
+      "compressed_bytes": 506696,
+      "frame_header_bytes": 44532,
+      "compressed_bytes_excl_header": 462164,
+      "ratio": 6.843024219650442,
+      "sections": {
+       "frame_header": 44532,
+       "block_headers": 14844,
+       "literals_section": 272959,
+       "sequences_section": 174361
+      },
+      "literal_bytes_regenerated": 426381
+     }
+    },
+    {
+     "group": "otelcol-contrib",
+     "n_members": 1,
+     "members": [
+      "otelcol-contrib"
+     ],
+     "members_sha256": "0cc452255ca420f4bedbb699961fc1abe22ffd9abc64b9a101a15afe03684a0c",
+     "mining_bytes": 11866983,
+     "dict_size": 2340,
+     "train_records": 664,
+     "train_bytes": 235782,
+     "feedback_records": 1490,
+     "eval_records": 7070,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.025432
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-total/g4.dict",
+      "bytes": 2340,
+      "dict_id": 32772,
+      "sha256": "5a35ce050178a6bde2f891c074acfc9910c151401825f415a536bd813514536c"
+     },
+     "eval": {
+      "n_records": 7070,
+      "raw_bytes": 2488286,
+      "compressed_bytes": 309829,
+      "frame_header_bytes": 63630,
+      "compressed_bytes_excl_header": 246199,
+      "ratio": 8.031159123258313,
+      "sections": {
+       "frame_header": 63630,
+       "block_headers": 21210,
+       "literals_section": 107731,
+       "sequences_section": 117258
+      },
+      "literal_bytes_regenerated": 171057
+     }
+    },
+    {
+     "group": "recommendation",
+     "n_members": 1,
+     "members": [
+      "recommendation"
+     ],
+     "members_sha256": "dbfe937585b4147cb6f305277685021c22cafe00bdc241fd870c500d3e87cb2b",
+     "mining_bytes": 11569600,
+     "dict_size": 2281,
+     "train_records": 295,
+     "train_bytes": 227537,
+     "feedback_records": 817,
+     "eval_records": 3886,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.036181
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-total/g5.dict",
+      "bytes": 2281,
+      "dict_id": 32773,
+      "sha256": "3f40e87afb487e7db32dd149807c1afd0a3e818192635edc3d3587b5553142b0"
+     },
+     "eval": {
+      "n_records": 3886,
+      "raw_bytes": 3009707,
+      "compressed_bytes": 348709,
+      "frame_header_bytes": 34974,
+      "compressed_bytes_excl_header": 313735,
+      "ratio": 8.630998913133874,
+      "sections": {
+       "frame_header": 34974,
+       "block_headers": 11658,
+       "literals_section": 152210,
+       "sequences_section": 149867
+      },
+      "literal_bytes_regenerated": 262240
+     }
+    },
+    {
+     "group": "cart",
+     "n_members": 1,
+     "members": [
+      "cart"
+     ],
+     "members_sha256": "1c42ddc0285b9c25135be3bf345e6a041271b784b22a6f6cab6588dab93c5980",
+     "mining_bytes": 7056459,
+     "dict_size": 1391,
+     "train_records": 289,
+     "train_bytes": 138306,
+     "feedback_records": 730,
+     "eval_records": 3552,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.022745
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-total/g6.dict",
+      "bytes": 1391,
+      "dict_id": 32774,
+      "sha256": "f9004f2f21a92970e2d74a2bf9a9c86f99d2555a2b88c70a0ab854305ce4ebc7"
+     },
+     "eval": {
+      "n_records": 3552,
+      "raw_bytes": 1710781,
+      "compressed_bytes": 310252,
+      "frame_header_bytes": 31968,
+      "compressed_bytes_excl_header": 278284,
+      "ratio": 5.514165903845906,
+      "sections": {
+       "frame_header": 31968,
+       "block_headers": 10656,
+       "literals_section": 189437,
+       "sequences_section": 78191
+      },
+      "literal_bytes_regenerated": 319182
+     }
+    },
+    {
+     "group": "currency",
+     "n_members": 1,
+     "members": [
+      "currency"
+     ],
+     "members_sha256": "466e5b9cd57fa444cceaa8e5b053ddd58d05cbbcf162a54d6ccd08492ef36dfd",
+     "mining_bytes": 3831280,
+     "dict_size": 1024,
+     "train_records": 263,
+     "train_bytes": 102371,
+     "feedback_records": 501,
+     "eval_records": 2466,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.012731
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-total/g7.dict",
+      "bytes": 1024,
+      "dict_id": 32775,
+      "sha256": "aa98eec6fe34a688f6d2bcc0578de818c8117741eae8d6c2a11e286ea81d9ca0"
+     },
+     "eval": {
+      "n_records": 2466,
+      "raw_bytes": 957852,
+      "compressed_bytes": 157940,
+      "frame_header_bytes": 22194,
+      "compressed_bytes_excl_header": 135746,
+      "ratio": 6.0646574648600735,
+      "sections": {
+       "frame_header": 22194,
+       "block_headers": 7398,
+       "literals_section": 90131,
+       "sequences_section": 38217
+      },
+      "literal_bytes_regenerated": 153341
+     }
+    },
+    {
+     "group": "ad",
+     "n_members": 1,
+     "members": [
+      "ad"
+     ],
+     "members_sha256": "70ba33708cbfb103f1a8e34afef333ba7dc021022b2d9aaa583aabb8058d8d67",
+     "mining_bytes": 3313566,
+     "dict_size": 1024,
+     "train_records": 107,
+     "train_bytes": 108641,
+     "feedback_records": 165,
+     "eval_records": 798,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32776,
+       "train_seconds": 0.013308
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-total/g8.dict",
+      "bytes": 1024,
+      "dict_id": 32776,
+      "sha256": "bd81fdda460bdfb40344e94380e331605432857a220c97c21803a8ad79f667f1"
+     },
+     "eval": {
+      "n_records": 798,
+      "raw_bytes": 513809,
+      "compressed_bytes": 143543,
+      "frame_header_bytes": 7182,
+      "compressed_bytes_excl_header": 136361,
+      "ratio": 3.5794779264749934,
+      "sections": {
+       "frame_header": 7182,
+       "block_headers": 2394,
+       "literals_section": 74271,
+       "sequences_section": 59696
+      },
+      "literal_bytes_regenerated": 101153
+     }
+    },
+    {
+     "group": "shipping",
+     "n_members": 1,
+     "members": [
+      "shipping"
+     ],
+     "members_sha256": "740062676a3134f36f0f0fc90152e91a417d0d363bf2441ebd6a5103f562dacf",
+     "mining_bytes": 1664057,
+     "dict_size": 1024,
+     "train_records": 250,
+     "train_bytes": 102529,
+     "feedback_records": 212,
+     "eval_records": 979,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32777,
+       "train_seconds": 0.016732
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-total/g9.dict",
+      "bytes": 1024,
+      "dict_id": 32777,
+      "sha256": "37617ea3c40b603932e73a862418fbf52849f4d6eb06be803e79e948c1b04f79"
+     },
+     "eval": {
+      "n_records": 979,
+      "raw_bytes": 400906,
+      "compressed_bytes": 68621,
+      "frame_header_bytes": 8811,
+      "compressed_bytes_excl_header": 59810,
+      "ratio": 5.842322321155332,
+      "sections": {
+       "frame_header": 8811,
+       "block_headers": 2937,
+       "literals_section": 40168,
+       "sequences_section": 16705
+      },
+      "literal_bytes_regenerated": 67501
+     }
+    },
+    {
+     "group": "checkout",
+     "n_members": 1,
+     "members": [
+      "checkout"
+     ],
+     "members_sha256": "c7761e58969f7edd498186641b2021e8477e1bcd230de4cf3435242da4a40d14",
+     "mining_bytes": 998740,
+     "dict_size": 1024,
+     "train_records": 239,
+     "train_bytes": 103438,
+     "feedback_records": 102,
+     "eval_records": 472,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32778,
+       "train_seconds": 0.014672
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-total/g10.dict",
+      "bytes": 1024,
+      "dict_id": 32778,
+      "sha256": "ba05ee3ad7bbc332bb9ee326aab505d1e2265542ffd0e047b3ad0b208e41e0b2"
+     },
+     "eval": {
+      "n_records": 472,
+      "raw_bytes": 202325,
+      "compressed_bytes": 46454,
+      "frame_header_bytes": 4130,
+      "compressed_bytes_excl_header": 42324,
+      "ratio": 4.355383820553666,
+      "sections": {
+       "frame_header": 4130,
+       "block_headers": 1416,
+       "literals_section": 27454,
+       "sequences_section": 13454
+      },
+      "literal_bytes_regenerated": 43768
+     }
+    },
+    {
+     "group": "payment",
+     "n_members": 1,
+     "members": [
+      "payment"
+     ],
+     "members_sha256": "040ffd5925d40e11c67b7238a7fc9957850b8b9a46e9729fab88c24d6a98aff2",
+     "mining_bytes": 800272,
+     "dict_size": 1024,
+     "train_records": 150,
+     "train_bytes": 101904,
+     "feedback_records": 55,
+     "eval_records": 236,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32779,
+       "train_seconds": 0.012669
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-total/g11.dict",
+      "bytes": 1024,
+      "dict_id": 32779,
+      "sha256": "3a8f035fb9ed25548f2d8de1697b4c77320f5af5565aeee5dbf659eac6d17d77"
+     },
+     "eval": {
+      "n_records": 236,
+      "raw_bytes": 162213,
+      "compressed_bytes": 34528,
+      "frame_header_bytes": 2124,
+      "compressed_bytes_excl_header": 32404,
+      "ratio": 4.6980132066728455,
+      "sections": {
+       "frame_header": 2124,
+       "block_headers": 708,
+       "literals_section": 23250,
+       "sequences_section": 8446
+      },
+      "literal_bytes_regenerated": 31395
+     }
+    },
+    {
+     "group": "quote",
+     "n_members": 1,
+     "members": [
+      "quote"
+     ],
+     "members_sha256": "6327245c3a45d3d9ea72b70fbb671926e7b80f63d311bfd73dde876d5df02b26",
+     "mining_bytes": 776608,
+     "dict_size": 1024,
+     "train_records": 226,
+     "train_bytes": 102748,
+     "feedback_records": 81,
+     "eval_records": 424,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32780,
+       "train_seconds": 0.01367
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-total/g12.dict",
+      "bytes": 1024,
+      "dict_id": 32780,
+      "sha256": "9b4c90960f38e706bb6179c0d8d16328aaa2033e2778df31e80b2e240807aeec"
+     },
+     "eval": {
+      "n_records": 424,
+      "raw_bytes": 192746,
+      "compressed_bytes": 29993,
+      "frame_header_bytes": 3816,
+      "compressed_bytes_excl_header": 26177,
+      "ratio": 6.426366152102157,
+      "sections": {
+       "frame_header": 3816,
+       "block_headers": 1272,
+       "literals_section": 16996,
+       "sequences_section": 7909
+      },
+      "literal_bytes_regenerated": 28751
+     }
+    },
+    {
+     "group": "email",
+     "n_members": 1,
+     "members": [
+      "email"
+     ],
+     "members_sha256": "82244417f956ac7c599f191593f7e441a4fafa20a4158fd52e154f1dc4c8ed92",
+     "mining_bytes": 242694,
+     "dict_size": 1024,
+     "train_records": 246,
+     "train_bytes": 102582,
+     "feedback_records": 28,
+     "eval_records": 118,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32781,
+       "train_seconds": 0.019516
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-total/g13.dict",
+      "bytes": 1024,
+      "dict_id": 32781,
+      "sha256": "cad9f32218ef0043cd76b790a018915fb8fdd5242395027f99d74f32eba9dea2"
+     },
+     "eval": {
+      "n_records": 118,
+      "raw_bytes": 49206,
+      "compressed_bytes": 9158,
+      "frame_header_bytes": 1062,
+      "compressed_bytes_excl_header": 8096,
+      "ratio": 5.373007206813715,
+      "sections": {
+       "frame_header": 1062,
+       "block_headers": 354,
+       "literals_section": 5396,
+       "sequences_section": 2346
+      },
+      "literal_bytes_regenerated": 9277
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source-equal",
+   "training": "mining",
+   "grouping": "source",
+   "budget": "equal",
+   "n_groups": 14,
+   "dict_bytes_total": 65536,
+   "compressed_bytes": 9001278,
+   "raw_bytes": 78563851,
+   "n_records": 84633,
+   "seconds": 1.2,
+   "groups": [
+    {
+     "group": "frontend-proxy",
+     "n_members": 1,
+     "members": [
+      "frontend-proxy"
+     ],
+     "members_sha256": "bbee76fb31a958f6b6914e05b487db72f2f47c3173c981fc1fbf9fa6c7cc9101",
+     "mining_bytes": 211755779,
+     "dict_size": 4683,
+     "train_records": 330,
+     "train_bytes": 469517,
+     "feedback_records": 8351,
+     "eval_records": 39019,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.060665
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-equal/g0.dict",
+      "bytes": 4683,
+      "dict_id": 32771,
+      "sha256": "04fa35b44e73340d9f7ed6822a805f43766a37bcdaa7ae7c97501cf8ac3df787"
+     },
+     "eval": {
+      "n_records": 39019,
+      "raw_bytes": 55666873,
+      "compressed_bytes": 5666009,
+      "frame_header_bytes": 351171,
+      "compressed_bytes_excl_header": 5314838,
+      "ratio": 9.824706067357111,
+      "sections": {
+       "frame_header": 351171,
+       "block_headers": 117057,
+       "literals_section": 3393651,
+       "sequences_section": 1804130
+      },
+      "literal_bytes_regenerated": 5426220
+     }
+    },
+    {
+     "group": "product-catalog",
+     "n_members": 1,
+     "members": [
+      "product-catalog"
+     ],
+     "members_sha256": "ab9d6a000a5b70559eca4668faadf02604d7bec0b0460771be8cca69c98f69ab",
+     "mining_bytes": 21279262,
+     "dict_size": 4681,
+     "train_records": 1064,
+     "train_bytes": 467366,
+     "feedback_records": 2699,
+     "eval_records": 12313,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.04733
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-equal/g1.dict",
+      "bytes": 4681,
+      "dict_id": 32768,
+      "sha256": "da05a89c918d50e57742e7bc45fb1d69d0bd3c5a93eea9fb3ddba092a67c25c9"
+     },
+     "eval": {
+      "n_records": 12313,
+      "raw_bytes": 5411446,
+      "compressed_bytes": 931891,
+      "frame_header_bytes": 110817,
+      "compressed_bytes_excl_header": 821074,
+      "ratio": 5.806951671386461,
+      "sections": {
+       "frame_header": 110817,
+       "block_headers": 36939,
+       "literals_section": 517991,
+       "sequences_section": 266144
+      },
+      "literal_bytes_regenerated": 858490
+     }
+    },
+    {
+     "group": "frontend",
+     "n_members": 1,
+     "members": [
+      "frontend"
+     ],
+     "members_sha256": "1cf387c012cd2d02f1923e589f86df4a4802427057dbc90f47b87f04d29d54bc",
+     "mining_bytes": 17216274,
+     "dict_size": 4681,
+     "train_records": 904,
+     "train_bytes": 468983,
+     "feedback_records": 1843,
+     "eval_records": 8352,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.060387
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-equal/g2.dict",
+      "bytes": 4681,
+      "dict_id": 32770,
+      "sha256": "95ae7423c705c20391fddcf1f6e86332e60532072dce040b6db986fdc5b042e0"
+     },
+     "eval": {
+      "n_records": 8352,
+      "raw_bytes": 4330368,
+      "compressed_bytes": 578214,
+      "frame_header_bytes": 75168,
+      "compressed_bytes_excl_header": 503046,
+      "ratio": 7.489213336238832,
+      "sections": {
+       "frame_header": 75168,
+       "block_headers": 25056,
+       "literals_section": 299331,
+       "sequences_section": 178659
+      },
+      "literal_bytes_regenerated": 490908
+     }
+    },
+    {
+     "group": "load-generator",
+     "n_members": 1,
+     "members": [
+      "load-generator"
+     ],
+     "members_sha256": "cddceb54e86b35d8548973c8f02c5fccffe059db690ab4beefe95f9861df3a80",
+     "mining_bytes": 15253609,
+     "dict_size": 4681,
+     "train_records": 668,
+     "train_bytes": 469171,
+     "feedback_records": 1050,
+     "eval_records": 4948,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.043525
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-equal/g3.dict",
+      "bytes": 4681,
+      "dict_id": 32769,
+      "sha256": "5346c447593f27192dbd4978f3700302e9691b05100a8af196d7e58320d84f62"
+     },
+     "eval": {
+      "n_records": 4948,
+      "raw_bytes": 3467333,
+      "compressed_bytes": 466404,
+      "frame_header_bytes": 44532,
+      "compressed_bytes_excl_header": 421872,
+      "ratio": 7.434183669093747,
+      "sections": {
+       "frame_header": 44532,
+       "block_headers": 14844,
+       "literals_section": 234265,
+       "sequences_section": 172763
+      },
+      "literal_bytes_regenerated": 375951
+     }
+    },
+    {
+     "group": "otelcol-contrib",
+     "n_members": 1,
+     "members": [
+      "otelcol-contrib"
+     ],
+     "members_sha256": "0cc452255ca420f4bedbb699961fc1abe22ffd9abc64b9a101a15afe03684a0c",
+     "mining_bytes": 11866983,
+     "dict_size": 4681,
+     "train_records": 1328,
+     "train_bytes": 470913,
+     "feedback_records": 1490,
+     "eval_records": 7070,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.035723
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-equal/g4.dict",
+      "bytes": 4681,
+      "dict_id": 32772,
+      "sha256": "0de8881d377e50ba6748e4c8deceeb9d5d40aebaf115a620a6e1ed75b6021200"
+     },
+     "eval": {
+      "n_records": 7070,
+      "raw_bytes": 2488286,
+      "compressed_bytes": 320080,
+      "frame_header_bytes": 63630,
+      "compressed_bytes_excl_header": 256450,
+      "ratio": 7.773950262434392,
+      "sections": {
+       "frame_header": 63630,
+       "block_headers": 21210,
+       "literals_section": 103375,
+       "sequences_section": 131865
+      },
+      "literal_bytes_regenerated": 161324
+     }
+    },
+    {
+     "group": "recommendation",
+     "n_members": 1,
+     "members": [
+      "recommendation"
+     ],
+     "members_sha256": "dbfe937585b4147cb6f305277685021c22cafe00bdc241fd870c500d3e87cb2b",
+     "mining_bytes": 11569600,
+     "dict_size": 4681,
+     "train_records": 605,
+     "train_bytes": 467423,
+     "feedback_records": 817,
+     "eval_records": 3886,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.037953
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-equal/g5.dict",
+      "bytes": 4681,
+      "dict_id": 32773,
+      "sha256": "4b95088bffab94654628c79c51ab6d32fc2504d4ff7822b137c0df746d2c1cbb"
+     },
+     "eval": {
+      "n_records": 3886,
+      "raw_bytes": 3009707,
+      "compressed_bytes": 349560,
+      "frame_header_bytes": 34974,
+      "compressed_bytes_excl_header": 314586,
+      "ratio": 8.60998684059961,
+      "sections": {
+       "frame_header": 34974,
+       "block_headers": 11658,
+       "literals_section": 150330,
+       "sequences_section": 152598
+      },
+      "literal_bytes_regenerated": 258948
+     }
+    },
+    {
+     "group": "cart",
+     "n_members": 1,
+     "members": [
+      "cart"
+     ],
+     "members_sha256": "1c42ddc0285b9c25135be3bf345e6a041271b784b22a6f6cab6588dab93c5980",
+     "mining_bytes": 7056459,
+     "dict_size": 4681,
+     "train_records": 970,
+     "train_bytes": 467121,
+     "feedback_records": 730,
+     "eval_records": 3552,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.066934
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-equal/g6.dict",
+      "bytes": 4681,
+      "dict_id": 32774,
+      "sha256": "cbc57c4aafad3b6e9798ebb5b84a712148151ca8db222e2b1f01d453c4ab9673"
+     },
+     "eval": {
+      "n_records": 3552,
+      "raw_bytes": 1710781,
+      "compressed_bytes": 304935,
+      "frame_header_bytes": 31968,
+      "compressed_bytes_excl_header": 272967,
+      "ratio": 5.610313673405808,
+      "sections": {
+       "frame_header": 31968,
+       "block_headers": 10656,
+       "literals_section": 184693,
+       "sequences_section": 77618
+      },
+      "literal_bytes_regenerated": 314810
+     }
+    },
+    {
+     "group": "currency",
+     "n_members": 1,
+     "members": [
+      "currency"
+     ],
+     "members_sha256": "466e5b9cd57fa444cceaa8e5b053ddd58d05cbbcf162a54d6ccd08492ef36dfd",
+     "mining_bytes": 3831280,
+     "dict_size": 4681,
+     "train_records": 1202,
+     "train_bytes": 467579,
+     "feedback_records": 501,
+     "eval_records": 2466,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.044218
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-equal/g7.dict",
+      "bytes": 4681,
+      "dict_id": 32775,
+      "sha256": "6e79826c9fb5ee054fcda53653aff76b653412bcc272c61b2a9af9d894e0e313"
+     },
+     "eval": {
+      "n_records": 2466,
+      "raw_bytes": 957852,
+      "compressed_bytes": 161340,
+      "frame_header_bytes": 22194,
+      "compressed_bytes_excl_header": 139146,
+      "ratio": 5.936853849014503,
+      "sections": {
+       "frame_header": 22194,
+       "block_headers": 7398,
+       "literals_section": 87579,
+       "sequences_section": 44169
+      },
+      "literal_bytes_regenerated": 150268
+     }
+    },
+    {
+     "group": "ad",
+     "n_members": 1,
+     "members": [
+      "ad"
+     ],
+     "members_sha256": "70ba33708cbfb103f1a8e34afef333ba7dc021022b2d9aaa583aabb8058d8d67",
+     "mining_bytes": 3313566,
+     "dict_size": 4681,
+     "train_records": 487,
+     "train_bytes": 496274,
+     "feedback_records": 165,
+     "eval_records": 798,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32776,
+       "train_seconds": 0.048036
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-equal/g8.dict",
+      "bytes": 4681,
+      "dict_id": 32776,
+      "sha256": "31b3da768658ff4f6256c4620689800dc6f960df3bc5bf31e528d8d7ca492dc9"
+     },
+     "eval": {
+      "n_records": 798,
+      "raw_bytes": 513809,
+      "compressed_bytes": 57315,
+      "frame_header_bytes": 7182,
+      "compressed_bytes_excl_header": 50133,
+      "ratio": 8.964651487394224,
+      "sections": {
+       "frame_header": 7182,
+       "block_headers": 2394,
+       "literals_section": 30252,
+       "sequences_section": 17487
+      },
+      "literal_bytes_regenerated": 50511
+     }
+    },
+    {
+     "group": "shipping",
+     "n_members": 1,
+     "members": [
+      "shipping"
+     ],
+     "members_sha256": "740062676a3134f36f0f0fc90152e91a417d0d363bf2441ebd6a5103f562dacf",
+     "mining_bytes": 1664057,
+     "dict_size": 4681,
+     "train_records": 1143,
+     "train_bytes": 468541,
+     "feedback_records": 212,
+     "eval_records": 979,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32777,
+       "train_seconds": 0.056904
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-equal/g9.dict",
+      "bytes": 4681,
+      "dict_id": 32777,
+      "sha256": "9a11e3d4faad9a0ac12001503469afeed79d9fd04027e9e8e757b240267505cd"
+     },
+     "eval": {
+      "n_records": 979,
+      "raw_bytes": 400906,
+      "compressed_bytes": 67052,
+      "frame_header_bytes": 8811,
+      "compressed_bytes_excl_header": 58241,
+      "ratio": 5.979031199665931,
+      "sections": {
+       "frame_header": 8811,
+       "block_headers": 2937,
+       "literals_section": 37327,
+       "sequences_section": 17977
+      },
+      "literal_bytes_regenerated": 63918
+     }
+    },
+    {
+     "group": "checkout",
+     "n_members": 1,
+     "members": [
+      "checkout"
+     ],
+     "members_sha256": "c7761e58969f7edd498186641b2021e8477e1bcd230de4cf3435242da4a40d14",
+     "mining_bytes": 998740,
+     "dict_size": 4681,
+     "train_records": 1093,
+     "train_bytes": 468153,
+     "feedback_records": 102,
+     "eval_records": 472,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32778,
+       "train_seconds": 0.052359
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-equal/g10.dict",
+      "bytes": 4681,
+      "dict_id": 32778,
+      "sha256": "ad0c53f728793c33bedd568faf7717576df66612b5855b08764e48a67ee8e76d"
+     },
+     "eval": {
+      "n_records": 472,
+      "raw_bytes": 202325,
+      "compressed_bytes": 39305,
+      "frame_header_bytes": 4130,
+      "compressed_bytes_excl_header": 35175,
+      "ratio": 5.1475639231649915,
+      "sections": {
+       "frame_header": 4130,
+       "block_headers": 1416,
+       "literals_section": 22663,
+       "sequences_section": 11096
+      },
+      "literal_bytes_regenerated": 38684
+     }
+    },
+    {
+     "group": "payment",
+     "n_members": 1,
+     "members": [
+      "payment"
+     ],
+     "members_sha256": "040ffd5925d40e11c67b7238a7fc9957850b8b9a46e9729fab88c24d6a98aff2",
+     "mining_bytes": 800272,
+     "dict_size": 4681,
+     "train_records": 682,
+     "train_bytes": 466285,
+     "feedback_records": 55,
+     "eval_records": 236,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32779,
+       "train_seconds": 0.049592
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-equal/g11.dict",
+      "bytes": 4681,
+      "dict_id": 32779,
+      "sha256": "4593698aa2c52a8ec5c6dbb2a46045118e886b74dc45f36285d08868265de3cf"
+     },
+     "eval": {
+      "n_records": 236,
+      "raw_bytes": 162213,
+      "compressed_bytes": 19749,
+      "frame_header_bytes": 2124,
+      "compressed_bytes_excl_header": 17625,
+      "ratio": 8.21373234087802,
+      "sections": {
+       "frame_header": 2124,
+       "block_headers": 708,
+       "literals_section": 11142,
+       "sequences_section": 5775
+      },
+      "literal_bytes_regenerated": 18709
+     }
+    },
+    {
+     "group": "quote",
+     "n_members": 1,
+     "members": [
+      "quote"
+     ],
+     "members_sha256": "6327245c3a45d3d9ea72b70fbb671926e7b80f63d311bfd73dde876d5df02b26",
+     "mining_bytes": 776608,
+     "dict_size": 4681,
+     "train_records": 1030,
+     "train_bytes": 468326,
+     "feedback_records": 81,
+     "eval_records": 424,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32780,
+       "train_seconds": 0.054592
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-equal/g12.dict",
+      "bytes": 4681,
+      "dict_id": 32780,
+      "sha256": "ec61ccc86fc6db124bfbaa4a580362bd0680b42e6f9487e2d4b5fef37decd2e0"
+     },
+     "eval": {
+      "n_records": 424,
+      "raw_bytes": 192746,
+      "compressed_bytes": 30177,
+      "frame_header_bytes": 3816,
+      "compressed_bytes_excl_header": 26361,
+      "ratio": 6.387182291148888,
+      "sections": {
+       "frame_header": 3816,
+       "block_headers": 1272,
+       "literals_section": 16416,
+       "sequences_section": 8673
+      },
+      "literal_bytes_regenerated": 27638
+     }
+    },
+    {
+     "group": "email",
+     "n_members": 1,
+     "members": [
+      "email"
+     ],
+     "members_sha256": "82244417f956ac7c599f191593f7e441a4fafa20a4158fd52e154f1dc4c8ed92",
+     "mining_bytes": 242694,
+     "dict_size": 4681,
+     "train_records": 582,
+     "train_bytes": 242694,
+     "feedback_records": 28,
+     "eval_records": 118,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32781,
+       "train_seconds": 0.052544
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-otel-demo-logs-64k-s1/dicts/mining-source-equal/g13.dict",
+      "bytes": 4681,
+      "dict_id": 32781,
+      "sha256": "7ed1e173eed848ea9e68e99f769f091edd2bea00bda592ee16508afba3821378"
+     },
+     "eval": {
+      "n_records": 118,
+      "raw_bytes": 49206,
+      "compressed_bytes": 9247,
+      "frame_header_bytes": 1062,
+      "compressed_bytes_excl_header": 8185,
+      "ratio": 5.321293392451606,
+      "sections": {
+       "frame_header": 1062,
+       "block_headers": 354,
+       "literals_section": 5196,
+       "sequences_section": 2635
+      },
+      "literal_bytes_regenerated": 8942
+     }
+    }
+   ]
+  }
+ ]
+}

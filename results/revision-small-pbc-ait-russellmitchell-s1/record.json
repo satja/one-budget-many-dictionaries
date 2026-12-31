@@ -1,0 +1,47 @@
+{
+ "run_id": "revision-small-pbc-ait-russellmitchell-s1",
+ "dataset": "ait-russellmitchell",
+ "records_sha256": "fc55d6d5d5d880a6dcf3c0ca39c6d1aad3e70b7342d9265de9a10a02880170ad",
+ "seed": 1,
+ "n_records": 446132,
+ "training_records": 96,
+ "sample_sha256": "9d71ab0acd4e9878d9b2e3a52fd990c38bca8ebf3473748f3bc520b165a49260",
+ "raw_bytes": 438183346,
+ "data_scored": {
+  "block": "validation",
+  "start": 2230693,
+  "end": 2676825
+ },
+ "provenance": {
+  "script": "paper/codecs/small_pbc.py",
+  "git_commit": "d1a25e4e3dbcd86993664762ca49ef3a786c32e4",
+  "created_utc": "2026-12-24T07:01:50+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "revision": "bac1f86d29624cb585bb4475235d22a28e60ffea",
+ "pbc_patterns": 50,
+ "budget": 131072,
+ "binary_sha256": "c3f7e57fcfe2e6cabd4512a8916eba5c2ffb18ee1ca5db43f2043d8761237007",
+ "results": [
+  {
+   "codec": "pbc",
+   "roundtrip": true,
+   "model_bytes": 11677,
+   "compressed_bytes": 407993980,
+   "fits": true
+  },
+  {
+   "codec": "pbc-fsst",
+   "roundtrip": true,
+   "model_bytes": 1753019,
+   "compressed_bytes": 218751761,
+   "fits": false
+  }
+ ]
+}

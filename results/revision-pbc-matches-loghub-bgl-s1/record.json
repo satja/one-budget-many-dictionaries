@@ -1,0 +1,37 @@
+{
+ "dataset": "loghub-bgl",
+ "seed": 1,
+ "records_sha256": "4406d0df957f37e66766c2c68a629c7a5b0931fc50ae1f0a365fc261c99ee823",
+ "training_records": 256,
+ "sample_sha256": "5d9e8718d388af2a41ad3dd798beec4adc31b0d2f0749d97493d918cf339910a",
+ "revisions": {
+  "fsst": "e638d4cf8c26129d73c242a4127b42b975de5b63",
+  "pbc": "bac1f86d29624cb585bb4475235d22a28e60ffea"
+ },
+ "pbc_patterns": 50,
+ "model_bytes": 3314,
+ "codec": "pbc",
+ "provenance": {
+  "script": "paper/codecs/check_matches.py",
+  "git_commit": "f54d93c6deff7fd14c8ab41ee968b7997ea7a0a8",
+  "created_utc": "2026-12-24T12:18:13+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "run_id": "revision-pbc-matches-loghub-bgl-s1",
+ "binary_sha256": "5238fb169dd72f0648b0c5c63a7bfd686e21e75dafc0178c4f2eddb3b93a496e",
+ "roundtrip": true,
+ "original_sha256": "c269f3b86f0b9e596eb784253d0aa5d46516cc22ef720b74861d61f7e1cdca93",
+ "data_scored": {
+  "block": "mining",
+  "selection": "training sample only"
+ },
+ "loaded_patterns": 27,
+ "verbatim_records": 23,
+ "matched_records": 233
+}

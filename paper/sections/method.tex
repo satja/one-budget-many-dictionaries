@@ -1,0 +1,134 @@
+\section{Method}
+\label{sec:method}
+
+Figure~\ref{fig:workflow} traces training through deployment.
+We fix groups, dictionaries and routes before validation.
+With predefined groups we optimize only sizes (\S\ref{sec:sizing}).
+
+\begin{figure*}[t]
+\centering
+\input{sections/workflow}
+\caption{Training and deployment. Savings are relative to the best single dictionary within budget \B{}.}
+\label{fig:workflow}
+\Description{Use labeled training records to build a similarity tree and
+measure compression costs. Optimize groups and sizes within the dictionary
+budget. Keep the split if it saves at least one percent over the root.
+Otherwise keep the root. Select one of six dictionaries per active group.
+The writer uses the source map to compress each record independently.
+The reader decodes a frame with its dictionary.}
+\end{figure*}
+
+\subsection{Units and similarity tree}
+
+With at most 64 sources, each source forms a unit. Otherwise we
+keep the 63 largest sources by mining bytes and pool the rest in
+one unit. Unknown sources default to this pool or, in its absence,
+the largest unit. Let $U$ be the number of units.
+
+We fingerprint each unit by normalized byte 4-gram frequencies
+hashed into $2^{16}$ bins on a uniform 256\,KiB mining sample.
+Average-linkage clustering by cosine similarity yields a binary
+tree with $U$ leaves and $U-1$ internal nodes. A \emph{frontier} is a
+set of nodes covering each leaf exactly once. Frontiers restrict the
+$\mathrm{Bell}(U)$ possible partitions while allowing one to $U$ groups.
+
+In Figure~\ref{fig:routing}, cart and checkout share a 16\,KiB
+dictionary. The ad and shipping services are also siblings, yet
+each gets its own dictionary. The tree guides training only.
+To decode a checkout record, the reader looks up the dictionary
+ID in its frame and can skip all cart records.
+
+\subsection{Cost curves}
+
+At each node $v$, dictionary sizes $s$ double from 1\,KiB to the
+largest budget. We target $100s$ mining bytes and require at least
+$20s$ for sizes above 1\,KiB. FastCOVER, \zstd{}'s default dictionary
+trainer~\cite{zstd}, selects segments of up to $k$ bytes using estimated
+frequencies of $d$-byte substrings. To span a 16-fold range of segment
+lengths in at most three fits per node and size, we fix $d=6$ and
+try $k\in\{200,800,3200\}$ with $k\le s$.
+For $v$'s records in a global 16\,MiB scoring sample, define $c_v(s)$
+as the minimum total frame bytes over candidate dictionaries trained
+for size $s$, and $c_v(0)$ as the total without a dictionary. On AIT,
+the 127 nodes yielded 980 node--size pairs through 512\,KiB and 2,686
+trainer calls for seed~1.
+
+\subsection{Tree allocation by dynamic programming}
+
+Measure sizes in KiB and set $K=\lfloor B/(1\,\mathrm{KiB})\rfloor$.
+Let $S_v$ contain zero and the sizes successfully trained at $v$.
+Keeping $v$ as one group costs $h_v(b)=\min_{s\in S_v,\,s\le b} c_v(s)$.
+The dynamic program works from leaves to root. Each entry $f_v(b)$
+is the minimum sample cost of a frontier in $v$'s subtree with budget $b$.
+At leaves $f_v=h_v$. For a node with children $a$ and $d$,
+\begin{equation}
+ f_v(b)=\min\left\{h_v(b),\min_{0\le i\le b}
+       \big[f_a(i)+f_d(b-i)\big]\right\}.
+\end{equation}
+We store each minimizing choice. Ties favor keeping the node, then
+the smaller dictionary. Backtracking from the root at capacity $K$
+recovers the groups and their sizes.
+
+\paragraph{Correctness.}
+At a leaf, $h_v$ is optimal by definition. Assume both child tables
+are optimal. Any feasible frontier either keeps $v$ or combines
+two child frontiers. If the left frontier uses $i$, the right fits
+in $b-i$, so their cost is at least the corresponding sum in the
+recurrence. Conversely, every such pair is feasible and its costs
+add because the children cover disjoint records with independent
+frames. Thus the dynamic program finds the minimum for the given
+hierarchy, candidate sizes and measured costs, even if some space
+goes unused. The guard can override the selected frontier, and
+final training can change the dictionaries.
+
+\paragraph{Computational complexity.}
+There are $2U-1$ nodes. Scanning the candidate sizes and computing each
+min-plus convolution takes $O(UK^2)$ time in total after training.
+The tables and backpointers occupy $O(UK)$ space. Our implementation
+also materializes one $O(K^2)$ array of child sums at a time.
+
+\paragraph{Optimizing sizes for a known partition.}\label{sec:sizing}
+Place the supplied groups at the leaves of any binary tree and
+omit $h_v$ at internal nodes. The inner minimum combines their cost
+curves without merging groups. The tree affects only the order of
+computation.
+
+\paragraph{Guard against splitting on noise.}\label{sec:guard}
+Selecting among many frontiers on one sample can inflate estimated
+savings. Before final training, we keep the root if the selected
+frontier saves less than 1\% over the best root dictionary within
+\B{}. We fixed this threshold after a failure on the BGL control
+during development (\S\ref{sec:eval-ablation}).
+
+\subsection{Per-group choice of the dictionary}
+
+For each active group we train six candidate dictionaries on three
+mining-only and three mixed samples. We use the run seed plus
+0, 100 and 200 for both sample types. Mixed samples draw half their
+target bytes from mining and half from the first half of the scoring
+block. We tune FastCOVER on the first mining-only sample
+(\S\ref{sec:benchmark}) and reuse its parameters for the other five.
+
+The \emph{judge} comprises the group's records in a uniform 16\,MiB
+sample from the second half of the scoring block. It can overlap
+the tuning sample but is disjoint from all six training samples.
+We select the dictionary with the fewest frame bytes on the judge.
+Using its training sample, we rebuild its header and entropy tables
+with \texttt{ZDICT\_finalizeDictionary}~\cite{zstd} and keep the new
+version if it improves the judge score.
+
+\subsection{Deployment}
+
+Each installed dictionary has a distinct identifier. For a known source,
+the writer looks up the group and emits a standard frame. The reader
+needs only the frame and the identified dictionary.
+
+For a new source, the writer sends the first eight records along
+the default route. It also measures their total frame bytes with
+each installed dictionary and with none. From record nine onward
+it uses the cheapest option, breaking ties in favor of no dictionary
+and then by dictionary order. The first eight frames count at their
+original sizes, so shorter streams gain nothing. With $m$ dictionaries,
+this online probe takes at most $8(m+1)$ trial compressions and
+$m+1$ temporary counters per source. Only the writer keeps probe
+state. Section~\ref{sec:eval-unseen} compares probing with default routing.

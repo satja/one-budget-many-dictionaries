@@ -1,0 +1,161 @@
+{
+ "run_id": "2026-12-01-unseen-v3-otel-demo-logs-s1-unseen",
+ "kind": "measurement",
+ "script": "scripts/unseen_test.py",
+ "source_run": "2026-12-01-unseen-v3-otel-demo-logs-s1",
+ "reference_run": "2026-11-30-v3-otel-demo-logs-s1",
+ "dataset": {
+  "corpus_id": "otel-demo-logs",
+  "records_sha256": "9b208eaef9e30fe53178c4fb10830b12c6ae09fe83ecb4de25cc374d386eb4c4",
+  "split_version": "v1"
+ },
+ "seed": 1,
+ "data_scored": {
+  "block": "validation",
+  "start": 423164,
+  "end": 507797,
+  "n_records": 84633,
+  "subsets": {
+   "unseen": 6136,
+   "seen": 78497
+  }
+ },
+ "unseen_sources": 3,
+ "raw_bytes": {
+  "unseen": 2717839,
+  "seen": 75846012
+ },
+ "probe_records": 8,
+ "compression_level": 3,
+ "curve_prefixes": [
+  "2026-12-01-unseen-curve"
+ ],
+ "reference_curve": [
+  "2026-11-26-curve",
+  "2026-11-30-curve"
+ ],
+ "results": [
+  {
+   "budget": 32768,
+   "n_dictionaries": 9,
+   "unseen": {
+    "none": 1832703,
+    "method": 1452679,
+    "single": 1062701,
+    "method-probe": 1082292,
+    "reference-method": 465957,
+    "reference-single": 560995
+   },
+   "seen": {
+    "none": 35837065,
+    "method": 7979661,
+    "single": 8790975
+   },
+   "probe_switched_sources": 3
+  },
+  {
+   "budget": 65536,
+   "n_dictionaries": 10,
+   "unseen": {
+    "none": 1832703,
+    "method": 1481497,
+    "single": 1076261,
+    "method-probe": 1084333,
+    "reference-method": 465957,
+    "reference-single": 508396
+   },
+   "seen": {
+    "none": 35837065,
+    "method": 7658735,
+    "single": 8281710
+   },
+   "probe_switched_sources": 3
+  },
+  {
+   "budget": 131072,
+   "n_dictionaries": 10,
+   "unseen": {
+    "none": 1832703,
+    "method": 1481597,
+    "single": 1055236,
+    "method-probe": 1154998,
+    "reference-method": 460749,
+    "reference-single": 589374
+   },
+   "seen": {
+    "none": 35837065,
+    "method": 7564561,
+    "single": 8734164
+   },
+   "probe_switched_sources": 3
+  },
+  {
+   "budget": 262144,
+   "n_dictionaries": 11,
+   "unseen": {
+    "none": 1832703,
+    "method": 1481597,
+    "single": 1072494,
+    "method-probe": 1149281,
+    "reference-method": 457189,
+    "reference-single": 544034
+   },
+   "seen": {
+    "none": 35837065,
+    "method": 7566374,
+    "single": 8503411
+   },
+   "probe_switched_sources": 3
+  },
+  {
+   "budget": 524288,
+   "n_dictionaries": 11,
+   "unseen": {
+    "none": 1832703,
+    "method": 1481597,
+    "single": 1054129,
+    "method-probe": 1149913,
+    "reference-method": 457189,
+    "reference-single": 564199
+   },
+   "seen": {
+    "none": 35837065,
+    "method": 7566641,
+    "single": 8424876
+   },
+   "probe_switched_sources": 3
+  }
+ ],
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "load_average": {
+  "start": [
+   3.48,
+   4.26,
+   4.63
+  ],
+  "end": [
+   3.4,
+   4.22,
+   4.61
+  ]
+ },
+ "provenance": {
+  "script": "scripts/unseen_test.py",
+  "git_commit": "d62a96f86d5f48a9c53f4fdcb46de0f6804f7b03",
+  "created_utc": "2026-12-01T12:47:09+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+   "machine": "redacted"
+  }
+ },
+ "wall_seconds": 10.0
+}

@@ -1,0 +1,47 @@
+{
+  "run_id": "2026-12-04-y1r5-train-ait-russellmitchell-single-profile",
+  "source_run": "2026-12-04-y1r5-train-ait-russellmitchell-single",
+  "command": [
+    "ait-russellmitchell",
+    "--seed",
+    "1",
+    "--run-id",
+    "2026-12-04-y1r5-train-ait-russellmitchell-single",
+    "--sizes",
+    "131072",
+    "--methods",
+    "fastcover-tuned"
+  ],
+  "script_measured": "run_baseline.py",
+  "dataset": {
+    "corpus_id": "ait-russellmitchell",
+    "records_sha256": "fc55d6d5d5d880a6dcf3c0ca39c6d1aad3e70b7342d9265de9a10a02880170ad",
+    "origin": {
+      "dataset_id": "ait-lds-v2-russellmitchell",
+      "archive": "raw/ait-lds-v2-russellmitchell/russellmitchell.zip",
+      "archive_sha256": "2da85d89764afa4ea3aa2b7565d246ccba25681866a516ddd151834089b5ab4c",
+      "source_url": "https://zenodo.org/records/5789064/files/russellmitchell.zip",
+      "licence": "CC-BY-NC-SA-4.0"
+    },
+    "split_version": "v1"
+  },
+  "seed": 1,
+  "budget": 131072,
+  "arm": "single",
+  "trainer_calls": 16,
+  "trainer_wall_seconds": 3.632514275959693,
+  "workflow_seconds": 12.0,
+  "max_individual_process_rss_kib": 529284,
+  "provenance": {
+    "script": "scripts/paper_training_cost.py",
+    "git_commit": "13f4b796a1db4c9242f427dd7825d4973459d74e",
+    "created_utc": "2026-12-04T16:22:31+00:00",
+    "environment": {
+      "python": "3.12.14",
+      "zstandard": "0.25.0",
+      "libzstd": "1.5.7",
+      "numpy": "2.5.5",
+      "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+    }
+  }
+}

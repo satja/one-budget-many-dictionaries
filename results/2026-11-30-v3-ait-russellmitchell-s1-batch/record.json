@@ -1,0 +1,324 @@
+{
+ "run_id": "2026-11-30-v3-ait-russellmitchell-s1-batch",
+ "kind": "measurement",
+ "script": "scripts/batch_test.py",
+ "source_run": "2026-11-30-v3-ait-russellmitchell-s1",
+ "dataset": {
+  "corpus_id": "ait-russellmitchell",
+  "records_sha256": "fc55d6d5d5d880a6dcf3c0ca39c6d1aad3e70b7342d9265de9a10a02880170ad",
+  "split_version": "v1"
+ },
+ "seed": 1,
+ "data_scored": {
+  "block": "validation",
+  "start": 2230693,
+  "end": 2676825,
+  "n_records": 446132
+ },
+ "raw_bytes": 438183346,
+ "compression_level": 3,
+ "batches": [
+  1,
+  4,
+  16,
+  64,
+  256
+ ],
+ "orders": [
+  "arrival",
+  "per-source"
+ ],
+ "curve_prefixes": [
+  "2026-11-26-curve",
+  "2026-11-30-curve"
+ ],
+ "results": [
+  {
+   "config": "none",
+   "budget": null,
+   "n_dictionaries": 0,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 214961981,
+      "n_frames": 446132
+     },
+     "4": {
+      "compressed_bytes": 103852861,
+      "n_frames": 111533
+     },
+     "16": {
+      "compressed_bytes": 59482226,
+      "n_frames": 27884
+     },
+     "64": {
+      "compressed_bytes": 37150804,
+      "n_frames": 6971
+     },
+     "256": {
+      "compressed_bytes": 27826467,
+      "n_frames": 1743
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 214961981,
+      "n_frames": 446132
+     },
+     "4": {
+      "compressed_bytes": 94563354,
+      "n_frames": 111533
+     },
+     "16": {
+      "compressed_bytes": 40649432,
+      "n_frames": 27884
+     },
+     "64": {
+      "compressed_bytes": 23753577,
+      "n_frames": 6971
+     },
+     "256": {
+      "compressed_bytes": 17664331,
+      "n_frames": 1743
+     }
+    }
+   }
+  },
+  {
+   "config": "single-32k",
+   "budget": 32768,
+   "n_dictionaries": 1,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 51199394,
+      "n_frames": 446132
+     },
+     "4": {
+      "compressed_bytes": 36658684,
+      "n_frames": 111533
+     },
+     "16": {
+      "compressed_bytes": 30571390,
+      "n_frames": 27884
+     },
+     "64": {
+      "compressed_bytes": 24903419,
+      "n_frames": 6971
+     },
+     "256": {
+      "compressed_bytes": 21792743,
+      "n_frames": 1743
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 51199394,
+      "n_frames": 446132
+     },
+     "4": {
+      "compressed_bytes": 32173180,
+      "n_frames": 111533
+     },
+     "16": {
+      "compressed_bytes": 22652881,
+      "n_frames": 27884
+     },
+     "64": {
+      "compressed_bytes": 19052044,
+      "n_frames": 6971
+     },
+     "256": {
+      "compressed_bytes": 16381878,
+      "n_frames": 1743
+     }
+    }
+   }
+  },
+  {
+   "config": "method-32k",
+   "budget": 32768,
+   "n_dictionaries": 10,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 46424005,
+      "n_frames": 446132
+     },
+     "4": {
+      "compressed_bytes": 34025301,
+      "n_frames": 137348
+     },
+     "16": {
+      "compressed_bytes": 30306569,
+      "n_frames": 66568
+     },
+     "64": {
+      "compressed_bytes": 29401998,
+      "n_frames": 54193
+     },
+     "256": {
+      "compressed_bytes": 28170266,
+      "n_frames": 51450
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 46424005,
+      "n_frames": 446132
+     },
+     "4": {
+      "compressed_bytes": 29939264,
+      "n_frames": 111556
+     },
+     "16": {
+      "compressed_bytes": 22352673,
+      "n_frames": 27915
+     },
+     "64": {
+      "compressed_bytes": 19827638,
+      "n_frames": 7007
+     },
+     "256": {
+      "compressed_bytes": 16489830,
+      "n_frames": 1775
+     }
+    }
+   }
+  },
+  {
+   "config": "single-128k",
+   "budget": 131072,
+   "n_dictionaries": 1,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 48755558,
+      "n_frames": 446132
+     },
+     "4": {
+      "compressed_bytes": 35139895,
+      "n_frames": 111533
+     },
+     "16": {
+      "compressed_bytes": 29495253,
+      "n_frames": 27884
+     },
+     "64": {
+      "compressed_bytes": 24087440,
+      "n_frames": 6971
+     },
+     "256": {
+      "compressed_bytes": 21214813,
+      "n_frames": 1743
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 48755558,
+      "n_frames": 446132
+     },
+     "4": {
+      "compressed_bytes": 30916945,
+      "n_frames": 111533
+     },
+     "16": {
+      "compressed_bytes": 22017517,
+      "n_frames": 27884
+     },
+     "64": {
+      "compressed_bytes": 18720745,
+      "n_frames": 6971
+     },
+     "256": {
+      "compressed_bytes": 16470941,
+      "n_frames": 1743
+     }
+    }
+   }
+  },
+  {
+   "config": "method-128k",
+   "budget": 131072,
+   "n_dictionaries": 22,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 40756788,
+      "n_frames": 446132
+     },
+     "4": {
+      "compressed_bytes": 29825873,
+      "n_frames": 138079
+     },
+     "16": {
+      "compressed_bytes": 26628064,
+      "n_frames": 68143
+     },
+     "64": {
+      "compressed_bytes": 26143180,
+      "n_frames": 55609
+     },
+     "256": {
+      "compressed_bytes": 25888379,
+      "n_frames": 53388
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 40756788,
+      "n_frames": 446132
+     },
+     "4": {
+      "compressed_bytes": 26159723,
+      "n_frames": 111557
+     },
+     "16": {
+      "compressed_bytes": 19468813,
+      "n_frames": 27917
+     },
+     "64": {
+      "compressed_bytes": 17477319,
+      "n_frames": 7010
+     },
+     "256": {
+      "compressed_bytes": 15872907,
+      "n_frames": 1777
+     }
+    }
+   }
+  }
+ ],
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "load_average": {
+  "start": [
+   7.17,
+   5.86,
+   4.44
+  ],
+  "end": [
+   6.01,
+   6.31,
+   4.99
+  ]
+ },
+ "provenance": {
+  "script": "scripts/batch_test.py",
+  "git_commit": "d62a96f86d5f48a9c53f4fdcb46de0f6804f7b03",
+  "created_utc": "2026-12-01T12:21:19+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+   "machine": "redacted"
+  }
+ },
+ "wall_seconds": 234.2
+}

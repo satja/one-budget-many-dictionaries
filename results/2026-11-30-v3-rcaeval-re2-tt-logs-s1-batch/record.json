@@ -1,0 +1,323 @@
+{
+ "run_id": "2026-11-30-v3-rcaeval-re2-tt-logs-s1-batch",
+ "kind": "measurement",
+ "script": "scripts/batch_test.py",
+ "source_run": "2026-11-30-v3-rcaeval-re2-tt-logs-s1",
+ "dataset": {
+  "corpus_id": "rcaeval-re2-tt-logs",
+  "records_sha256": "ac05d1e451295dd9cb9dd4fda9d5ce8e9a0901acd948a3990ad3fac52a2303f0",
+  "split_version": "v1"
+ },
+ "seed": 1,
+ "data_scored": {
+  "block": "validation",
+  "start": 10645826,
+  "end": 12774991,
+  "n_records": 2129165
+ },
+ "raw_bytes": 1113719385,
+ "compression_level": 3,
+ "batches": [
+  1,
+  4,
+  16,
+  64,
+  256
+ ],
+ "orders": [
+  "arrival",
+  "per-source"
+ ],
+ "curve_prefixes": [
+  "2026-11-26-curve",
+  "2026-11-30-curve"
+ ],
+ "results": [
+  {
+   "config": "none",
+   "budget": null,
+   "n_dictionaries": 0,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 526593114,
+      "n_frames": 2129165
+     },
+     "4": {
+      "compressed_bytes": 285688561,
+      "n_frames": 532292
+     },
+     "16": {
+      "compressed_bytes": 185289628,
+      "n_frames": 133073
+     },
+     "64": {
+      "compressed_bytes": 121817943,
+      "n_frames": 33269
+     },
+     "256": {
+      "compressed_bytes": 76624885,
+      "n_frames": 8318
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 526593114,
+      "n_frames": 2129165
+     },
+     "4": {
+      "compressed_bytes": 260259948,
+      "n_frames": 532292
+     },
+     "16": {
+      "compressed_bytes": 134061955,
+      "n_frames": 133073
+     },
+     "64": {
+      "compressed_bytes": 68527589,
+      "n_frames": 33269
+     },
+     "256": {
+      "compressed_bytes": 45554497,
+      "n_frames": 8318
+     }
+    }
+   }
+  },
+  {
+   "config": "single-32k",
+   "budget": 32768,
+   "n_dictionaries": 1,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 171150456,
+      "n_frames": 2129165
+     },
+     "4": {
+      "compressed_bytes": 105363084,
+      "n_frames": 532292
+     },
+     "16": {
+      "compressed_bytes": 83719588,
+      "n_frames": 133073
+     },
+     "64": {
+      "compressed_bytes": 70343465,
+      "n_frames": 33269
+     },
+     "256": {
+      "compressed_bytes": 56545552,
+      "n_frames": 8318
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 171150456,
+      "n_frames": 2129165
+     },
+     "4": {
+      "compressed_bytes": 109943265,
+      "n_frames": 532292
+     },
+     "16": {
+      "compressed_bytes": 73640046,
+      "n_frames": 133073
+     },
+     "64": {
+      "compressed_bytes": 52408698,
+      "n_frames": 33269
+     },
+     "256": {
+      "compressed_bytes": 41462086,
+      "n_frames": 8318
+     }
+    }
+   }
+  },
+  {
+   "config": "method-32k",
+   "budget": 32768,
+   "n_dictionaries": 16,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 157451464,
+      "n_frames": 2129165
+     },
+     "4": {
+      "compressed_bytes": 119018995,
+      "n_frames": 1248806
+     },
+     "16": {
+      "compressed_bytes": 116786951,
+      "n_frames": 1195015
+     },
+     "64": {
+      "compressed_bytes": 116762655,
+      "n_frames": 1194868
+     },
+     "256": {
+      "compressed_bytes": 116752871,
+      "n_frames": 1194846
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 157451464,
+      "n_frames": 2129165
+     },
+     "4": {
+      "compressed_bytes": 103422073,
+      "n_frames": 532305
+     },
+     "16": {
+      "compressed_bytes": 70918820,
+      "n_frames": 133089
+     },
+     "64": {
+      "compressed_bytes": 51502703,
+      "n_frames": 33293
+     },
+     "256": {
+      "compressed_bytes": 40730880,
+      "n_frames": 8334
+     }
+    }
+   }
+  },
+  {
+   "config": "single-128k",
+   "budget": 131072,
+   "n_dictionaries": 1,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 183738522,
+      "n_frames": 2129165
+     },
+     "4": {
+      "compressed_bytes": 112367342,
+      "n_frames": 532292
+     },
+     "16": {
+      "compressed_bytes": 89411277,
+      "n_frames": 133073
+     },
+     "64": {
+      "compressed_bytes": 74703389,
+      "n_frames": 33269
+     },
+     "256": {
+      "compressed_bytes": 60408601,
+      "n_frames": 8318
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 183738522,
+      "n_frames": 2129165
+     },
+     "4": {
+      "compressed_bytes": 120385260,
+      "n_frames": 532292
+     },
+     "16": {
+      "compressed_bytes": 81499947,
+      "n_frames": 133073
+     },
+     "64": {
+      "compressed_bytes": 58251175,
+      "n_frames": 33269
+     },
+     "256": {
+      "compressed_bytes": 46125503,
+      "n_frames": 8318
+     }
+    }
+   }
+  },
+  {
+   "config": "method-128k",
+   "budget": 131072,
+   "n_dictionaries": 22,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 148817051,
+      "n_frames": 2129165
+     },
+     "4": {
+      "compressed_bytes": 123330445,
+      "n_frames": 1287736
+     },
+     "16": {
+      "compressed_bytes": 121914871,
+      "n_frames": 1250888
+     },
+     "64": {
+      "compressed_bytes": 121893442,
+      "n_frames": 1250752
+     },
+     "256": {
+      "compressed_bytes": 121883119,
+      "n_frames": 1250730
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 148817051,
+      "n_frames": 2129165
+     },
+     "4": {
+      "compressed_bytes": 96631320,
+      "n_frames": 532305
+     },
+     "16": {
+      "compressed_bytes": 66066843,
+      "n_frames": 133089
+     },
+     "64": {
+      "compressed_bytes": 49331088,
+      "n_frames": 33293
+     },
+     "256": {
+      "compressed_bytes": 40314682,
+      "n_frames": 8334
+     }
+    }
+   }
+  }
+ ],
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "load_average": {
+  "start": [
+   5.31,
+   3.91,
+   3.98
+  ],
+  "end": [
+   3.04,
+   3.2,
+   3.62
+  ]
+ },
+ "provenance": {
+  "script": "scripts/batch_test.py",
+  "git_commit": "a74883764ea6fb9a39da573b84147e749c64cef9",
+  "created_utc": "2026-12-01T13:39:58+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "wall_seconds": 433.9
+}

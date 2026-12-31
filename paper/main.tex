@@ -1,0 +1,57 @@
+% Y1-R5 manuscript. Template: github.com/vldbproceedings/VLDB-Template @ 39c95f5 (acmart v2.19).
+\documentclass[sigconf, nonacm]{acmart}
+
+%%% do not modify the following VLDB block %%
+%%% VLDB block start %%%
+\usepackage{pvldb}% VLDB/PVLDB formatting overrides, see pvldb.sty for details.
+                      % Do not remove -- required for consistent proceedings
+                      % formatting across all VLDB submissions.
+%%% VLDB block end %%%
+
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,shapes.geometric}
+
+\renewcommand\vldbdoi{XX.XX/XXX.XX}
+\renewcommand\vldbpages{XXX-XXX}
+% Link the standalone paper artifact here after its public release.
+\renewcommand\vldbavailabilityurl{}
+
+\newcommand{\B}{B}                                     % total dictionary budget
+\newcommand{\zstd}{\textsf{zstd}}
+
+\begin{document}
+\title{One Budget, Many Dictionaries: Zstandard Compression for Mixed Log Streams}
+
+\author{}
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\maketitle
+
+%%% do not modify the following VLDB block %%
+%%% VLDB block start %%%
+\vldbtopmatter
+%%% VLDB block end %%%
+
+\input{sections/intro}
+\input{sections/problem}
+\input{sections/method}
+\input{sections/benchmark}
+\input{sections/evaluation}
+\input{sections/related}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\begin{acks}
+We used OpenAI Codex to generate and revise manuscript text and
+experiment code, run experiments, analyze measurements, prepare tables
+and figures, and search the literature.
+\end{acks}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs}
+
+\end{document}
+\endinput

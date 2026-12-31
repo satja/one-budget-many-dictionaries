@@ -1,0 +1,4067 @@
+{
+ "run_id": "2026-12-01-default-mix-loghub-32k-s1",
+ "kind": "diagnostic",
+ "script": "scripts/multidict.py",
+ "dataset": {
+  "corpus_id": "mix-loghub",
+  "records_sha256": "656919fbccfcfa4ff9575b2cd808699ff9158f67d63ee6654e827b885165904e",
+  "split_version": "v1"
+ },
+ "data_scored": {
+  "block": "validation",
+  "start": 1047520,
+  "end": 1257025,
+  "n_records": 209505
+ },
+ "seed": 1,
+ "development_size": 32768,
+ "sample_multiple": 100,
+ "trainer": "default",
+ "exclude_heldout": false,
+ "protocol_version": "v1-draft.2",
+ "compression_level": 3,
+ "frame_settings": {
+  "format": "zstd1",
+  "magic_number": true,
+  "checksum": false,
+  "content_size": true,
+  "dict_id": true
+ },
+ "zstd": {
+  "libzstd": "1.5.7"
+ },
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "load_average": {
+  "start": [
+   2.91,
+   3.28,
+   3.58
+  ],
+  "end": [
+   2.87,
+   3.24,
+   3.56
+  ]
+ },
+ "provenance": {
+  "script": "scripts/multidict.py",
+  "git_commit": "a74883764ea6fb9a39da573b84147e749c64cef9",
+  "created_utc": "2026-12-01T14:28:10+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "wall_seconds": 17.7,
+ "skipped": [],
+ "results": [
+  {
+   "label": "mining-source1-total",
+   "training": "mining",
+   "grouping": "source:1",
+   "budget": "total",
+   "n_groups": 1,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 12193360,
+   "raw_bytes": 25645511,
+   "n_records": 209505,
+   "seconds": 1.6,
+   "groups": [
+    {
+     "group": "*rest*",
+     "n_members": 31789,
+     "members": [
+      "openstack/nova-api",
+      "openstack/nova-compute",
+      "ssh/LabSZ",
+      "zookeeper/zookeeper",
+      "hdfs-v1/dfs.FSNamesystem",
+      "hdfs-v1/dfs.DataNode$DataXceiver",
+      "hdfs-v1/dfs.DataNode$PacketResponder",
+      "mac/authorMacBook-Pro",
+      "healthapp/Step_SPUtils",
+      "apache/apache",
+      "healthapp/Step_LSC",
+      "healthapp/Step_ExtSDM",
+      "mac/calvisitor-10-105-163-202",
+      "android-v1/SDK",
+      "mac/calvisitor-10-105-160-95",
+      "hadoop/application_1445144423722_0020/container_1445144423722_0020_01_000001",
+      "hadoop/application_1445144423722_0023/container_1445144423722_0023_01_000001",
+      "linux/combo",
+      "hpc/Interconnect-0N00",
+      "hdfs-v1/dfs.FSDataset",
+      "bgl/R30-M0-N9-C:J16-U01",
+      "proxifier/chrome.exe",
+      "hadoop/application_1445062781478_0017/container_1445062781478_0017_01_000001",
+      "healthapp/Step_StandReportReceiver",
+      "mac/airbears2-10-142-110-255",
+      "android-v1/PowerManagerService",
+      "mac/calvisitor-10-105-160-237",
+      "spark/application_1485248649253_0121/container_1485248649253_0121_01_000014",
+      "bgl/R02-M1-N0-C:J12-U11",
+      "hpc/node-D0",
+      "hadoop/application_1445094324383_0005/container_1445094324383_0005_01_000001",
+      "hpc/gige7",
+      "hadoop/application_1445087491445_0003/container_1445087491445_0003_01_000001",
+      "android-v1/HwCustMobileSignalControllerImpl",
+      "hpc/node-D7",
+      "hadoop/application_1445087491445_0002/container_1445087491445_0002_01_000001",
+      "android-v1/HwSignalClusterView",
+      "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001",
+      "hadoop/application_1445094324383_0004/container_1445094324383_0004_01_000001",
+      "hadoop/application_1445087491445_0001/container_1445087491445_0001_01_000001",
+      "healthapp/HiH_HiSyncControl",
+      "android-v1/NetworkController.MobileSignalController(0)",
+      "mac/calvisitor-10-105-162-105",
+      "hadoop/application_1445087491445_0004/container_1445087491445_0004_01_000001",
+      "healthapp/HiH_DataStatManager",
+      "hadoop/application_1445087491445_0005/container_1445087491445_0005_01_000001",
+      "hadoop/application_1445094324383_0002/container_1445094324383_0002_01_000001",
+      "android-v1/wpa_supplicant",
+      "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001",
+      "hadoop/application_1445087491445_0010/container_1445087491445_0010_01_000001"
+     ],
+     "members_sha256": "369dbf2e7e12e3d6091deb82b80384e4592c22dd2b1cc02cd15361df7a3b5b21",
+     "mining_bytes": 106046051,
+     "dict_size": 32768,
+     "train_records": 25895,
+     "train_bytes": 3281431,
+     "feedback_records": 137354,
+     "eval_records": 209505,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.384542
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source1-total/g0.dict",
+      "bytes": 32768,
+      "dict_id": 32768,
+      "sha256": "aaec2a597e6ae7e906e8d71972213686be3ae30092a601b0a43249a6a57ec387"
+     },
+     "eval": {
+      "n_records": 209505,
+      "raw_bytes": 25645511,
+      "compressed_bytes": 12193360,
+      "frame_header_bytes": 1689814,
+      "compressed_bytes_excl_header": 10503546,
+      "ratio": 2.103235777505134,
+      "sections": {
+       "frame_header": 1689814,
+       "block_headers": 628515,
+       "literals_section": 6041017,
+       "sequences_section": 3834014
+      },
+      "literal_bytes_regenerated": 7895700
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source4-total",
+   "training": "mining",
+   "grouping": "source:4",
+   "budget": "total",
+   "n_groups": 4,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 11999205,
+   "raw_bytes": 25645511,
+   "n_records": 209505,
+   "seconds": 1.5,
+   "groups": [
+    {
+     "group": "openstack/nova-api",
+     "n_members": 1,
+     "members": [
+      "openstack/nova-api"
+     ],
+     "members_sha256": "68e02ee6ebdae2ed642167097a71cbb3ecb2090535cf115d7661c3dd19edbd95",
+     "mining_bytes": 11808582,
+     "dict_size": 3648,
+     "train_records": 1312,
+     "train_bytes": 366436,
+     "feedback_records": 6887,
+     "eval_records": 10549,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.061933
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source4-total/g0.dict",
+      "bytes": 3648,
+      "dict_id": 32770,
+      "sha256": "302c83eb4759db36896bc7779f928787eb627f98e73e4eaf1e47cc64b0f2f404"
+     },
+     "eval": {
+      "n_records": 10549,
+      "raw_bytes": 2937018,
+      "compressed_bytes": 674810,
+      "frame_header_bytes": 92666,
+      "compressed_bytes_excl_header": 582144,
+      "ratio": 4.352362887331249,
+      "sections": {
+       "frame_header": 92666,
+       "block_headers": 31647,
+       "literals_section": 368260,
+       "sequences_section": 182237
+      },
+      "literal_bytes_regenerated": 590402
+     }
+    },
+    {
+     "group": "openstack/nova-compute",
+     "n_members": 1,
+     "members": [
+      "openstack/nova-compute"
+     ],
+     "members_sha256": "db9d870b466de783eecd27561da307534786dd59b444bdc161da80ea44401b75",
+     "mining_bytes": 8809206,
+     "dict_size": 2722,
+     "train_records": 1152,
+     "train_bytes": 269930,
+     "feedback_records": 6191,
+     "eval_records": 9377,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.042262
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source4-total/g1.dict",
+      "bytes": 2722,
+      "dict_id": 32768,
+      "sha256": "5e1f651c3dcc8a82cae3a557f5711a322efbc64bb444a6784ca6b58dbbfe6ae5"
+     },
+     "eval": {
+      "n_records": 9377,
+      "raw_bytes": 2214845,
+      "compressed_bytes": 630580,
+      "frame_header_bytes": 78340,
+      "compressed_bytes_excl_header": 552240,
+      "ratio": 3.512393352151987,
+      "sections": {
+       "frame_header": 78340,
+       "block_headers": 28131,
+       "literals_section": 358907,
+       "sequences_section": 165202
+      },
+      "literal_bytes_regenerated": 514661
+     }
+    },
+    {
+     "group": "ssh/LabSZ",
+     "n_members": 1,
+     "members": [
+      "ssh/LabSZ"
+     ],
+     "members_sha256": "c2e2a1c7b7229765517cbd94595fc1d3998aa8cff775cf693a627af9ffa55262",
+     "mining_bytes": 8598431,
+     "dict_size": 2656,
+     "train_records": 2472,
+     "train_bytes": 263224,
+     "feedback_records": 13140,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.044238
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source4-total/g2.dict",
+      "bytes": 2656,
+      "dict_id": 32769,
+      "sha256": "13817dea6a078d81d07db27eb5ca73ec37189f5523fb62329dc1364916c286a8"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 2317247,
+      "compressed_bytes": 1189028,
+      "frame_header_bytes": 160000,
+      "compressed_bytes_excl_header": 1029028,
+      "ratio": 1.948858227056049,
+      "sections": {
+       "frame_header": 160000,
+       "block_headers": 60000,
+       "literals_section": 625677,
+       "sequences_section": 343351
+      },
+      "literal_bytes_regenerated": 767090
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 31786,
+     "members": [
+      "zookeeper/zookeeper",
+      "hdfs-v1/dfs.FSNamesystem",
+      "hdfs-v1/dfs.DataNode$DataXceiver",
+      "hdfs-v1/dfs.DataNode$PacketResponder",
+      "mac/authorMacBook-Pro",
+      "healthapp/Step_SPUtils",
+      "apache/apache",
+      "healthapp/Step_LSC",
+      "healthapp/Step_ExtSDM",
+      "mac/calvisitor-10-105-163-202",
+      "android-v1/SDK",
+      "mac/calvisitor-10-105-160-95",
+      "hadoop/application_1445144423722_0020/container_1445144423722_0020_01_000001",
+      "hadoop/application_1445144423722_0023/container_1445144423722_0023_01_000001",
+      "linux/combo",
+      "hpc/Interconnect-0N00",
+      "hdfs-v1/dfs.FSDataset",
+      "bgl/R30-M0-N9-C:J16-U01",
+      "proxifier/chrome.exe",
+      "hadoop/application_1445062781478_0017/container_1445062781478_0017_01_000001",
+      "healthapp/Step_StandReportReceiver",
+      "mac/airbears2-10-142-110-255",
+      "android-v1/PowerManagerService",
+      "mac/calvisitor-10-105-160-237",
+      "spark/application_1485248649253_0121/container_1485248649253_0121_01_000014",
+      "bgl/R02-M1-N0-C:J12-U11",
+      "hpc/node-D0",
+      "hadoop/application_1445094324383_0005/container_1445094324383_0005_01_000001",
+      "hpc/gige7",
+      "hadoop/application_1445087491445_0003/container_1445087491445_0003_01_000001",
+      "android-v1/HwCustMobileSignalControllerImpl",
+      "hpc/node-D7",
+      "hadoop/application_1445087491445_0002/container_1445087491445_0002_01_000001",
+      "android-v1/HwSignalClusterView",
+      "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001",
+      "hadoop/application_1445094324383_0004/container_1445094324383_0004_01_000001",
+      "hadoop/application_1445087491445_0001/container_1445087491445_0001_01_000001",
+      "healthapp/HiH_HiSyncControl",
+      "android-v1/NetworkController.MobileSignalController(0)",
+      "mac/calvisitor-10-105-162-105",
+      "hadoop/application_1445087491445_0004/container_1445087491445_0004_01_000001",
+      "healthapp/HiH_DataStatManager",
+      "hadoop/application_1445087491445_0005/container_1445087491445_0005_01_000001",
+      "hadoop/application_1445094324383_0002/container_1445094324383_0002_01_000001",
+      "android-v1/wpa_supplicant",
+      "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001",
+      "hadoop/application_1445087491445_0010/container_1445087491445_0010_01_000001",
+      "mac/calvisitor-10-105-161-225",
+      "mac/calvisitor-10-105-160-184",
+      "android-v1/HwMobileSignalController"
+     ],
+     "members_sha256": "182842abaa919659f18dcd98f44d5840831a1250a165dda8d673aadeb18422bb",
+     "mining_bytes": 76829832,
+     "dict_size": 23742,
+     "train_records": 20961,
+     "train_bytes": 2377007,
+     "feedback_records": 111136,
+     "eval_records": 169579,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.398181
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source4-total/g3.dict",
+      "bytes": 23742,
+      "dict_id": 32771,
+      "sha256": "0cb61af5e3a8794acb4fe1ca380a125e9fb00f9394fc3c278ea5b69b83b48bc5"
+     },
+     "eval": {
+      "n_records": 169579,
+      "raw_bytes": 18176401,
+      "compressed_bytes": 9504787,
+      "frame_header_bytes": 1358808,
+      "compressed_bytes_excl_header": 8145979,
+      "ratio": 1.912341749478447,
+      "sections": {
+       "frame_header": 1358808,
+       "block_headers": 508737,
+       "literals_section": 4353723,
+       "sequences_section": 3283519
+      },
+      "literal_bytes_regenerated": 5697748
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source4-equal",
+   "training": "mining",
+   "grouping": "source:4",
+   "budget": "equal",
+   "n_groups": 4,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 12600402,
+   "raw_bytes": 25645511,
+   "n_records": 209505,
+   "seconds": 1.6,
+   "groups": [
+    {
+     "group": "openstack/nova-api",
+     "n_members": 1,
+     "members": [
+      "openstack/nova-api"
+     ],
+     "members_sha256": "68e02ee6ebdae2ed642167097a71cbb3ecb2090535cf115d7661c3dd19edbd95",
+     "mining_bytes": 11808582,
+     "dict_size": 8192,
+     "train_records": 2946,
+     "train_bytes": 819719,
+     "feedback_records": 6887,
+     "eval_records": 10549,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.128201
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source4-equal/g0.dict",
+      "bytes": 8192,
+      "dict_id": 32769,
+      "sha256": "365038820c527211581f224d848b8dc14b82b2987b89cd1590adfbf4333ffe2b"
+     },
+     "eval": {
+      "n_records": 10549,
+      "raw_bytes": 2937018,
+      "compressed_bytes": 689714,
+      "frame_header_bytes": 92666,
+      "compressed_bytes_excl_header": 597048,
+      "ratio": 4.258312865912537,
+      "sections": {
+       "frame_header": 92666,
+       "block_headers": 31647,
+       "literals_section": 346468,
+       "sequences_section": 218933
+      },
+      "literal_bytes_regenerated": 556572
+     }
+    },
+    {
+     "group": "openstack/nova-compute",
+     "n_members": 1,
+     "members": [
+      "openstack/nova-compute"
+     ],
+     "members_sha256": "db9d870b466de783eecd27561da307534786dd59b444bdc161da80ea44401b75",
+     "mining_bytes": 8809206,
+     "dict_size": 8192,
+     "train_records": 3465,
+     "train_bytes": 820372,
+     "feedback_records": 6191,
+     "eval_records": 9377,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.081454
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source4-equal/g1.dict",
+      "bytes": 8192,
+      "dict_id": 32768,
+      "sha256": "58544092fa4898fc8b6175fe21461508207b1d1e4a1f962de5855bed9d17aade"
+     },
+     "eval": {
+      "n_records": 9377,
+      "raw_bytes": 2214845,
+      "compressed_bytes": 552420,
+      "frame_header_bytes": 78340,
+      "compressed_bytes_excl_header": 474080,
+      "ratio": 4.0093497701024585,
+      "sections": {
+       "frame_header": 78340,
+       "block_headers": 28131,
+       "literals_section": 256664,
+       "sequences_section": 189285
+      },
+      "literal_bytes_regenerated": 390797
+     }
+    },
+    {
+     "group": "ssh/LabSZ",
+     "n_members": 1,
+     "members": [
+      "ssh/LabSZ"
+     ],
+     "members_sha256": "c2e2a1c7b7229765517cbd94595fc1d3998aa8cff775cf693a627af9ffa55262",
+     "mining_bytes": 8598431,
+     "dict_size": 8192,
+     "train_records": 7622,
+     "train_bytes": 823091,
+     "feedback_records": 13140,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.163022
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source4-equal/g2.dict",
+      "bytes": 8192,
+      "dict_id": 32770,
+      "sha256": "9911fa0c2f75acd80a330f304b8e5c4a444580835202dacfbc07a1ac0f94f826"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 2317247,
+      "compressed_bytes": 1017101,
+      "frame_header_bytes": 160000,
+      "compressed_bytes_excl_header": 857101,
+      "ratio": 2.2782860305908654,
+      "sections": {
+       "frame_header": 160000,
+       "block_headers": 60000,
+       "literals_section": 484561,
+       "sequences_section": 312540
+      },
+      "literal_bytes_regenerated": 602746
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 31786,
+     "members": [
+      "zookeeper/zookeeper",
+      "hdfs-v1/dfs.FSNamesystem",
+      "hdfs-v1/dfs.DataNode$DataXceiver",
+      "hdfs-v1/dfs.DataNode$PacketResponder",
+      "mac/authorMacBook-Pro",
+      "healthapp/Step_SPUtils",
+      "apache/apache",
+      "healthapp/Step_LSC",
+      "healthapp/Step_ExtSDM",
+      "mac/calvisitor-10-105-163-202",
+      "android-v1/SDK",
+      "mac/calvisitor-10-105-160-95",
+      "hadoop/application_1445144423722_0020/container_1445144423722_0020_01_000001",
+      "hadoop/application_1445144423722_0023/container_1445144423722_0023_01_000001",
+      "linux/combo",
+      "hpc/Interconnect-0N00",
+      "hdfs-v1/dfs.FSDataset",
+      "bgl/R30-M0-N9-C:J16-U01",
+      "proxifier/chrome.exe",
+      "hadoop/application_1445062781478_0017/container_1445062781478_0017_01_000001",
+      "healthapp/Step_StandReportReceiver",
+      "mac/airbears2-10-142-110-255",
+      "android-v1/PowerManagerService",
+      "mac/calvisitor-10-105-160-237",
+      "spark/application_1485248649253_0121/container_1485248649253_0121_01_000014",
+      "bgl/R02-M1-N0-C:J12-U11",
+      "hpc/node-D0",
+      "hadoop/application_1445094324383_0005/container_1445094324383_0005_01_000001",
+      "hpc/gige7",
+      "hadoop/application_1445087491445_0003/container_1445087491445_0003_01_000001",
+      "android-v1/HwCustMobileSignalControllerImpl",
+      "hpc/node-D7",
+      "hadoop/application_1445087491445_0002/container_1445087491445_0002_01_000001",
+      "android-v1/HwSignalClusterView",
+      "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001",
+      "hadoop/application_1445094324383_0004/container_1445094324383_0004_01_000001",
+      "hadoop/application_1445087491445_0001/container_1445087491445_0001_01_000001",
+      "healthapp/HiH_HiSyncControl",
+      "android-v1/NetworkController.MobileSignalController(0)",
+      "mac/calvisitor-10-105-162-105",
+      "hadoop/application_1445087491445_0004/container_1445087491445_0004_01_000001",
+      "healthapp/HiH_DataStatManager",
+      "hadoop/application_1445087491445_0005/container_1445087491445_0005_01_000001",
+      "hadoop/application_1445094324383_0002/container_1445094324383_0002_01_000001",
+      "android-v1/wpa_supplicant",
+      "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001",
+      "hadoop/application_1445087491445_0010/container_1445087491445_0010_01_000001",
+      "mac/calvisitor-10-105-161-225",
+      "mac/calvisitor-10-105-160-184",
+      "android-v1/HwMobileSignalController"
+     ],
+     "members_sha256": "182842abaa919659f18dcd98f44d5840831a1250a165dda8d673aadeb18422bb",
+     "mining_bytes": 76829832,
+     "dict_size": 8192,
+     "train_records": 7233,
+     "train_bytes": 826986,
+     "feedback_records": 111136,
+     "eval_records": 169579,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.15606
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source4-equal/g3.dict",
+      "bytes": 8192,
+      "dict_id": 32771,
+      "sha256": "c4472341231ad89f9c9652bda586c1856181c0b4c683e62298a3c47740a0eee4"
+     },
+     "eval": {
+      "n_records": 169579,
+      "raw_bytes": 18176401,
+      "compressed_bytes": 10341167,
+      "frame_header_bytes": 1358808,
+      "compressed_bytes_excl_header": 8982359,
+      "ratio": 1.7576740613511028,
+      "sections": {
+       "frame_header": 1358808,
+       "block_headers": 508737,
+       "literals_section": 5186442,
+       "sequences_section": 3287180
+      },
+      "literal_bytes_regenerated": 6747589
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source16-total",
+   "training": "mining",
+   "grouping": "source:16",
+   "budget": "total",
+   "n_groups": 16,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 12138103,
+   "raw_bytes": 25645511,
+   "n_records": 209505,
+   "seconds": 2.0,
+   "groups": [
+    {
+     "group": "openstack/nova-api",
+     "n_members": 1,
+     "members": [
+      "openstack/nova-api"
+     ],
+     "members_sha256": "68e02ee6ebdae2ed642167097a71cbb3ecb2090535cf115d7661c3dd19edbd95",
+     "mining_bytes": 11808582,
+     "dict_size": 3057,
+     "train_records": 1100,
+     "train_bytes": 303563,
+     "feedback_records": 6887,
+     "eval_records": 10549,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.054925
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g0.dict",
+      "bytes": 3057,
+      "dict_id": 32771,
+      "sha256": "ce69e3a7952c41a8eb85319b848e3db7369611fd60e96ccaa8326b600b46560f"
+     },
+     "eval": {
+      "n_records": 10549,
+      "raw_bytes": 2937018,
+      "compressed_bytes": 676652,
+      "frame_header_bytes": 92666,
+      "compressed_bytes_excl_header": 583986,
+      "ratio": 4.340514769778261,
+      "sections": {
+       "frame_header": 92666,
+       "block_headers": 31647,
+       "literals_section": 373835,
+       "sequences_section": 178504
+      },
+      "literal_bytes_regenerated": 600244
+     }
+    },
+    {
+     "group": "openstack/nova-compute",
+     "n_members": 1,
+     "members": [
+      "openstack/nova-compute"
+     ],
+     "members_sha256": "db9d870b466de783eecd27561da307534786dd59b444bdc161da80ea44401b75",
+     "mining_bytes": 8809206,
+     "dict_size": 2281,
+     "train_records": 965,
+     "train_bytes": 228024,
+     "feedback_records": 6191,
+     "eval_records": 9377,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.0534
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g1.dict",
+      "bytes": 2281,
+      "dict_id": 32769,
+      "sha256": "c4ff94b81b3ec3d1213018f34d36684df814e08109fa6d1aab41a088e6501a32"
+     },
+     "eval": {
+      "n_records": 9377,
+      "raw_bytes": 2214845,
+      "compressed_bytes": 638076,
+      "frame_header_bytes": 78340,
+      "compressed_bytes_excl_header": 559736,
+      "ratio": 3.4711303982597683,
+      "sections": {
+       "frame_header": 78340,
+       "block_headers": 28131,
+       "literals_section": 362294,
+       "sequences_section": 169311
+      },
+      "literal_bytes_regenerated": 524953
+     }
+    },
+    {
+     "group": "ssh/LabSZ",
+     "n_members": 1,
+     "members": [
+      "ssh/LabSZ"
+     ],
+     "members_sha256": "c2e2a1c7b7229765517cbd94595fc1d3998aa8cff775cf693a627af9ffa55262",
+     "mining_bytes": 8598431,
+     "dict_size": 2226,
+     "train_records": 2072,
+     "train_bytes": 222188,
+     "feedback_records": 13140,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.039103
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g2.dict",
+      "bytes": 2226,
+      "dict_id": 32770,
+      "sha256": "cffbe1800c1acc8a45ee586e394258fcf7a0472e9a59e9264570eea3b765556b"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 2317247,
+      "compressed_bytes": 1302683,
+      "frame_header_bytes": 160000,
+      "compressed_bytes_excl_header": 1142683,
+      "ratio": 1.7788264681430555,
+      "sections": {
+       "frame_header": 160000,
+       "block_headers": 60000,
+       "literals_section": 766434,
+       "sequences_section": 316249
+      },
+      "literal_bytes_regenerated": 939408
+     }
+    },
+    {
+     "group": "zookeeper/zookeeper",
+     "n_members": 1,
+     "members": [
+      "zookeeper/zookeeper"
+     ],
+     "members_sha256": "2981b5a60dfbedfc595e3c1dd7ce03d9b7231cfea4801b1ad8bc4d98c2c79b13",
+     "mining_bytes": 4113066,
+     "dict_size": 1065,
+     "train_records": 771,
+     "train_bytes": 107457,
+     "feedback_records": 4902,
+     "eval_records": 7438,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.016375
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g3.dict",
+      "bytes": 1065,
+      "dict_id": 32768,
+      "sha256": "d0458b9400ae2b380d57947a5efed4386162e33c6c221b50c221e58b24c68e02"
+     },
+     "eval": {
+      "n_records": 7438,
+      "raw_bytes": 968420,
+      "compressed_bytes": 236961,
+      "frame_header_bytes": 59504,
+      "compressed_bytes_excl_header": 177457,
+      "ratio": 4.0868328543515595,
+      "sections": {
+       "frame_header": 59504,
+       "block_headers": 22314,
+       "literals_section": 66251,
+       "sequences_section": 88892
+      },
+      "literal_bytes_regenerated": 69638
+     }
+    },
+    {
+     "group": "hdfs-v1/dfs.FSNamesystem",
+     "n_members": 1,
+     "members": [
+      "hdfs-v1/dfs.FSNamesystem"
+     ],
+     "members_sha256": "9a7ebb2a50c0666815dab87485e3c863d12b32f338df1d539ebb8039f7ac3cda",
+     "mining_bytes": 3780918,
+     "dict_size": 1024,
+     "train_records": 669,
+     "train_bytes": 103065,
+     "feedback_records": 4032,
+     "eval_records": 6444,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.01485
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g4.dict",
+      "bytes": 1024,
+      "dict_id": 32772,
+      "sha256": "78c197ca65383b227abb2509fc8f312780bdb5de0c6befee57a9e747ae0250ee"
+     },
+     "eval": {
+      "n_records": 6444,
+      "raw_bytes": 999265,
+      "compressed_bytes": 308103,
+      "frame_header_bytes": 51552,
+      "compressed_bytes_excl_header": 256551,
+      "ratio": 3.243282278978134,
+      "sections": {
+       "frame_header": 51552,
+       "block_headers": 19332,
+       "literals_section": 139945,
+       "sequences_section": 97274
+      },
+      "literal_bytes_regenerated": 240815
+     }
+    },
+    {
+     "group": "hdfs-v1/dfs.DataNode$DataXceiver",
+     "n_members": 1,
+     "members": [
+      "hdfs-v1/dfs.DataNode$DataXceiver"
+     ],
+     "members_sha256": "2a4347873369d9ef417c908f9a555ee2960db83370dba33054a3ddb27790ac15",
+     "mining_bytes": 3322735,
+     "dict_size": 1024,
+     "train_records": 747,
+     "train_bytes": 102492,
+     "feedback_records": 1996,
+     "eval_records": 4732,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.022254
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g5.dict",
+      "bytes": 1024,
+      "dict_id": 32773,
+      "sha256": "be6b8ed4a0c74eeb513ea164e0cd602ff1f6946ffcd94a1db5e6b835ff78c41d"
+     },
+     "eval": {
+      "n_records": 4732,
+      "raw_bytes": 659945,
+      "compressed_bytes": 247081,
+      "frame_header_bytes": 37856,
+      "compressed_bytes_excl_header": 209225,
+      "ratio": 2.670966201367163,
+      "sections": {
+       "frame_header": 37856,
+       "block_headers": 14196,
+       "literals_section": 130671,
+       "sequences_section": 64358
+      },
+      "literal_bytes_regenerated": 242147
+     }
+    },
+    {
+     "group": "hdfs-v1/dfs.DataNode$PacketResponder",
+     "n_members": 1,
+     "members": [
+      "hdfs-v1/dfs.DataNode$PacketResponder"
+     ],
+     "members_sha256": "8a77527ef16958e19bbef9460347231821a91e764c451c525cde0eee7ed6216f",
+     "mining_bytes": 2806436,
+     "dict_size": 1024,
+     "train_records": 829,
+     "train_bytes": 102719,
+     "feedback_records": 3860,
+     "eval_records": 6664,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.020378
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g6.dict",
+      "bytes": 1024,
+      "dict_id": 32774,
+      "sha256": "f201e1f3c077e0c287b774f4824e5bcb0e4634eacf496855851733a5393eb3d4"
+     },
+     "eval": {
+      "n_records": 6664,
+      "raw_bytes": 828382,
+      "compressed_bytes": 297996,
+      "frame_header_bytes": 53312,
+      "compressed_bytes_excl_header": 244684,
+      "ratio": 2.7798426824521134,
+      "sections": {
+       "frame_header": 53312,
+       "block_headers": 19992,
+       "literals_section": 136305,
+       "sequences_section": 88387
+      },
+      "literal_bytes_regenerated": 239736
+     }
+    },
+    {
+     "group": "mac/authorMacBook-Pro",
+     "n_members": 1,
+     "members": [
+      "mac/authorMacBook-Pro"
+     ],
+     "members_sha256": "466c130a4bc2cd6dc447410f0e815bc2f1a5a4826c851e697fb9373823734ca0",
+     "mining_bytes": 2246750,
+     "dict_size": 1024,
+     "train_records": 692,
+     "train_bytes": 106837,
+     "feedback_records": 577,
+     "eval_records": 1819,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.01937
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g7.dict",
+      "bytes": 1024,
+      "dict_id": 32775,
+      "sha256": "136ed2dd4d834cde932fa32768d2ddb3ce286e457ab8d20a3d51d913d998b943"
+     },
+     "eval": {
+      "n_records": 1819,
+      "raw_bytes": 312190,
+      "compressed_bytes": 167656,
+      "frame_header_bytes": 14770,
+      "compressed_bytes_excl_header": 152886,
+      "ratio": 1.8620866536240874,
+      "sections": {
+       "frame_header": 14770,
+       "block_headers": 5457,
+       "literals_section": 111609,
+       "sequences_section": 35820
+      },
+      "literal_bytes_regenerated": 147569
+     }
+    },
+    {
+     "group": "healthapp/Step_SPUtils",
+     "n_members": 1,
+     "members": [
+      "healthapp/Step_SPUtils"
+     ],
+     "members_sha256": "0d38bc164e740e1ea720efc75c359dccaf6a5338ce9e56756232e248ac7ae55e",
+     "mining_bytes": 2174672,
+     "dict_size": 1024,
+     "train_records": 851,
+     "train_bytes": 102532,
+     "feedback_records": 2861,
+     "eval_records": 4140,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32776,
+       "train_seconds": 0.018283
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g8.dict",
+      "bytes": 1024,
+      "dict_id": 32776,
+      "sha256": "c4ff3ba3a867ee85a88cf13c820a81c0427ad59ff979c38a5334b8ae24b775dc"
+     },
+     "eval": {
+      "n_records": 4140,
+      "raw_bytes": 507550,
+      "compressed_bytes": 221316,
+      "frame_header_bytes": 33120,
+      "compressed_bytes_excl_header": 188196,
+      "ratio": 2.2933271882737807,
+      "sections": {
+       "frame_header": 33120,
+       "block_headers": 12420,
+       "literals_section": 115284,
+       "sequences_section": 60492
+      },
+      "literal_bytes_regenerated": 205461
+     }
+    },
+    {
+     "group": "apache/apache",
+     "n_members": 1,
+     "members": [
+      "apache/apache"
+     ],
+     "members_sha256": "0a4528c6fc96de4a034a59ec01eb6b8165d6180d29c5c8e7aa54a23ca7a4916e",
+     "mining_bytes": 2092018,
+     "dict_size": 1024,
+     "train_records": 1106,
+     "train_bytes": 101990,
+     "feedback_records": 3704,
+     "eval_records": 5648,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32777,
+       "train_seconds": 0.018035
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g9.dict",
+      "bytes": 1024,
+      "dict_id": 32777,
+      "sha256": "cb569b0ab1193c489475655196f51b466904b1b50dba05e7cd9d38680e5bd63c"
+     },
+     "eval": {
+      "n_records": 5648,
+      "raw_bytes": 480554,
+      "compressed_bytes": 231637,
+      "frame_header_bytes": 45184,
+      "compressed_bytes_excl_header": 186453,
+      "ratio": 2.074599481084628,
+      "sections": {
+       "frame_header": 45184,
+       "block_headers": 16944,
+       "literals_section": 105923,
+       "sequences_section": 63586
+      },
+      "literal_bytes_regenerated": 130473
+     }
+    },
+    {
+     "group": "healthapp/Step_LSC",
+     "n_members": 1,
+     "members": [
+      "healthapp/Step_LSC"
+     ],
+     "members_sha256": "c3f17ee5bf22924c6b2773284f89ab72c08cda1d8cc2e135c6f3fedc658d803a",
+     "mining_bytes": 1736800,
+     "dict_size": 1024,
+     "train_records": 1467,
+     "train_bytes": 102375,
+     "feedback_records": 4627,
+     "eval_records": 7486,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32778,
+       "train_seconds": 0.025048
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g10.dict",
+      "bytes": 1024,
+      "dict_id": 32778,
+      "sha256": "a06f12a53a657824fad3a11a3487787d0794f3b61528e71426bf6dca7ff33bd1"
+     },
+     "eval": {
+      "n_records": 7486,
+      "raw_bytes": 526350,
+      "compressed_bytes": 272481,
+      "frame_header_bytes": 59888,
+      "compressed_bytes_excl_header": 212593,
+      "ratio": 1.9316943199709338,
+      "sections": {
+       "frame_header": 59888,
+       "block_headers": 22458,
+       "literals_section": 100016,
+       "sequences_section": 90119
+      },
+      "literal_bytes_regenerated": 137684
+     }
+    },
+    {
+     "group": "healthapp/Step_ExtSDM",
+     "n_members": 1,
+     "members": [
+      "healthapp/Step_ExtSDM"
+     ],
+     "members_sha256": "d1780ba7eb87bc4fdfe35a129715518ebf7c33bd1ca7528affcfb4d1fbaf333a",
+     "mining_bytes": 1548164,
+     "dict_size": 1024,
+     "train_records": 1171,
+     "train_bytes": 102353,
+     "feedback_records": 2798,
+     "eval_records": 4079,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32779,
+       "train_seconds": 0.020717
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g11.dict",
+      "bytes": 1024,
+      "dict_id": 32779,
+      "sha256": "ca24e90dc11269fe6e5312b8b6f8db73c08167df1acdc031cd7ca1f5b5b4eec1"
+     },
+     "eval": {
+      "n_records": 4079,
+      "raw_bytes": 356161,
+      "compressed_bytes": 137772,
+      "frame_header_bytes": 32632,
+      "compressed_bytes_excl_header": 105140,
+      "ratio": 2.5851479255581684,
+      "sections": {
+       "frame_header": 32632,
+       "block_headers": 12237,
+       "literals_section": 46250,
+       "sequences_section": 46653
+      },
+      "literal_bytes_regenerated": 64521
+     }
+    },
+    {
+     "group": "mac/calvisitor-10-105-163-202",
+     "n_members": 1,
+     "members": [
+      "mac/calvisitor-10-105-163-202"
+     ],
+     "members_sha256": "60779ec48687d0fee074e583b4975834677cdc23ebe11aeac03edac613e56ec8",
+     "mining_bytes": 1196511,
+     "dict_size": 1024,
+     "train_records": 650,
+     "train_bytes": 101697,
+     "feedback_records": 0,
+     "eval_records": 0,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32780,
+       "train_seconds": 0.02212
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g12.dict",
+      "bytes": 1024,
+      "dict_id": 32780,
+      "sha256": "df7e893ecea676bbc7575417de21ab6f27a8270bc340363b42b33b94bccd0e61"
+     },
+     "eval": {
+      "n_records": 0,
+      "raw_bytes": 0,
+      "compressed_bytes": 0,
+      "frame_header_bytes": 0,
+      "compressed_bytes_excl_header": 0,
+      "ratio": null,
+      "sections": {
+       "frame_header": 0,
+       "block_headers": 0,
+       "literals_section": 0,
+       "sequences_section": 0
+      },
+      "literal_bytes_regenerated": 0
+     }
+    },
+    {
+     "group": "android-v1/SDK",
+     "n_members": 1,
+     "members": [
+      "android-v1/SDK"
+     ],
+     "members_sha256": "05afb7cedd95a93a2873a67a6066326dbe853b69cdedbf9d2095fa0b2d2961a1",
+     "mining_bytes": 1063605,
+     "dict_size": 1024,
+     "train_records": 808,
+     "train_bytes": 101688,
+     "feedback_records": 1459,
+     "eval_records": 1910,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32781,
+       "train_seconds": 0.01894
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g13.dict",
+      "bytes": 1024,
+      "dict_id": 32781,
+      "sha256": "c59b014ff9679a194ebb3eff9a3288e432a2fa2ec0c131b4c10a50965cbbe076"
+     },
+     "eval": {
+      "n_records": 1910,
+      "raw_bytes": 238493,
+      "compressed_bytes": 97452,
+      "frame_header_bytes": 15338,
+      "compressed_bytes_excl_header": 82114,
+      "ratio": 2.4472868694331567,
+      "sections": {
+       "frame_header": 15338,
+       "block_headers": 5730,
+       "literals_section": 41962,
+       "sequences_section": 34422
+      },
+      "literal_bytes_regenerated": 54319
+     }
+    },
+    {
+     "group": "mac/calvisitor-10-105-160-95",
+     "n_members": 1,
+     "members": [
+      "mac/calvisitor-10-105-160-95"
+     ],
+     "members_sha256": "40b0cba14d2b43faae8a7738fce32f86bffda7c5ef7d2a933c277a4224e3b060",
+     "mining_bytes": 1031498,
+     "dict_size": 1024,
+     "train_records": 695,
+     "train_bytes": 104235,
+     "feedback_records": 0,
+     "eval_records": 0,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32782,
+       "train_seconds": 0.016797
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g14.dict",
+      "bytes": 1024,
+      "dict_id": 32782,
+      "sha256": "e4fe8d36ee63722cc8d88b2c4e265a870e952b0f7dd84466e6b5d3bd1bf3e20d"
+     },
+     "eval": {
+      "n_records": 0,
+      "raw_bytes": 0,
+      "compressed_bytes": 0,
+      "frame_header_bytes": 0,
+      "compressed_bytes_excl_header": 0,
+      "ratio": null,
+      "sections": {
+       "frame_header": 0,
+       "block_headers": 0,
+       "literals_section": 0,
+       "sequences_section": 0
+      },
+      "literal_bytes_regenerated": 0
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 31774,
+     "members": [
+      "hadoop/application_1445144423722_0020/container_1445144423722_0020_01_000001",
+      "hadoop/application_1445144423722_0023/container_1445144423722_0023_01_000001",
+      "linux/combo",
+      "hpc/Interconnect-0N00",
+      "hdfs-v1/dfs.FSDataset",
+      "bgl/R30-M0-N9-C:J16-U01",
+      "proxifier/chrome.exe",
+      "hadoop/application_1445062781478_0017/container_1445062781478_0017_01_000001",
+      "healthapp/Step_StandReportReceiver",
+      "mac/airbears2-10-142-110-255",
+      "android-v1/PowerManagerService",
+      "mac/calvisitor-10-105-160-237",
+      "spark/application_1485248649253_0121/container_1485248649253_0121_01_000014",
+      "bgl/R02-M1-N0-C:J12-U11",
+      "hpc/node-D0",
+      "hadoop/application_1445094324383_0005/container_1445094324383_0005_01_000001",
+      "hpc/gige7",
+      "hadoop/application_1445087491445_0003/container_1445087491445_0003_01_000001",
+      "android-v1/HwCustMobileSignalControllerImpl",
+      "hpc/node-D7",
+      "hadoop/application_1445087491445_0002/container_1445087491445_0002_01_000001",
+      "android-v1/HwSignalClusterView",
+      "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001",
+      "hadoop/application_1445094324383_0004/container_1445094324383_0004_01_000001",
+      "hadoop/application_1445087491445_0001/container_1445087491445_0001_01_000001",
+      "healthapp/HiH_HiSyncControl",
+      "android-v1/NetworkController.MobileSignalController(0)",
+      "mac/calvisitor-10-105-162-105",
+      "hadoop/application_1445087491445_0004/container_1445087491445_0004_01_000001",
+      "healthapp/HiH_DataStatManager",
+      "hadoop/application_1445087491445_0005/container_1445087491445_0005_01_000001",
+      "hadoop/application_1445094324383_0002/container_1445094324383_0002_01_000001",
+      "android-v1/wpa_supplicant",
+      "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001",
+      "hadoop/application_1445087491445_0010/container_1445087491445_0010_01_000001",
+      "mac/calvisitor-10-105-161-225",
+      "mac/calvisitor-10-105-160-184",
+      "android-v1/HwMobileSignalController",
+      "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000001",
+      "hadoop/application_1445062781478_0018/container_1445062781478_0018_01_000001",
+      "hadoop/application_1445076437777_0003/container_1445076437777_0003_01_000001",
+      "hadoop/application_1445062781478_0014/container_1445062781478_0014_01_000001",
+      "android-v1/ActivityManager",
+      "spark/application_1485248649253_0111/container_1485248649253_0111_01_000002",
+      "android-v1/PowerManager_screenOn",
+      "hadoop/application_1445062781478_0015/container_1445062781478_0015_01_000001",
+      "spark/application_1485248649253_0110/container_1485248649253_0110_02_000009",
+      "hpc/full",
+      "hadoop/application_1445087491445_0009/container_1445087491445_0009_01_000001",
+      "mac/calvisitor-10-105-162-32"
+     ],
+     "members_sha256": "dedc89f255ef31a22c56c6534b18d83218d32211a35d5ff1eeb5df7480e55333",
+     "mining_bytes": 49716659,
+     "dict_size": 12875,
+     "train_records": 11799,
+     "train_bytes": 1284182,
+     "feedback_records": 80320,
+     "eval_records": 119219,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32783,
+       "train_seconds": 0.192092
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-total/g15.dict",
+      "bytes": 12875,
+      "dict_id": 32783,
+      "sha256": "05f951da589dc933440d1f73e1160f7955c140476965fed05fcdb895a5759ff3"
+     },
+     "eval": {
+      "n_records": 119219,
+      "raw_bytes": 12299091,
+      "compressed_bytes": 7302237,
+      "frame_header_bytes": 955652,
+      "compressed_bytes_excl_header": 6346585,
+      "ratio": 1.684290854980467,
+      "sections": {
+       "frame_header": 955652,
+       "block_headers": 357657,
+       "literals_section": 3478035,
+       "sequences_section": 2510893
+      },
+      "literal_bytes_regenerated": 4399514
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-source16-equal",
+   "training": "mining",
+   "grouping": "source:16",
+   "budget": "equal",
+   "n_groups": 16,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 13181493,
+   "raw_bytes": 25645511,
+   "n_records": 209505,
+   "seconds": 2.1,
+   "groups": [
+    {
+     "group": "openstack/nova-api",
+     "n_members": 1,
+     "members": [
+      "openstack/nova-api"
+     ],
+     "members_sha256": "68e02ee6ebdae2ed642167097a71cbb3ecb2090535cf115d7661c3dd19edbd95",
+     "mining_bytes": 11808582,
+     "dict_size": 2048,
+     "train_records": 737,
+     "train_bytes": 207643,
+     "feedback_records": 6887,
+     "eval_records": 10549,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.045041
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g0.dict",
+      "bytes": 2048,
+      "dict_id": 32769,
+      "sha256": "aa2ffae7ad18c7d3372bc1d664d896f394ba8563f982b18bba5ea0fb289f2715"
+     },
+     "eval": {
+      "n_records": 10549,
+      "raw_bytes": 2937018,
+      "compressed_bytes": 680976,
+      "frame_header_bytes": 92666,
+      "compressed_bytes_excl_header": 588310,
+      "ratio": 4.312953760484951,
+      "sections": {
+       "frame_header": 92666,
+       "block_headers": 31647,
+       "literals_section": 378725,
+       "sequences_section": 177938
+      },
+      "literal_bytes_regenerated": 606246
+     }
+    },
+    {
+     "group": "openstack/nova-compute",
+     "n_members": 1,
+     "members": [
+      "openstack/nova-compute"
+     ],
+     "members_sha256": "db9d870b466de783eecd27561da307534786dd59b444bdc161da80ea44401b75",
+     "mining_bytes": 8809206,
+     "dict_size": 2048,
+     "train_records": 867,
+     "train_bytes": 205019,
+     "feedback_records": 6191,
+     "eval_records": 9377,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.030174
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g1.dict",
+      "bytes": 2048,
+      "dict_id": 32768,
+      "sha256": "1698edcdb29459f5d50db7419636ca050b0185a94753efc08f31a1e4fa57112f"
+     },
+     "eval": {
+      "n_records": 9377,
+      "raw_bytes": 2214845,
+      "compressed_bytes": 667125,
+      "frame_header_bytes": 78340,
+      "compressed_bytes_excl_header": 588785,
+      "ratio": 3.319985010305415,
+      "sections": {
+       "frame_header": 78340,
+       "block_headers": 28131,
+       "literals_section": 400614,
+       "sequences_section": 160040
+      },
+      "literal_bytes_regenerated": 572514
+     }
+    },
+    {
+     "group": "ssh/LabSZ",
+     "n_members": 1,
+     "members": [
+      "ssh/LabSZ"
+     ],
+     "members_sha256": "c2e2a1c7b7229765517cbd94595fc1d3998aa8cff775cf693a627af9ffa55262",
+     "mining_bytes": 8598431,
+     "dict_size": 2048,
+     "train_records": 1906,
+     "train_bytes": 206025,
+     "feedback_records": 13140,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.053038
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g2.dict",
+      "bytes": 2048,
+      "dict_id": 32770,
+      "sha256": "a95f32843e5af8dcdd91b9a7dc89c77cd74d2e9d00e9755f5647b011810afa80"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 2317247,
+      "compressed_bytes": 1201426,
+      "frame_header_bytes": 160000,
+      "compressed_bytes_excl_header": 1041426,
+      "ratio": 1.9287471721104754,
+      "sections": {
+       "frame_header": 160000,
+       "block_headers": 60000,
+       "literals_section": 682138,
+       "sequences_section": 299288
+      },
+      "literal_bytes_regenerated": 845207
+     }
+    },
+    {
+     "group": "zookeeper/zookeeper",
+     "n_members": 1,
+     "members": [
+      "zookeeper/zookeeper"
+     ],
+     "members_sha256": "2981b5a60dfbedfc595e3c1dd7ce03d9b7231cfea4801b1ad8bc4d98c2c79b13",
+     "mining_bytes": 4113066,
+     "dict_size": 2048,
+     "train_records": 1482,
+     "train_bytes": 205199,
+     "feedback_records": 4902,
+     "eval_records": 7438,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.032463
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g3.dict",
+      "bytes": 2048,
+      "dict_id": 32771,
+      "sha256": "617ef62588ee4fe3fe9fe6c09303f12ff231a9a5a9082cf72173b718651e5939"
+     },
+     "eval": {
+      "n_records": 7438,
+      "raw_bytes": 968420,
+      "compressed_bytes": 245685,
+      "frame_header_bytes": 59504,
+      "compressed_bytes_excl_header": 186181,
+      "ratio": 3.941713983352667,
+      "sections": {
+       "frame_header": 59504,
+       "block_headers": 22314,
+       "literals_section": 70296,
+       "sequences_section": 93571
+      },
+      "literal_bytes_regenerated": 82093
+     }
+    },
+    {
+     "group": "hdfs-v1/dfs.FSNamesystem",
+     "n_members": 1,
+     "members": [
+      "hdfs-v1/dfs.FSNamesystem"
+     ],
+     "members_sha256": "9a7ebb2a50c0666815dab87485e3c863d12b32f338df1d539ebb8039f7ac3cda",
+     "mining_bytes": 3780918,
+     "dict_size": 2048,
+     "train_records": 1337,
+     "train_bytes": 204807,
+     "feedback_records": 4032,
+     "eval_records": 6444,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.030472
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g4.dict",
+      "bytes": 2048,
+      "dict_id": 32772,
+      "sha256": "c1a2a89e69359f6ff7c60986b2d1a63d8184986bc4dfd7a5d8005db346ba0095"
+     },
+     "eval": {
+      "n_records": 6444,
+      "raw_bytes": 999265,
+      "compressed_bytes": 312830,
+      "frame_header_bytes": 51552,
+      "compressed_bytes_excl_header": 261278,
+      "ratio": 3.1942748457628745,
+      "sections": {
+       "frame_header": 51552,
+       "block_headers": 19332,
+       "literals_section": 133780,
+       "sequences_section": 108166
+      },
+      "literal_bytes_regenerated": 222580
+     }
+    },
+    {
+     "group": "hdfs-v1/dfs.DataNode$DataXceiver",
+     "n_members": 1,
+     "members": [
+      "hdfs-v1/dfs.DataNode$DataXceiver"
+     ],
+     "members_sha256": "2a4347873369d9ef417c908f9a555ee2960db83370dba33054a3ddb27790ac15",
+     "mining_bytes": 3322735,
+     "dict_size": 2048,
+     "train_records": 1494,
+     "train_bytes": 204715,
+     "feedback_records": 1996,
+     "eval_records": 4732,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.03457
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g5.dict",
+      "bytes": 2048,
+      "dict_id": 32773,
+      "sha256": "601b2b73d900fae0e89425790e7c416d17a7b3e9ace56a641703b93e208acabb"
+     },
+     "eval": {
+      "n_records": 4732,
+      "raw_bytes": 659945,
+      "compressed_bytes": 252743,
+      "frame_header_bytes": 37856,
+      "compressed_bytes_excl_header": 214887,
+      "ratio": 2.6111306742422142,
+      "sections": {
+       "frame_header": 37856,
+       "block_headers": 14196,
+       "literals_section": 115121,
+       "sequences_section": 85570
+      },
+      "literal_bytes_regenerated": 206491
+     }
+    },
+    {
+     "group": "hdfs-v1/dfs.DataNode$PacketResponder",
+     "n_members": 1,
+     "members": [
+      "hdfs-v1/dfs.DataNode$PacketResponder"
+     ],
+     "members_sha256": "8a77527ef16958e19bbef9460347231821a91e764c451c525cde0eee7ed6216f",
+     "mining_bytes": 2806436,
+     "dict_size": 2048,
+     "train_records": 1657,
+     "train_bytes": 204972,
+     "feedback_records": 3860,
+     "eval_records": 6664,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.03358
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g6.dict",
+      "bytes": 2048,
+      "dict_id": 32774,
+      "sha256": "67f7fe8d9953829889c002bcd4e00e78be6f9ece6711895476b9cbbd17907a41"
+     },
+     "eval": {
+      "n_records": 6664,
+      "raw_bytes": 828382,
+      "compressed_bytes": 295947,
+      "frame_header_bytes": 53312,
+      "compressed_bytes_excl_header": 242635,
+      "ratio": 2.799089026075615,
+      "sections": {
+       "frame_header": 53312,
+       "block_headers": 19992,
+       "literals_section": 131255,
+       "sequences_section": 91388
+      },
+      "literal_bytes_regenerated": 224188
+     }
+    },
+    {
+     "group": "mac/authorMacBook-Pro",
+     "n_members": 1,
+     "members": [
+      "mac/authorMacBook-Pro"
+     ],
+     "members_sha256": "466c130a4bc2cd6dc447410f0e815bc2f1a5a4826c851e697fb9373823734ca0",
+     "mining_bytes": 2246750,
+     "dict_size": 2048,
+     "train_records": 1383,
+     "train_bytes": 209965,
+     "feedback_records": 577,
+     "eval_records": 1819,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.055914
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g7.dict",
+      "bytes": 2048,
+      "dict_id": 32775,
+      "sha256": "13e2f50df52678004f4e8d3a4227a4ed1612a39750ba62949b363de588dd1725"
+     },
+     "eval": {
+      "n_records": 1819,
+      "raw_bytes": 312190,
+      "compressed_bytes": 155989,
+      "frame_header_bytes": 14770,
+      "compressed_bytes_excl_header": 141219,
+      "ratio": 2.001359070190847,
+      "sections": {
+       "frame_header": 14770,
+       "block_headers": 5457,
+       "literals_section": 92979,
+       "sequences_section": 42783
+      },
+      "literal_bytes_regenerated": 121585
+     }
+    },
+    {
+     "group": "healthapp/Step_SPUtils",
+     "n_members": 1,
+     "members": [
+      "healthapp/Step_SPUtils"
+     ],
+     "members_sha256": "0d38bc164e740e1ea720efc75c359dccaf6a5338ce9e56756232e248ac7ae55e",
+     "mining_bytes": 2174672,
+     "dict_size": 2048,
+     "train_records": 1702,
+     "train_bytes": 204970,
+     "feedback_records": 2861,
+     "eval_records": 4140,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32776,
+       "train_seconds": 0.03726
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g8.dict",
+      "bytes": 2048,
+      "dict_id": 32776,
+      "sha256": "06e04e49d605faacdc0193ec34c355b7fcf4689a140738776da08b09746e568a"
+     },
+     "eval": {
+      "n_records": 4140,
+      "raw_bytes": 507550,
+      "compressed_bytes": 222765,
+      "frame_header_bytes": 33120,
+      "compressed_bytes_excl_header": 189645,
+      "ratio": 2.2784099836150205,
+      "sections": {
+       "frame_header": 33120,
+       "block_headers": 12420,
+       "literals_section": 116194,
+       "sequences_section": 61031
+      },
+      "literal_bytes_regenerated": 208569
+     }
+    },
+    {
+     "group": "apache/apache",
+     "n_members": 1,
+     "members": [
+      "apache/apache"
+     ],
+     "members_sha256": "0a4528c6fc96de4a034a59ec01eb6b8165d6180d29c5c8e7aa54a23ca7a4916e",
+     "mining_bytes": 2092018,
+     "dict_size": 2048,
+     "train_records": 2212,
+     "train_bytes": 204421,
+     "feedback_records": 3704,
+     "eval_records": 5648,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32777,
+       "train_seconds": 0.036832
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g9.dict",
+      "bytes": 2048,
+      "dict_id": 32777,
+      "sha256": "93a0c7c9fd297fd01e289ba8fed3c57d4a1ad8d08df92a42e2d78f3df55b76ff"
+     },
+     "eval": {
+      "n_records": 5648,
+      "raw_bytes": 480554,
+      "compressed_bytes": 228570,
+      "frame_header_bytes": 45184,
+      "compressed_bytes_excl_header": 183386,
+      "ratio": 2.102436890230564,
+      "sections": {
+       "frame_header": 45184,
+       "block_headers": 16944,
+       "literals_section": 97005,
+       "sequences_section": 69437
+      },
+      "literal_bytes_regenerated": 118556
+     }
+    },
+    {
+     "group": "healthapp/Step_LSC",
+     "n_members": 1,
+     "members": [
+      "healthapp/Step_LSC"
+     ],
+     "members_sha256": "c3f17ee5bf22924c6b2773284f89ab72c08cda1d8cc2e135c6f3fedc658d803a",
+     "mining_bytes": 1736800,
+     "dict_size": 2048,
+     "train_records": 2933,
+     "train_bytes": 204455,
+     "feedback_records": 4627,
+     "eval_records": 7486,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32778,
+       "train_seconds": 0.061735
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g10.dict",
+      "bytes": 2048,
+      "dict_id": 32778,
+      "sha256": "7001f690eee1f6e51ab016f5ec44f2601a44720e748581c29b0a2708f4da4b35"
+     },
+     "eval": {
+      "n_records": 7486,
+      "raw_bytes": 526350,
+      "compressed_bytes": 271268,
+      "frame_header_bytes": 59888,
+      "compressed_bytes_excl_header": 211380,
+      "ratio": 1.9403320701299085,
+      "sections": {
+       "frame_header": 59888,
+       "block_headers": 22458,
+       "literals_section": 97723,
+       "sequences_section": 91199
+      },
+      "literal_bytes_regenerated": 133778
+     }
+    },
+    {
+     "group": "healthapp/Step_ExtSDM",
+     "n_members": 1,
+     "members": [
+      "healthapp/Step_ExtSDM"
+     ],
+     "members_sha256": "d1780ba7eb87bc4fdfe35a129715518ebf7c33bd1ca7528affcfb4d1fbaf333a",
+     "mining_bytes": 1548164,
+     "dict_size": 2048,
+     "train_records": 2342,
+     "train_bytes": 204803,
+     "feedback_records": 2798,
+     "eval_records": 4079,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32779,
+       "train_seconds": 0.037503
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g11.dict",
+      "bytes": 2048,
+      "dict_id": 32779,
+      "sha256": "8d064bddaebb572ab783cbc16263ab073d3b6fc5a2564920fa906a4f4a28109c"
+     },
+     "eval": {
+      "n_records": 4079,
+      "raw_bytes": 356161,
+      "compressed_bytes": 136085,
+      "frame_header_bytes": 32632,
+      "compressed_bytes_excl_header": 103453,
+      "ratio": 2.6171951353933203,
+      "sections": {
+       "frame_header": 32632,
+       "block_headers": 12237,
+       "literals_section": 46444,
+       "sequences_section": 44772
+      },
+      "literal_bytes_regenerated": 62615
+     }
+    },
+    {
+     "group": "mac/calvisitor-10-105-163-202",
+     "n_members": 1,
+     "members": [
+      "mac/calvisitor-10-105-163-202"
+     ],
+     "members_sha256": "60779ec48687d0fee074e583b4975834677cdc23ebe11aeac03edac613e56ec8",
+     "mining_bytes": 1196511,
+     "dict_size": 2048,
+     "train_records": 1299,
+     "train_bytes": 203570,
+     "feedback_records": 0,
+     "eval_records": 0,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32780,
+       "train_seconds": 0.039722
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g12.dict",
+      "bytes": 2048,
+      "dict_id": 32780,
+      "sha256": "044891394d7b1cda25a5ed9285b4d28b1a9942966637ca722d5a47804950032b"
+     },
+     "eval": {
+      "n_records": 0,
+      "raw_bytes": 0,
+      "compressed_bytes": 0,
+      "frame_header_bytes": 0,
+      "compressed_bytes_excl_header": 0,
+      "ratio": null,
+      "sections": {
+       "frame_header": 0,
+       "block_headers": 0,
+       "literals_section": 0,
+       "sequences_section": 0
+      },
+      "literal_bytes_regenerated": 0
+     }
+    },
+    {
+     "group": "android-v1/SDK",
+     "n_members": 1,
+     "members": [
+      "android-v1/SDK"
+     ],
+     "members_sha256": "05afb7cedd95a93a2873a67a6066326dbe853b69cdedbf9d2095fa0b2d2961a1",
+     "mining_bytes": 1063605,
+     "dict_size": 2048,
+     "train_records": 1615,
+     "train_bytes": 201519,
+     "feedback_records": 1459,
+     "eval_records": 1910,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32781,
+       "train_seconds": 0.035828
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g13.dict",
+      "bytes": 2048,
+      "dict_id": 32781,
+      "sha256": "e3068897264850d66e0d519d016f016f26c712ab0086b58c51501248bd826f75"
+     },
+     "eval": {
+      "n_records": 1910,
+      "raw_bytes": 238493,
+      "compressed_bytes": 111472,
+      "frame_header_bytes": 15338,
+      "compressed_bytes_excl_header": 96134,
+      "ratio": 2.1394879431606144,
+      "sections": {
+       "frame_header": 15338,
+       "block_headers": 5730,
+       "literals_section": 48917,
+       "sequences_section": 41487
+      },
+      "literal_bytes_regenerated": 64889
+     }
+    },
+    {
+     "group": "mac/calvisitor-10-105-160-95",
+     "n_members": 1,
+     "members": [
+      "mac/calvisitor-10-105-160-95"
+     ],
+     "members_sha256": "40b0cba14d2b43faae8a7738fce32f86bffda7c5ef7d2a933c277a4224e3b060",
+     "mining_bytes": 1031498,
+     "dict_size": 2048,
+     "train_records": 1390,
+     "train_bytes": 204017,
+     "feedback_records": 0,
+     "eval_records": 0,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32782,
+       "train_seconds": 0.036146
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g14.dict",
+      "bytes": 2048,
+      "dict_id": 32782,
+      "sha256": "a5e8d0c8d946bd6a7fdbec979a084345c1fa4ba5ebebb051f98c9ee54e3bb810"
+     },
+     "eval": {
+      "n_records": 0,
+      "raw_bytes": 0,
+      "compressed_bytes": 0,
+      "frame_header_bytes": 0,
+      "compressed_bytes_excl_header": 0,
+      "ratio": null,
+      "sections": {
+       "frame_header": 0,
+       "block_headers": 0,
+       "literals_section": 0,
+       "sequences_section": 0
+      },
+      "literal_bytes_regenerated": 0
+     }
+    },
+    {
+     "group": "*rest*",
+     "n_members": 31774,
+     "members": [
+      "hadoop/application_1445144423722_0020/container_1445144423722_0020_01_000001",
+      "hadoop/application_1445144423722_0023/container_1445144423722_0023_01_000001",
+      "linux/combo",
+      "hpc/Interconnect-0N00",
+      "hdfs-v1/dfs.FSDataset",
+      "bgl/R30-M0-N9-C:J16-U01",
+      "proxifier/chrome.exe",
+      "hadoop/application_1445062781478_0017/container_1445062781478_0017_01_000001",
+      "healthapp/Step_StandReportReceiver",
+      "mac/airbears2-10-142-110-255",
+      "android-v1/PowerManagerService",
+      "mac/calvisitor-10-105-160-237",
+      "spark/application_1485248649253_0121/container_1485248649253_0121_01_000014",
+      "bgl/R02-M1-N0-C:J12-U11",
+      "hpc/node-D0",
+      "hadoop/application_1445094324383_0005/container_1445094324383_0005_01_000001",
+      "hpc/gige7",
+      "hadoop/application_1445087491445_0003/container_1445087491445_0003_01_000001",
+      "android-v1/HwCustMobileSignalControllerImpl",
+      "hpc/node-D7",
+      "hadoop/application_1445087491445_0002/container_1445087491445_0002_01_000001",
+      "android-v1/HwSignalClusterView",
+      "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001",
+      "hadoop/application_1445094324383_0004/container_1445094324383_0004_01_000001",
+      "hadoop/application_1445087491445_0001/container_1445087491445_0001_01_000001",
+      "healthapp/HiH_HiSyncControl",
+      "android-v1/NetworkController.MobileSignalController(0)",
+      "mac/calvisitor-10-105-162-105",
+      "hadoop/application_1445087491445_0004/container_1445087491445_0004_01_000001",
+      "healthapp/HiH_DataStatManager",
+      "hadoop/application_1445087491445_0005/container_1445087491445_0005_01_000001",
+      "hadoop/application_1445094324383_0002/container_1445094324383_0002_01_000001",
+      "android-v1/wpa_supplicant",
+      "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001",
+      "hadoop/application_1445087491445_0010/container_1445087491445_0010_01_000001",
+      "mac/calvisitor-10-105-161-225",
+      "mac/calvisitor-10-105-160-184",
+      "android-v1/HwMobileSignalController",
+      "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000001",
+      "hadoop/application_1445062781478_0018/container_1445062781478_0018_01_000001",
+      "hadoop/application_1445076437777_0003/container_1445076437777_0003_01_000001",
+      "hadoop/application_1445062781478_0014/container_1445062781478_0014_01_000001",
+      "android-v1/ActivityManager",
+      "spark/application_1485248649253_0111/container_1485248649253_0111_01_000002",
+      "android-v1/PowerManager_screenOn",
+      "hadoop/application_1445062781478_0015/container_1445062781478_0015_01_000001",
+      "spark/application_1485248649253_0110/container_1485248649253_0110_02_000009",
+      "hpc/full",
+      "hadoop/application_1445087491445_0009/container_1445087491445_0009_01_000001",
+      "mac/calvisitor-10-105-162-32"
+     ],
+     "members_sha256": "dedc89f255ef31a22c56c6534b18d83218d32211a35d5ff1eeb5df7480e55333",
+     "mining_bytes": 49716659,
+     "dict_size": 2048,
+     "train_records": 1877,
+     "train_bytes": 204819,
+     "feedback_records": 80320,
+     "eval_records": 119219,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32783,
+       "train_seconds": 0.050931
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-source16-equal/g15.dict",
+      "bytes": 2048,
+      "dict_id": 32783,
+      "sha256": "a40cab20be7b433dc72e24fc31af4ee8803a5c00283a8782d70faf658e336ef6"
+     },
+     "eval": {
+      "n_records": 119219,
+      "raw_bytes": 12299091,
+      "compressed_bytes": 8398612,
+      "frame_header_bytes": 955652,
+      "compressed_bytes_excl_header": 7442960,
+      "ratio": 1.4644194778851554,
+      "sections": {
+       "frame_header": 955652,
+       "block_headers": 357657,
+       "literals_section": 5346999,
+       "sequences_section": 1738304
+      },
+      "literal_bytes_regenerated": 7108890
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-host-total",
+   "training": "mining",
+   "grouping": "host",
+   "budget": "total",
+   "n_groups": 14,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 11862024,
+   "raw_bytes": 25645511,
+   "n_records": 209505,
+   "seconds": 2.8,
+   "groups": [
+    {
+     "group": "openstack",
+     "n_members": 1,
+     "members": [
+      "openstack"
+     ],
+     "members_sha256": "d460a96aa6b49db052ef9f1aac13d33e9a1dec525ed70547a8a49feb20fcdfb0",
+     "mining_bytes": 20679172,
+     "dict_size": 6029,
+     "train_records": 2333,
+     "train_bytes": 602742,
+     "feedback_records": 13122,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.105327
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-total/g0.dict",
+      "bytes": 6029,
+      "dict_id": 32771,
+      "sha256": "3723f723b1c5aa6a53f27adad123f4ab85f993e3590fa5c9bf82347b2e984aff"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 5167939,
+      "compressed_bytes": 1338464,
+      "frame_header_bytes": 171598,
+      "compressed_bytes_excl_header": 1166866,
+      "ratio": 3.861096749707127,
+      "sections": {
+       "frame_header": 171598,
+       "block_headers": 60000,
+       "literals_section": 695994,
+       "sequences_section": 410872
+      },
+      "literal_bytes_regenerated": 1057609
+     }
+    },
+    {
+     "group": "hadoop",
+     "n_members": 1,
+     "members": [
+      "hadoop"
+     ],
+     "members_sha256": "e11cf22916d69f8a99aae327c3aa930f818970903c044ba6eb7e046ee37cbc9b",
+     "mining_bytes": 11539314,
+     "dict_size": 3361,
+     "train_records": 2331,
+     "train_bytes": 339303,
+     "feedback_records": 13011,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.052666
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-total/g1.dict",
+      "bytes": 3361,
+      "dict_id": 32770,
+      "sha256": "c30bcfc358f134550b5713a5f95abcad9f1ea165cce1b38137b246585b735ccb"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 1807380,
+      "compressed_bytes": 1129813,
+      "frame_header_bytes": 160559,
+      "compressed_bytes_excl_header": 969254,
+      "ratio": 1.599716059206258,
+      "sections": {
+       "frame_header": 160559,
+       "block_headers": 60000,
+       "literals_section": 541675,
+       "sequences_section": 367579
+      },
+      "literal_bytes_regenerated": 593564
+     }
+    },
+    {
+     "group": "hdfs-v1",
+     "n_members": 1,
+     "members": [
+      "hdfs-v1"
+     ],
+     "members_sha256": "aae99005d484a640926353a7992107be0c54fc7f7c9bc3cb6847dd1218c1c167",
+     "mining_bytes": 11019928,
+     "dict_size": 3209,
+     "train_records": 2330,
+     "train_bytes": 321712,
+     "feedback_records": 13152,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.071677
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-total/g2.dict",
+      "bytes": 3209,
+      "dict_id": 32769,
+      "sha256": "b3467fd5f4cf7fbeecc4e7ae751ae1d8d04735b38ba12a551fd9b0a56c825656"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 2790576,
+      "compressed_bytes": 1001156,
+      "frame_header_bytes": 160000,
+      "compressed_bytes_excl_header": 841156,
+      "ratio": 2.787353818985253,
+      "sections": {
+       "frame_header": 160000,
+       "block_headers": 60000,
+       "literals_section": 417968,
+       "sequences_section": 363188
+      },
+      "literal_bytes_regenerated": 730833
+     }
+    },
+    {
+     "group": "bgl",
+     "n_members": 1,
+     "members": [
+      "bgl"
+     ],
+     "members_sha256": "1887f8732545ed865acbe5d26d763ea4c822874dd899617f669f009b3c67ef60",
+     "mining_bytes": 10820574,
+     "dict_size": 3151,
+     "train_records": 2330,
+     "train_bytes": 315662,
+     "feedback_records": 13106,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.063432
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-total/g3.dict",
+      "bytes": 3151,
+      "dict_id": 32768,
+      "sha256": "ea0b1c4d0356b1764bff3f470ed86b99faf4caa58c0e30fe942e80a1e57c08e5"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 2675794,
+      "compressed_bytes": 1122861,
+      "frame_header_bytes": 160035,
+      "compressed_bytes_excl_header": 962826,
+      "ratio": 2.383014460382897,
+      "sections": {
+       "frame_header": 160035,
+       "block_headers": 60000,
+       "literals_section": 478601,
+       "sequences_section": 424225
+      },
+      "literal_bytes_regenerated": 741590
+     }
+    },
+    {
+     "group": "android-v1",
+     "n_members": 1,
+     "members": [
+      "android-v1"
+     ],
+     "members_sha256": "43b78c248e67efe460b899dd5f880b84fa6114815bcc998efeccf596861788cd",
+     "mining_bytes": 9775824,
+     "dict_size": 2847,
+     "train_records": 2330,
+     "train_bytes": 283869,
+     "feedback_records": 13096,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.09404
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-total/g4.dict",
+      "bytes": 2847,
+      "dict_id": 32772,
+      "sha256": "52a21eb4cd24bd48a893c6b81d37ae680fe6a6d5baa35cdc46108db4dcde8bbf"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 2497491,
+      "compressed_bytes": 1424486,
+      "frame_header_bytes": 160943,
+      "compressed_bytes_excl_header": 1263543,
+      "ratio": 1.7532576662740105,
+      "sections": {
+       "frame_header": 160943,
+       "block_headers": 60000,
+       "literals_section": 828364,
+       "sequences_section": 375179
+      },
+      "literal_bytes_regenerated": 1064933
+     }
+    },
+    {
+     "group": "ssh",
+     "n_members": 1,
+     "members": [
+      "ssh"
+     ],
+     "members_sha256": "7f5a55cf3f88be936fb9440249cb449f3067ccee4b525d0027dc9278a29c32c1",
+     "mining_bytes": 8598431,
+     "dict_size": 2504,
+     "train_records": 2330,
+     "train_bytes": 249681,
+     "feedback_records": 13140,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.063616
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-total/g5.dict",
+      "bytes": 2504,
+      "dict_id": 32773,
+      "sha256": "6a16020e5f5b335f575a47092ea7df9311cad4c93c92bcee64bb5c259ffb291e"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 2317247,
+      "compressed_bytes": 1248404,
+      "frame_header_bytes": 160000,
+      "compressed_bytes_excl_header": 1088404,
+      "ratio": 1.8561675547338843,
+      "sections": {
+       "frame_header": 160000,
+       "block_headers": 60000,
+       "literals_section": 710535,
+       "sequences_section": 317869
+      },
+      "literal_bytes_regenerated": 869586
+     }
+    },
+    {
+     "group": "healthapp",
+     "n_members": 1,
+     "members": [
+      "healthapp"
+     ],
+     "members_sha256": "935f404e59cb0e7dd49b0311e05a7fec6e77be095b87a160f870e184a4df13bb",
+     "mining_bytes": 7315330,
+     "dict_size": 2130,
+     "train_records": 2330,
+     "train_bytes": 211703,
+     "feedback_records": 13094,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.058702
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-total/g6.dict",
+      "bytes": 2130,
+      "dict_id": 32774,
+      "sha256": "5d12ed492d7f3b4b60bb3751771e18a3a084d000e15ce2e012644cc5f9f6dc91"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 1785829,
+      "compressed_bytes": 859288,
+      "frame_header_bytes": 160000,
+      "compressed_bytes_excl_header": 699288,
+      "ratio": 2.078265959724795,
+      "sections": {
+       "frame_header": 160000,
+       "block_headers": 60000,
+       "literals_section": 357735,
+       "sequences_section": 281553
+      },
+      "literal_bytes_regenerated": 517910
+     }
+    },
+    {
+     "group": "mac",
+     "n_members": 1,
+     "members": [
+      "mac"
+     ],
+     "members_sha256": "348a629f5ceed032c3e8706ec47d9bfafb00fb4250b018dd965435ca50cb836e",
+     "mining_bytes": 6693902,
+     "dict_size": 1949,
+     "train_records": 1366,
+     "train_bytes": 196034,
+     "feedback_records": 7710,
+     "eval_records": 11729,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.035114
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-total/g7.dict",
+      "bytes": 1949,
+      "dict_id": 32775,
+      "sha256": "5c6738eead171510fc2131ed207cf140085c0effc4752161fdac0cf889df4df7"
+     },
+     "eval": {
+      "n_records": 11729,
+      "raw_bytes": 1738016,
+      "compressed_bytes": 1035531,
+      "frame_header_bytes": 94471,
+      "compressed_bytes_excl_header": 941060,
+      "ratio": 1.678381429430891,
+      "sections": {
+       "frame_header": 94471,
+       "block_headers": 35187,
+       "literals_section": 682193,
+       "sequences_section": 223680
+      },
+      "literal_bytes_regenerated": 922627
+     }
+    },
+    {
+     "group": "hpc",
+     "n_members": 1,
+     "members": [
+      "hpc"
+     ],
+     "members_sha256": "ff50a4722ca5719e9d8175e0ce6566a814dfe2359c206a8a3bcff7d6fa9e662d",
+     "mining_bytes": 5904077,
+     "dict_size": 1719,
+     "train_records": 2330,
+     "train_bytes": 173506,
+     "feedback_records": 13155,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32776,
+       "train_seconds": 0.034408
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-total/g8.dict",
+      "bytes": 1719,
+      "dict_id": 32776,
+      "sha256": "0266f539058f3b95063409d12d9e60835d2a9ae2b46c4a4ddf75460a354a2c33"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 1017949,
+      "compressed_bytes": 901304,
+      "frame_header_bytes": 160000,
+      "compressed_bytes_excl_header": 741304,
+      "ratio": 1.1294180431907548,
+      "sections": {
+       "frame_header": 160000,
+       "block_headers": 60000,
+       "literals_section": 427888,
+       "sequences_section": 253416
+      },
+      "literal_bytes_regenerated": 585004
+     }
+    },
+    {
+     "group": "spark",
+     "n_members": 1,
+     "members": [
+      "spark"
+     ],
+     "members_sha256": "92f473809e5979a7da2b7f52771b3a9e3d7105dcb0f24ae333c5bf279b863d73",
+     "mining_bytes": 5495242,
+     "dict_size": 1600,
+     "train_records": 2330,
+     "train_bytes": 155088,
+     "feedback_records": 13046,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32777,
+       "train_seconds": 0.028714
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-total/g9.dict",
+      "bytes": 1600,
+      "dict_id": 32777,
+      "sha256": "8dc9354378eabb7a1e3ea913797dcfe87d4cb6f8f695a4b530230a2f5bf83baf"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 1963238,
+      "compressed_bytes": 1020304,
+      "frame_header_bytes": 160000,
+      "compressed_bytes_excl_header": 860304,
+      "ratio": 1.9241696592388151,
+      "sections": {
+       "frame_header": 160000,
+       "block_headers": 60000,
+       "literals_section": 404234,
+       "sequences_section": 396070
+      },
+      "literal_bytes_regenerated": 505550
+     }
+    },
+    {
+     "group": "zookeeper",
+     "n_members": 1,
+     "members": [
+      "zookeeper"
+     ],
+     "members_sha256": "456831beef3fc1500939995d7369695f48642664a02d5eab9d807592a08b2384",
+     "mining_bytes": 4113066,
+     "dict_size": 1197,
+     "train_records": 866,
+     "train_bytes": 120166,
+     "feedback_records": 4902,
+     "eval_records": 7438,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32778,
+       "train_seconds": 0.016666
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-total/g10.dict",
+      "bytes": 1197,
+      "dict_id": 32778,
+      "sha256": "38d752a817d0b6f3592e97048f630795f540fb985cb1cc83d11666e8e932652b"
+     },
+     "eval": {
+      "n_records": 7438,
+      "raw_bytes": 968420,
+      "compressed_bytes": 254425,
+      "frame_header_bytes": 59504,
+      "compressed_bytes_excl_header": 194921,
+      "ratio": 3.806308342340572,
+      "sections": {
+       "frame_header": 59504,
+       "block_headers": 22314,
+       "literals_section": 72628,
+       "sequences_section": 99979
+      },
+      "literal_bytes_regenerated": 78615
+     }
+    },
+    {
+     "group": "apache",
+     "n_members": 1,
+     "members": [
+      "apache"
+     ],
+     "members_sha256": "d7e04cba6a8ba148c966860632ef3636c77935984791f36ce5457016d7c313da",
+     "mining_bytes": 2092018,
+     "dict_size": 1024,
+     "train_records": 1106,
+     "train_bytes": 101990,
+     "feedback_records": 3704,
+     "eval_records": 5648,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32779,
+       "train_seconds": 0.016586
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-total/g11.dict",
+      "bytes": 1024,
+      "dict_id": 32779,
+      "sha256": "8ff4fe26c0c82416b03fbc3bba6e486de1d28a3ea5d8830492bfa72e86d48304"
+     },
+     "eval": {
+      "n_records": 5648,
+      "raw_bytes": 480554,
+      "compressed_bytes": 231637,
+      "frame_header_bytes": 45184,
+      "compressed_bytes_excl_header": 186453,
+      "ratio": 2.074599481084628,
+      "sections": {
+       "frame_header": 45184,
+       "block_headers": 16944,
+       "literals_section": 105923,
+       "sequences_section": 63586
+      },
+      "literal_bytes_regenerated": 130473
+     }
+    },
+    {
+     "group": "linux",
+     "n_members": 1,
+     "members": [
+      "linux"
+     ],
+     "members_sha256": "caf90169eefa5f807d577486b9f795ab86ae2983c5c20806cff959117e90af18",
+     "mining_bytes": 1007965,
+     "dict_size": 1024,
+     "train_records": 1039,
+     "train_bytes": 101483,
+     "feedback_records": 1697,
+     "eval_records": 2557,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32780,
+       "train_seconds": 0.018145
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-total/g12.dict",
+      "bytes": 1024,
+      "dict_id": 32780,
+      "sha256": "4ac9c8d233b62beb2f7ad1bb8eee57920d33290c888264db7e14eacdf9dac2bd"
+     },
+     "eval": {
+      "n_records": 2557,
+      "raw_bytes": 190679,
+      "compressed_bytes": 167016,
+      "frame_header_bytes": 20456,
+      "compressed_bytes_excl_header": 146560,
+      "ratio": 1.1416810365473966,
+      "sections": {
+       "frame_header": 20456,
+       "block_headers": 7671,
+       "literals_section": 121442,
+       "sequences_section": 17447
+      },
+      "literal_bytes_regenerated": 154486
+     }
+    },
+    {
+     "group": "proxifier",
+     "n_members": 1,
+     "members": [
+      "proxifier"
+     ],
+     "members_sha256": "53e68606cd3bc1bbd07823acbbc8361c4a36adb2dcacee8cc800bdffc2084543",
+     "mining_bytes": 991208,
+     "dict_size": 1024,
+     "train_records": 882,
+     "train_bytes": 102143,
+     "feedback_records": 1419,
+     "eval_records": 2133,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32781,
+       "train_seconds": 0.020455
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-total/g13.dict",
+      "bytes": 1024,
+      "dict_id": 32781,
+      "sha256": "f9f96d9d62a60d0efbcc06bfe978cc51e16792780f94a0114fa5d3ecf6ed4850"
+     },
+     "eval": {
+      "n_records": 2133,
+      "raw_bytes": 244399,
+      "compressed_bytes": 127335,
+      "frame_header_bytes": 17064,
+      "compressed_bytes_excl_header": 110271,
+      "ratio": 1.9193387521105745,
+      "sections": {
+       "frame_header": 17064,
+       "block_headers": 6399,
+       "literals_section": 71149,
+       "sequences_section": 32723
+      },
+      "literal_bytes_regenerated": 90839
+     }
+    }
+   ]
+  },
+  {
+   "label": "mining-host-equal",
+   "training": "mining",
+   "grouping": "host",
+   "budget": "equal",
+   "n_groups": 14,
+   "dict_bytes_total": 32768,
+   "compressed_bytes": 12192429,
+   "raw_bytes": 25645511,
+   "n_records": 209505,
+   "seconds": 2.7,
+   "groups": [
+    {
+     "group": "openstack",
+     "n_members": 1,
+     "members": [
+      "openstack"
+     ],
+     "members_sha256": "d460a96aa6b49db052ef9f1aac13d33e9a1dec525ed70547a8a49feb20fcdfb0",
+     "mining_bytes": 20679172,
+     "dict_size": 2348,
+     "train_records": 909,
+     "train_bytes": 233870,
+     "feedback_records": 13122,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32768,
+       "train_seconds": 0.061762
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-equal/g0.dict",
+      "bytes": 2348,
+      "dict_id": 32768,
+      "sha256": "5ef3d974e132f1d214ba6cda72d629e5170405572d728e0de43a7e137e0db8ae"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 5167939,
+      "compressed_bytes": 1469335,
+      "frame_header_bytes": 171598,
+      "compressed_bytes_excl_header": 1297737,
+      "ratio": 3.517195874324099,
+      "sections": {
+       "frame_header": 171598,
+       "block_headers": 60000,
+       "literals_section": 858127,
+       "sequences_section": 379610
+      },
+      "literal_bytes_regenerated": 1255581
+     }
+    },
+    {
+     "group": "hadoop",
+     "n_members": 1,
+     "members": [
+      "hadoop"
+     ],
+     "members_sha256": "e11cf22916d69f8a99aae327c3aa930f818970903c044ba6eb7e046ee37cbc9b",
+     "mining_bytes": 11539314,
+     "dict_size": 2340,
+     "train_records": 1623,
+     "train_bytes": 227834,
+     "feedback_records": 13011,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32769,
+       "train_seconds": 0.062777
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-equal/g1.dict",
+      "bytes": 2340,
+      "dict_id": 32769,
+      "sha256": "ea28d3781506d004ced7ed2221f94eea5b8655f0a778a114a52b5372f6b4184f"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 1807380,
+      "compressed_bytes": 1132912,
+      "frame_header_bytes": 160559,
+      "compressed_bytes_excl_header": 972353,
+      "ratio": 1.595340149985171,
+      "sections": {
+       "frame_header": 160559,
+       "block_headers": 60000,
+       "literals_section": 556493,
+       "sequences_section": 355860
+      },
+      "literal_bytes_regenerated": 633104
+     }
+    },
+    {
+     "group": "hdfs-v1",
+     "n_members": 1,
+     "members": [
+      "hdfs-v1"
+     ],
+     "members_sha256": "aae99005d484a640926353a7992107be0c54fc7f7c9bc3cb6847dd1218c1c167",
+     "mining_bytes": 11019928,
+     "dict_size": 2340,
+     "train_records": 1699,
+     "train_bytes": 233889,
+     "feedback_records": 13152,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32770,
+       "train_seconds": 0.04454
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-equal/g2.dict",
+      "bytes": 2340,
+      "dict_id": 32770,
+      "sha256": "4f6535930c4dc4bcd9898f12ff1457927d5a72c9845595dd980d6bcfe9038b64"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 2790576,
+      "compressed_bytes": 996518,
+      "frame_header_bytes": 160000,
+      "compressed_bytes_excl_header": 836518,
+      "ratio": 2.8003267377006735,
+      "sections": {
+       "frame_header": 160000,
+       "block_headers": 60000,
+       "literals_section": 414175,
+       "sequences_section": 362343
+      },
+      "literal_bytes_regenerated": 717865
+     }
+    },
+    {
+     "group": "bgl",
+     "n_members": 1,
+     "members": [
+      "bgl"
+     ],
+     "members_sha256": "1887f8732545ed865acbe5d26d763ea4c822874dd899617f669f009b3c67ef60",
+     "mining_bytes": 10820574,
+     "dict_size": 2340,
+     "train_records": 1731,
+     "train_bytes": 234408,
+     "feedback_records": 13106,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32771,
+       "train_seconds": 0.047669
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-equal/g3.dict",
+      "bytes": 2340,
+      "dict_id": 32771,
+      "sha256": "f3a12856d01a7c9bdb46698dad7b4278e759be9185e7a47627d66916743dc7a8"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 2675794,
+      "compressed_bytes": 1194721,
+      "frame_header_bytes": 160035,
+      "compressed_bytes_excl_header": 1034686,
+      "ratio": 2.239681063612341,
+      "sections": {
+       "frame_header": 160035,
+       "block_headers": 60000,
+       "literals_section": 550818,
+       "sequences_section": 423868
+      },
+      "literal_bytes_regenerated": 832247
+     }
+    },
+    {
+     "group": "android-v1",
+     "n_members": 1,
+     "members": [
+      "android-v1"
+     ],
+     "members_sha256": "43b78c248e67efe460b899dd5f880b84fa6114815bcc998efeccf596861788cd",
+     "mining_bytes": 9775824,
+     "dict_size": 2340,
+     "train_records": 1915,
+     "train_bytes": 235023,
+     "feedback_records": 13096,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32772,
+       "train_seconds": 0.082712
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-equal/g4.dict",
+      "bytes": 2340,
+      "dict_id": 32772,
+      "sha256": "1a1dfe5656421c40a07131295d7486cf22cbc49d702a6dd2be89a3c2ac182323"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 2497491,
+      "compressed_bytes": 1483014,
+      "frame_header_bytes": 160943,
+      "compressed_bytes_excl_header": 1322071,
+      "ratio": 1.6840643446386885,
+      "sections": {
+       "frame_header": 160943,
+       "block_headers": 60000,
+       "literals_section": 900775,
+       "sequences_section": 361296
+      },
+      "literal_bytes_regenerated": 1164814
+     }
+    },
+    {
+     "group": "ssh",
+     "n_members": 1,
+     "members": [
+      "ssh"
+     ],
+     "members_sha256": "7f5a55cf3f88be936fb9440249cb449f3067ccee4b525d0027dc9278a29c32c1",
+     "mining_bytes": 8598431,
+     "dict_size": 2340,
+     "train_records": 2178,
+     "train_bytes": 233780,
+     "feedback_records": 13140,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32773,
+       "train_seconds": 0.050606
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-equal/g5.dict",
+      "bytes": 2340,
+      "dict_id": 32773,
+      "sha256": "16ba89f22e72f67a6e719dad763ba7829ad452cb5ac77cc485a5e4bb5b754118"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 2317247,
+      "compressed_bytes": 1236605,
+      "frame_header_bytes": 160000,
+      "compressed_bytes_excl_header": 1076605,
+      "ratio": 1.873878077478257,
+      "sections": {
+       "frame_header": 160000,
+       "block_headers": 60000,
+       "literals_section": 695890,
+       "sequences_section": 320715
+      },
+      "literal_bytes_regenerated": 869212
+     }
+    },
+    {
+     "group": "healthapp",
+     "n_members": 1,
+     "members": [
+      "healthapp"
+     ],
+     "members_sha256": "935f404e59cb0e7dd49b0311e05a7fec6e77be095b87a160f870e184a4df13bb",
+     "mining_bytes": 7315330,
+     "dict_size": 2340,
+     "train_records": 2560,
+     "train_bytes": 235227,
+     "feedback_records": 13094,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32774,
+       "train_seconds": 0.04499
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-equal/g6.dict",
+      "bytes": 2340,
+      "dict_id": 32774,
+      "sha256": "e03cfa4616823aa2a295756ae2788bca53e4cc681bf3040d107c34ebfe0e61eb"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 1785829,
+      "compressed_bytes": 855967,
+      "frame_header_bytes": 160000,
+      "compressed_bytes_excl_header": 695967,
+      "ratio": 2.0863292626935386,
+      "sections": {
+       "frame_header": 160000,
+       "block_headers": 60000,
+       "literals_section": 346502,
+       "sequences_section": 289465
+      },
+      "literal_bytes_regenerated": 501513
+     }
+    },
+    {
+     "group": "mac",
+     "n_members": 1,
+     "members": [
+      "mac"
+     ],
+     "members_sha256": "348a629f5ceed032c3e8706ec47d9bfafb00fb4250b018dd965435ca50cb836e",
+     "mining_bytes": 6693902,
+     "dict_size": 2340,
+     "train_records": 1640,
+     "train_bytes": 236558,
+     "feedback_records": 7710,
+     "eval_records": 11729,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32775,
+       "train_seconds": 0.068137
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-equal/g7.dict",
+      "bytes": 2340,
+      "dict_id": 32775,
+      "sha256": "104949a5d7c9bff6d43959081bfecc73c4c03b12e510cd7d74332f9cfbd2d720"
+     },
+     "eval": {
+      "n_records": 11729,
+      "raw_bytes": 1738016,
+      "compressed_bytes": 1033212,
+      "frame_header_bytes": 94471,
+      "compressed_bytes_excl_header": 938741,
+      "ratio": 1.682148484531732,
+      "sections": {
+       "frame_header": 94471,
+       "block_headers": 35187,
+       "literals_section": 669753,
+       "sequences_section": 233801
+      },
+      "literal_bytes_regenerated": 905632
+     }
+    },
+    {
+     "group": "hpc",
+     "n_members": 1,
+     "members": [
+      "hpc"
+     ],
+     "members_sha256": "ff50a4722ca5719e9d8175e0ce6566a814dfe2359c206a8a3bcff7d6fa9e662d",
+     "mining_bytes": 5904077,
+     "dict_size": 2340,
+     "train_records": 3171,
+     "train_bytes": 232184,
+     "feedback_records": 13155,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32776,
+       "train_seconds": 0.055329
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-equal/g8.dict",
+      "bytes": 2340,
+      "dict_id": 32776,
+      "sha256": "0e7c7e3f5faf56b4bc6e1b2a714c7157952bc26fc37e6ee086c56752705906aa"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 1017949,
+      "compressed_bytes": 1025176,
+      "frame_header_bytes": 160000,
+      "compressed_bytes_excl_header": 865176,
+      "ratio": 0.9929504787470639,
+      "sections": {
+       "frame_header": 160000,
+       "block_headers": 60000,
+       "literals_section": 551362,
+       "sequences_section": 253814
+      },
+      "literal_bytes_regenerated": 659750
+     }
+    },
+    {
+     "group": "spark",
+     "n_members": 1,
+     "members": [
+      "spark"
+     ],
+     "members_sha256": "92f473809e5979a7da2b7f52771b3a9e3d7105dcb0f24ae333c5bf279b863d73",
+     "mining_bytes": 5495242,
+     "dict_size": 2340,
+     "train_records": 3407,
+     "train_bytes": 235838,
+     "feedback_records": 13046,
+     "eval_records": 20000,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32777,
+       "train_seconds": 0.049199
+      }
+     ],
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-equal/g9.dict",
+      "bytes": 2340,
+      "dict_id": 32777,
+      "sha256": "87393af8143d36f3f9fce82567c07391bc50e8397ab5d34f760d1eb66bc7b160"
+     },
+     "eval": {
+      "n_records": 20000,
+      "raw_bytes": 1963238,
+      "compressed_bytes": 1010093,
+      "frame_header_bytes": 160000,
+      "compressed_bytes_excl_header": 850093,
+      "ratio": 1.943621032914791,
+      "sections": {
+       "frame_header": 160000,
+       "block_headers": 60000,
+       "literals_section": 399358,
+       "sequences_section": 390735
+      },
+      "literal_bytes_regenerated": 520051
+     }
+    },
+    {
+     "group": "zookeeper",
+     "n_members": 1,
+     "members": [
+      "zookeeper"
+     ],
+     "members_sha256": "456831beef3fc1500939995d7369695f48642664a02d5eab9d807592a08b2384",
+     "mining_bytes": 4113066,
+     "dict_size": 2340,
+     "train_records": 1693,
+     "train_bytes": 233863,
+     "feedback_records": 4902,
+     "eval_records": 7438,
+     "tuning": [
+      {
+       "params": {
+        "k": 1024,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32778,
+       "train_seconds": 0.032649
+      }
+     ],
+     "params": {
+      "k": 1024,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-equal/g10.dict",
+      "bytes": 2340,
+      "dict_id": 32778,
+      "sha256": "5f249efb68de95468c2d021c0980ed688c729ec6b2f52678efec996b35a807b6"
+     },
+     "eval": {
+      "n_records": 7438,
+      "raw_bytes": 968420,
+      "compressed_bytes": 240407,
+      "frame_header_bytes": 59504,
+      "compressed_bytes_excl_header": 180903,
+      "ratio": 4.0282520891654565,
+      "sections": {
+       "frame_header": 59504,
+       "block_headers": 22314,
+       "literals_section": 64079,
+       "sequences_section": 94510
+      },
+      "literal_bytes_regenerated": 75450
+     }
+    },
+    {
+     "group": "apache",
+     "n_members": 1,
+     "members": [
+      "apache"
+     ],
+     "members_sha256": "d7e04cba6a8ba148c966860632ef3636c77935984791f36ce5457016d7c313da",
+     "mining_bytes": 2092018,
+     "dict_size": 2340,
+     "train_records": 2528,
+     "train_bytes": 234180,
+     "feedback_records": 3704,
+     "eval_records": 5648,
+     "tuning": [
+      {
+       "params": {
+        "k": 1511,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32779,
+       "train_seconds": 0.047679
+      }
+     ],
+     "params": {
+      "k": 1511,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-equal/g11.dict",
+      "bytes": 2340,
+      "dict_id": 32779,
+      "sha256": "dfe63fea6d2dfed8bfbc1150a5125e4bd532bc9897a3f21811f5fe924a22f523"
+     },
+     "eval": {
+      "n_records": 5648,
+      "raw_bytes": 480554,
+      "compressed_bytes": 232916,
+      "frame_header_bytes": 45184,
+      "compressed_bytes_excl_header": 187732,
+      "ratio": 2.063207336550516,
+      "sections": {
+       "frame_header": 45184,
+       "block_headers": 16944,
+       "literals_section": 96519,
+       "sequences_section": 74269
+      },
+      "literal_bytes_regenerated": 117866
+     }
+    },
+    {
+     "group": "linux",
+     "n_members": 1,
+     "members": [
+      "linux"
+     ],
+     "members_sha256": "caf90169eefa5f807d577486b9f795ab86ae2983c5c20806cff959117e90af18",
+     "mining_bytes": 1007965,
+     "dict_size": 2340,
+     "train_records": 2375,
+     "train_bytes": 232605,
+     "feedback_records": 1697,
+     "eval_records": 2557,
+     "tuning": [
+      {
+       "params": {
+        "k": 1998,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32780,
+       "train_seconds": 0.044726
+      }
+     ],
+     "params": {
+      "k": 1998,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-equal/g12.dict",
+      "bytes": 2340,
+      "dict_id": 32780,
+      "sha256": "fdd50c4a6c46a9dc36a6362bbcd3421692804fd4a732f51bdba90f3f4a47ec6e"
+     },
+     "eval": {
+      "n_records": 2557,
+      "raw_bytes": 190679,
+      "compressed_bytes": 155007,
+      "frame_header_bytes": 20456,
+      "compressed_bytes_excl_header": 134551,
+      "ratio": 1.23013154244647,
+      "sections": {
+       "frame_header": 20456,
+       "block_headers": 7671,
+       "literals_section": 99414,
+       "sequences_section": 27466
+      },
+      "literal_bytes_regenerated": 123226
+     }
+    },
+    {
+     "group": "proxifier",
+     "n_members": 1,
+     "members": [
+      "proxifier"
+     ],
+     "members_sha256": "53e68606cd3bc1bbd07823acbbc8361c4a36adb2dcacee8cc800bdffc2084543",
+     "mining_bytes": 991208,
+     "dict_size": 2340,
+     "train_records": 2015,
+     "train_bytes": 234292,
+     "feedback_records": 1419,
+     "eval_records": 2133,
+     "tuning": [
+      {
+       "params": {
+        "k": 537,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "dict_id": 32781,
+       "train_seconds": 0.049148
+      }
+     ],
+     "params": {
+      "k": 537,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "2026-12-01-default-mix-loghub-32k-s1/dicts/mining-host-equal/g13.dict",
+      "bytes": 2340,
+      "dict_id": 32781,
+      "sha256": "770d30210914c283c17e6c6c868e63cd54b3f7088a20ede703779aff27f78598"
+     },
+     "eval": {
+      "n_records": 2133,
+      "raw_bytes": 244399,
+      "compressed_bytes": 126546,
+      "frame_header_bytes": 17064,
+      "compressed_bytes_excl_header": 109482,
+      "ratio": 1.9313056121884533,
+      "sections": {
+       "frame_header": 17064,
+       "block_headers": 6399,
+       "literals_section": 65534,
+       "sequences_section": 37549
+      },
+      "literal_bytes_regenerated": 80873
+     }
+    }
+   ]
+  }
+ ]
+}

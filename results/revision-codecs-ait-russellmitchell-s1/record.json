@@ -1,0 +1,55 @@
+{
+ "dataset": "ait-russellmitchell",
+ "records_sha256": "fc55d6d5d5d880a6dcf3c0ca39c6d1aad3e70b7342d9265de9a10a02880170ad",
+ "seed": 1,
+ "n_records": 446132,
+ "training_records": 256,
+ "sample_sha256": "55cfd4255a3d8bae1fd3601a9b7637f088b23a73f8f67c4b887446ca635a3271",
+ "raw_bytes": 438183346,
+ "data_scored": {
+  "block": "validation",
+  "start": 2230693,
+  "end": 2676825
+ },
+ "results": [
+  {
+   "codec": "fsst",
+   "binary_sha256": "d9b95dba830465a6c472152783f24370ba70e6c5067486a1f880defe26767b02",
+   "model_bytes": 874,
+   "compressed_bytes": 227390704,
+   "roundtrip": true,
+   "fits": true
+  },
+  {
+   "codec": "pbc",
+   "binary_sha256": "c3f7e57fcfe2e6cabd4512a8916eba5c2ffb18ee1ca5db43f2043d8761237007",
+   "error": "600 s timeout",
+   "roundtrip": false
+  },
+  {
+   "codec": "pbc-fsst",
+   "binary_sha256": "c3f7e57fcfe2e6cabd4512a8916eba5c2ffb18ee1ca5db43f2043d8761237007",
+   "error": "600 s timeout",
+   "roundtrip": false
+  }
+ ],
+ "revisions": {
+  "fsst": "e638d4cf8c26129d73c242a4127b42b975de5b63",
+  "pbc": "bac1f86d29624cb585bb4475235d22a28e60ffea"
+ },
+ "pbc_patterns": 50,
+ "budget": 131072,
+ "run_id": "revision-codecs-ait-russellmitchell-s1",
+ "provenance": {
+  "script": "paper/codecs/compare.py",
+  "git_commit": "302fa67f07f119ebec696f935bb6d3e72f6af9f8",
+  "created_utc": "2026-12-24T06:50:17+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ }
+}

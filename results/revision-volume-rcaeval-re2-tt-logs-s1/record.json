@@ -1,0 +1,54 @@
+{
+ "seed": 1,
+ "target_bytes": 13107200,
+ "training_records": 24818,
+ "training_bytes": 13109855,
+ "sample_sha256": "0e9e5668015f6d04baf418e15b44cde12b10a0a3c1ba790111e810cddaff81d9",
+ "records_sha256": "ac05d1e451295dd9cb9dd4fda9d5ce8e9a0901acd948a3990ad3fac52a2303f0",
+ "n_records": 2129165,
+ "raw_bytes": 1113719385,
+ "data_scored": {
+  "block": "validation",
+  "start": 10645826,
+  "end": 12774991
+ },
+ "dataset": "rcaeval-re2-tt-logs",
+ "run_id": "revision-volume-rcaeval-re2-tt-logs-s1",
+ "provenance": {
+  "script": "paper/codecs/volume.py",
+  "git_commit": "df57ffb0e8c1b3b6a056377f6909651e2f694b6f",
+  "created_utc": "2026-12-24T12:16:38+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "budget": 131072,
+ "onpair_bits": 12,
+ "onpair_sample_fraction": 1.0,
+ "results": [
+  {
+   "codec": "onpair",
+   "revision": "f8ecc64fa7786cfa6fc46d46564135ee99a8ba49",
+   "binary_sha256": "cbf86d6a3d27bc4f03e6c106927459c077145a902569e50a57cab71cfabe253f",
+   "model_bytes": 39471,
+   "compressed_bytes": 207316132,
+   "roundtrip": true,
+   "fits": true,
+   "boundary_index_bytes": 8516668
+  },
+  {
+   "codec": "fsst",
+   "revision": "e638d4cf8c26129d73c242a4127b42b975de5b63",
+   "binary_sha256": "d9b95dba830465a6c472152783f24370ba70e6c5067486a1f880defe26767b02",
+   "model_bytes": 865,
+   "compressed_bytes": 430178547,
+   "roundtrip": true,
+   "fits": true,
+   "boundary_index_bytes": null
+  }
+ ]
+}

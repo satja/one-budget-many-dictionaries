@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+/build/
+/data/
+/results/revision-*.md
+/results/*/dicts/
+/results/*/artifacts/
+/paper/tables/
+/paper/figures/
+/paper/main.*
+!/paper/main.tex

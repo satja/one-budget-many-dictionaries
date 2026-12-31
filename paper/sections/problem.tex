@@ -1,0 +1,28 @@
+\section{Problem}
+\label{sec:problem}
+
+\paragraph{Setting.} A stream delivers records $r_1, r_2, \dots$ in time order. Each record is a
+byte string, typically tens to a few thousand bytes long, and carries a \emph{source} $s(r)$ identifying the
+file, service, host or log type it came from, as known to the pipeline. Every record is compressed
+on its own into one standard \zstd{} frame, optionally with a dictionary, and must be decodable on
+its own by an unmodified decoder. Dictionary-compressed frames carry a dictionary identifier, so the decoder needs no
+other side information to pick the right dictionary.
+
+\paragraph{Decision.} Before deployment, using only records from a training period, we choose
+\begin{itemize}
+\item a partition of the sources into groups $G_1,\dots,G_m$ (sources not seen in training are
+  assigned by a fixed rule, \S\ref{sec:method}), and
+\item for each group a dictionary $D_j$, or none, with $\sum_j |D_j| \le \B{}$, where $|D|$ counts
+  the header, entropy tables and content of the dictionary.
+\end{itemize}
+A record of a source in $G_j$ is compressed with $D_j$.
+
+\paragraph{Objective.} Minimise the total compressed size of the records of a \emph{later} period,
+counting every frame byte (headers included), at a fixed compression level. The budget $\B{}$
+counts the serialized bytes an operator must distribute. Loaded compression and decompression tables occupy additional memory (\S\ref{sec:eval-cost}). We vary $\B{}$ from 32 to 512\,KiB.
+
+\paragraph{Record access.}
+A writer may use earlier observations to choose a dictionary. Each reader
+can start at the requested frame and decode it independently. We compare
+this design with other record codecs and with batches that make several
+records share a frame (\S\ref{sec:evaluation}).

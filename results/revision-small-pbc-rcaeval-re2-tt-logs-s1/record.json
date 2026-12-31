@@ -1,0 +1,47 @@
+{
+ "run_id": "revision-small-pbc-rcaeval-re2-tt-logs-s1",
+ "dataset": "rcaeval-re2-tt-logs",
+ "records_sha256": "ac05d1e451295dd9cb9dd4fda9d5ce8e9a0901acd948a3990ad3fac52a2303f0",
+ "seed": 1,
+ "n_records": 2129165,
+ "training_records": 96,
+ "sample_sha256": "931d49e310817b33874c368b4e0ae2c782880b388ed13d334d66bc076b4dd2f1",
+ "raw_bytes": 1113719385,
+ "data_scored": {
+  "block": "validation",
+  "start": 10645826,
+  "end": 12774991
+ },
+ "provenance": {
+  "script": "paper/codecs/small_pbc.py",
+  "git_commit": "d1a25e4e3dbcd86993664762ca49ef3a786c32e4",
+  "created_utc": "2026-12-24T07:01:50+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "revision": "bac1f86d29624cb585bb4475235d22a28e60ffea",
+ "pbc_patterns": 50,
+ "budget": 131072,
+ "binary_sha256": "c3f7e57fcfe2e6cabd4512a8916eba5c2ffb18ee1ca5db43f2043d8761237007",
+ "results": [
+  {
+   "codec": "pbc",
+   "roundtrip": true,
+   "model_bytes": 6185,
+   "compressed_bytes": 1021119575,
+   "fits": true
+  },
+  {
+   "codec": "pbc-fsst",
+   "roundtrip": true,
+   "model_bytes": 1747527,
+   "compressed_bytes": 603696001,
+   "fits": false
+  }
+ ]
+}

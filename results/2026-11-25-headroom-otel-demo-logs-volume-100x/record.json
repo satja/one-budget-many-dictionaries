@@ -1,0 +1,926 @@
+{
+ "run_id": "2026-11-25-headroom-otel-demo-logs-volume-100x",
+ "kind": "baseline",
+ "dataset": {
+  "corpus_id": "otel-demo-logs",
+  "records_sha256": "9b208eaef9e30fe53178c4fb10830b12c6ae09fe83ecb4de25cc374d386eb4c4",
+  "origin": {
+   "dataset_id": "otel-demo-upstream",
+   "run_id": "2026-11-19-r1",
+   "capture": "raw/otel-demo-upstream/2026-11-19-r1",
+   "run": {
+    "demo": "open-telemetry/opentelemetry-demo",
+    "tag": "3.1.0",
+    "commit": "dedc0178918e260823323b8d95005a8cb924b007",
+    "started_utc": "2026-11-19T11:22:35+00:00",
+    "settings": "upstream defaults (load generator: LOCUST_USERS=5, autostart); capture layer configs/otel-demo/otelcol-capture.yml; host_metrics and docker_stats receivers disabled",
+    "stopped_utc": "2026-11-19T19:28:56+00:00",
+    "images": [
+     "ghcr.io/open-feature/flagd:v0.16.0@sha256:94df37d449813b1984e2dd6600deaadb533ef8875aee644a8b34ec2b82f778f6",
+     "ghcr.io/open-telemetry/demo:3.1.0-ad@sha256:303575cfff46690111a17f0b66382e2b49430ef5ea5140ed2b78fa91c7201ff0",
+     "ghcr.io/open-telemetry/demo:3.1.0-cart@sha256:9f57ca1d1a6b3b95a609a0176d4b4f18940ec502e9b42690eac3d9adbb8e95e1",
+     "ghcr.io/open-telemetry/demo:3.1.0-checkout@sha256:ddc5baa8ed48898439b2230dac20a75cef1e947ffb60bc2b2ad64c18e37d83a1",
+     "ghcr.io/open-telemetry/demo:3.1.0-currency@sha256:3f9eb55b90d5ce04342359b5d2c7c1769bc5d355ff000b62ca1704bc7b2ee2b6",
+     "ghcr.io/open-telemetry/demo:3.1.0-email@sha256:364cf57eaa84e0a5accc1d179a098fcd09e9afe30c20e4e90b74ed5adad829bc",
+     "ghcr.io/open-telemetry/demo:3.1.0-flagd-ui@sha256:7eccf3f459552c0a63239a75fb4a8ebb686058638308f7abfd697a0b02a999d5",
+     "ghcr.io/open-telemetry/demo:3.1.0-frontend-proxy@sha256:9deacb5f8b3a882404057bb9365447eed8083985bc9b6f5d3e10a5741266c0e2",
+     "ghcr.io/open-telemetry/demo:3.1.0-frontend@sha256:b2052aa9b6184cfc453030428b3e372691cdf338ad665bbe734c2480d0532034",
+     "ghcr.io/open-telemetry/demo:3.1.0-image-provider@sha256:bfa41948f205aa09df609bd8e50a8e206c54813341036d6859e030d879333900",
+     "ghcr.io/open-telemetry/demo:3.1.0-load-generator@sha256:bc5304cb7431c1ab4c55664d030e7fdfbcab9c1ebdea2152c5786163d69777e0",
+     "ghcr.io/open-telemetry/demo:3.1.0-payment@sha256:f54d4206ef1201b3973dc7792becb34ee36c8ce913567de14bc7efe477b04af2",
+     "ghcr.io/open-telemetry/demo:3.1.0-product-catalog@sha256:7e3b0842fb21985877a10c2e4cc185e32677298914e49a68d77183dfb09f137d",
+     "ghcr.io/open-telemetry/demo:3.1.0-quote@sha256:3fa5f7ec69ad29390cb6968b4d5d6b9d3cb431549f28a752b9d61a903159f302",
+     "ghcr.io/open-telemetry/demo:3.1.0-recommendation@sha256:f3291e817f3c5471de822c839acc5461fe8080041fdc266edfb6551d43b93040",
+     "ghcr.io/open-telemetry/demo:3.1.0-shipping@sha256:928f09ea7f0ffe1447437f1175b2bca0b8a4b12675f8e8a939fa7db5c9741a53",
+     "ghcr.io/open-telemetry/demo:3.1.0-telemetry-docs@sha256:248a879223029071bb50d1e43272232e2afb85d9a2b91b93dbcb46a057908566",
+     "ghcr.io/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-contrib:0.159.0@sha256:e11c83206a71a0ac3125aa162205dcd8f6b0c27f4ad20799e20c9f4ad2da4d24",
+     "ghcr.io/valkey-io/valkey:9.0.4-alpine3.23@sha256:050be54bbd78f97262faa02de7c5fa6823d96a2732772e65de7ab02bec306eda",
+     "postgres:18.4@sha256:4b87d5343a0e499eea33b6c19ec152a3ed4a0d1a453eadd26ff415a406821a6e"
+    ]
+   },
+   "capture_sha256": {
+    "logs.binpb": "1a6b48274c6c0f2f08254aaf18703097c08d87a7cbb45086f7d006e565755996",
+    "logs.json": "3a20759afd6820a8607da1afab27db6d34733af862cbf40b7caa28f1acc8e997",
+    "metrics.binpb": "4d7ac794fd28116623abfb57f991c1ac90a9c711c39c656531435f57f8525270",
+    "metrics.json": "6ca4684f44bb22ec735ea75d206f6237bdfd4b096a75f7528c6068edd1eec295",
+    "run.json": "e5fc1d32983fc1f72bc345bb582d116e4f200536c05d17e6a7b99507d8f6033e",
+    "traces-2026-11-19T16-31-29.417-size.json": "c4b66c520974819c63a1ee40ab264140696dcb7f313255a567542ab84d2a6a04",
+    "traces-2026-11-19T16-33-02.441-size.binpb": "55ae008b9f21f11e5ea4ea4528540a3c9dd3e81301d6827be8d5a210a08cd6d7",
+    "traces.binpb": "358fad5837fb2543ffa9166bfef951419e56e9eb0da4753aaba69ad529b7f6d1",
+    "traces.json": "d25e0971b8a93eadd577b1fc48b3334c2586ded224b52a4a8907e9eb604223c1"
+   },
+   "source_url": "https://github.com/open-telemetry/opentelemetry-demo",
+   "licence": "Apache-2.0 (code); generated telemetry is ours"
+  },
+  "split_version": "v1"
+ },
+ "data_scored": {
+  "block": "validation",
+  "start": 423164,
+  "end": 507797,
+  "n_records": 84633,
+  "subblock_starts": [
+   423164,
+   427396,
+   431627,
+   435859,
+   440091,
+   444322,
+   448554,
+   452785,
+   457017,
+   461249,
+   465480,
+   469712,
+   473944,
+   478175,
+   482407,
+   486639,
+   490870,
+   495102,
+   499334,
+   503565
+  ]
+ },
+ "tuning_feedback": {
+  "block": "scoring",
+  "n_records": 18124,
+  "bytes": 16792099,
+  "max_bytes": 16777216
+ },
+ "seeds": {
+  "training_sample": 1,
+  "scoring_sample": 1
+ },
+ "training_samples": {
+  "32768": {
+   "block": "mining",
+   "selection": "uniform",
+   "seed": 1,
+   "target_bytes": 3276800,
+   "n_records": 3607,
+   "bytes": 3317154,
+   "sha256": "6bea00b78df7989fc3c9cf566e3e179d1d4401d66f5a53b97ce405f86d146f05"
+  }
+ },
+ "protocol_version": "v1-draft.2",
+ "protocol": {
+  "protocol_version": "v1-draft.2",
+  "note": "Machine-readable settings of PROTOCOL.md. Values marked as starting points there may change once baseline variance is known; a change bumps protocol_version.",
+  "zstd": {
+   "version": "1.5.7",
+   "python_bindings": "zstandard 0.25.0 (bundled libzstd 1.5.7)",
+   "trainer": "build/bin/dtrain (tools/dtrain.c, static libzstd 1.5.7, single-threaded)"
+  },
+  "compression_level": 3,
+  "frame": {
+   "format": "zstd1",
+   "magic_number": true,
+   "checksum": false,
+   "content_size": true,
+   "dict_id": true
+  },
+  "dictionary_ids": {
+   "first": 32768,
+   "last": 65535,
+   "header_bytes": 2,
+   "assignment": "sequential from 'first' within a run, in the order the dictionaries are trained"
+  },
+  "dictionary_sizes": [
+   16384,
+   32768,
+   65536
+  ],
+  "development_size": 32768,
+  "training_sample": {
+   "block": "mining",
+   "target_bytes_per_dict_byte": 100,
+   "selection": {
+    "uniform": "records drawn uniformly without replacement from the whole mining block (seeded), kept in time order",
+    "recent": "the most recent records of the mining block, contiguous",
+    "oldest": "the earliest records of the mining block, contiguous (training-window reference only)"
+   },
+   "default_selection": "uniform",
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "tuning": {
+   "score_block": "scoring",
+   "score_max_bytes": 16777216,
+   "score_selection": "uniform without replacement (seed = training-sample seed), in time order, when the block is larger",
+   "fastcover_grid": {
+    "k": [
+     50,
+     100,
+     200,
+     400,
+     800,
+     1600,
+     3200,
+     6400
+    ],
+    "d": [
+     6,
+     8
+    ],
+    "f": [
+     20
+    ],
+    "accel": [
+     1
+    ]
+   },
+   "cover_grid": {
+    "k": [
+     50,
+     100,
+     200,
+     400,
+     800,
+     1600,
+     3200,
+     6400
+    ],
+    "d": [
+     6,
+     8
+    ]
+   },
+   "grid_rule": "points with k larger than the dictionary size are skipped",
+   "tie_break": "first grid point in listed order"
+  },
+  "fastcover_default": {
+   "description": "what `zstd --train` does: libzstd's FastCOVER search over k with d=8, f=20, steps=4, accel=1, scoring on the last 25% of the samples",
+   "optimize": true,
+   "d": 8,
+   "f": 20,
+   "accel": 1,
+   "steps": 4,
+   "split": 0.75
+  },
+  "evaluation": {
+   "unit": "each raw record compressed independently into one frame with the shared dictionary",
+   "report": [
+    "total frame bytes",
+    "frame bytes excluding frame headers",
+    "per sub-block bytes (bootstrap units)",
+    "bytes by record-length class (log2 buckets)"
+   ],
+   "roundtrip_check": true,
+   "allowed_blocks_without_ledger": [
+    "scoring",
+    "validation"
+   ]
+  },
+  "decision_rules": {
+   "screening_min_validation_reduction": 0.01,
+   "screening_reference": "strongest validation-selected built-in baseline at the same dictionary size",
+   "confirmation": {
+    "method": "paired block bootstrap over the evaluated block's sub-blocks, combined with retraining on each training-sample seed",
+    "resamples": 10000,
+    "confidence": 0.95,
+    "bootstrap_seed": 20261201,
+    "claim": "the 95% interval of the relative byte reduction excludes zero"
+   },
+   "reuse_period": {
+    "days": 30,
+    "records_per_day": 1000000000
+   },
+   "time_limits": "the step durations in RESEARCH_DIRECTIONS.md; record the result when a limit expires, extend only with a written reason under Decisions in ROADMAP.md"
+  }
+ },
+ "zstd": {
+  "compressor": "python zstandard (libzstd 1.5.7)",
+  "trainer_version": "1.5.7"
+ },
+ "frame_settings": {
+  "format": "zstd1",
+  "magic_number": true,
+  "checksum": false,
+  "content_size": true,
+  "dict_id": true
+ },
+ "compression_level": 3,
+ "finalization": {
+  "level": 3,
+  "samples": "the training sample of the same size"
+ },
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "load_average": {
+  "start": [
+   1.11,
+   1.04,
+   0.83
+  ],
+  "end": [
+   1.08,
+   1.03,
+   0.83
+  ],
+  "note": "1/5/15-minute load; timings are only valid on an otherwise idle machine"
+ },
+ "provenance": {
+  "script": "scripts/run_baseline.py",
+  "git_commit": "ffeb929619e1ced4a58e0a47ac290d0861826579",
+  "created_utc": "2026-11-25T13:11:19+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+   "machine": "redacted"
+  }
+ },
+ "wall_seconds": 18.1,
+ "results": [
+  {
+   "method": "fastcover-tuned",
+   "dict_size": 32768,
+   "params": {
+    "k": 3200,
+    "d": 6,
+    "f": 20,
+    "accel": 1
+   },
+   "trainer": {
+    "method": "fastcover",
+    "optimize": false,
+    "dict_bytes": 32768,
+    "dict_id": 32780,
+    "level": 3,
+    "k": 3200,
+    "d": 6,
+    "f": 20,
+    "accel": 1,
+    "steps": 4,
+    "split": 1,
+    "n_samples": 3607,
+    "sample_bytes": 3317154,
+    "train_seconds": 0.040143,
+    "peak_rss_kb": 143740,
+    "zstd_version": "1.5.7",
+    "wall_seconds": 0.043491
+   },
+   "tuning": [
+    {
+     "params": {
+      "k": 50,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32768,
+     "train_seconds": 0.039926,
+     "peak_rss_kb": 143740,
+     "score_bytes": 3003819,
+     "score_python_seconds": 0.102
+    },
+    {
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32769,
+     "train_seconds": 0.038177,
+     "peak_rss_kb": 143740,
+     "score_bytes": 3230887,
+     "score_python_seconds": 0.104
+    },
+    {
+     "params": {
+      "k": 100,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32770,
+     "train_seconds": 0.039933,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2552561,
+     "score_python_seconds": 0.095
+    },
+    {
+     "params": {
+      "k": 100,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32771,
+     "train_seconds": 0.039069,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2584473,
+     "score_python_seconds": 0.094
+    },
+    {
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32772,
+     "train_seconds": 0.039688,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2323974,
+     "score_python_seconds": 0.092
+    },
+    {
+     "params": {
+      "k": 200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32773,
+     "train_seconds": 0.038767,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2336775,
+     "score_python_seconds": 0.091
+    },
+    {
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32774,
+     "train_seconds": 0.040423,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2158213,
+     "score_python_seconds": 0.089
+    },
+    {
+     "params": {
+      "k": 400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32775,
+     "train_seconds": 0.038064,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2177274,
+     "score_python_seconds": 0.09
+    },
+    {
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32776,
+     "train_seconds": 0.042018,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2150277,
+     "score_python_seconds": 0.09
+    },
+    {
+     "params": {
+      "k": 800,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32777,
+     "train_seconds": 0.04165,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2188389,
+     "score_python_seconds": 0.088
+    },
+    {
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32778,
+     "train_seconds": 0.040803,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2013293,
+     "score_python_seconds": 0.085
+    },
+    {
+     "params": {
+      "k": 1600,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32779,
+     "train_seconds": 0.041024,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2093358,
+     "score_python_seconds": 0.088
+    },
+    {
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32780,
+     "train_seconds": 0.040143,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2012174,
+     "score_python_seconds": 0.087
+    },
+    {
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32781,
+     "train_seconds": 0.040656,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2025254,
+     "score_python_seconds": 0.085
+    },
+    {
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32782,
+     "train_seconds": 0.041947,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2047800,
+     "score_python_seconds": 0.084
+    },
+    {
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32783,
+     "train_seconds": 0.042677,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2020065,
+     "score_python_seconds": 0.085
+    }
+   ],
+   "train_seconds": 0.644965,
+   "tuning_seconds": 1.7280929620000498,
+   "peak_rss_kb": 143740,
+   "eval": {
+    "n_records": 84633,
+    "raw_bytes": 78563851,
+    "compressed_bytes": 9395221,
+    "frame_header_bytes": 761579,
+    "compressed_bytes_excl_header": 8633642,
+    "ratio": 8.362107820561112,
+    "sections": {
+     "frame_header": 761579,
+     "block_headers": 253899,
+     "literals_section": 4826623,
+     "sequences_section": 3553120
+    },
+    "literal_bytes_regenerated": 7907316,
+    "by_length_class": {
+     "<256": {
+      "n_records": 118,
+      "raw_bytes": 25842,
+      "compressed_bytes": 9722
+     },
+     "<512": {
+      "n_records": 27454,
+      "raw_bytes": 11241681,
+      "compressed_bytes": 2238365
+     },
+     "<1024": {
+      "n_records": 18482,
+      "raw_bytes": 11814965,
+      "compressed_bytes": 1802653
+     },
+     "<2048": {
+      "n_records": 38183,
+      "raw_bytes": 54514546,
+      "compressed_bytes": 5288317
+     },
+     "<4096": {
+      "n_records": 396,
+      "raw_bytes": 966817,
+      "compressed_bytes": 56164
+     }
+    },
+    "subblocks": {
+     "raw_bytes": [
+      3925205,
+      3882169,
+      3863845,
+      4050625,
+      3926905,
+      3925386,
+      3934370,
+      3949483,
+      3880747,
+      3920204,
+      3906119,
+      3913439,
+      4001929,
+      3887792,
+      3904100,
+      3993348,
+      3970136,
+      3905675,
+      3956382,
+      3865992
+     ],
+     "compressed_bytes": [
+      467523,
+      470455,
+      469133,
+      472259,
+      472792,
+      467826,
+      472417,
+      470478,
+      468822,
+      468089,
+      468613,
+      468466,
+      469059,
+      468930,
+      470157,
+      471615,
+      472664,
+      469110,
+      469499,
+      467314
+     ]
+    }
+   },
+   "eval_python_seconds": 0.538,
+   "dictionary": {
+    "path": "2026-11-25-headroom-otel-demo-logs-volume-100x/dicts/fastcover-tuned-32768.dict",
+    "bytes": 32768,
+    "dict_id": 32780,
+    "sha256": "241bf540429488a5fc22d9fab83750e5267f804994d13f44fa3d91d9a0b5b2c1"
+   }
+  },
+  {
+   "method": "cover-tuned",
+   "dict_size": 32768,
+   "params": {
+    "k": 3200,
+    "d": 6
+   },
+   "trainer": {
+    "method": "cover",
+    "optimize": false,
+    "dict_bytes": 32768,
+    "dict_id": 32796,
+    "level": 3,
+    "k": 3200,
+    "d": 6,
+    "f": 0,
+    "accel": 0,
+    "steps": 4,
+    "split": 1,
+    "n_samples": 3607,
+    "sample_bytes": 3317154,
+    "train_seconds": 0.691997,
+    "peak_rss_kb": 143740,
+    "zstd_version": "1.5.7",
+    "wall_seconds": 0.695268
+   },
+   "tuning": [
+    {
+     "params": {
+      "k": 50,
+      "d": 6
+     },
+     "dict_id": 32784,
+     "train_seconds": 0.946802,
+     "peak_rss_kb": 143740,
+     "score_bytes": 3165725,
+     "score_python_seconds": 0.102
+    },
+    {
+     "params": {
+      "k": 50,
+      "d": 8
+     },
+     "dict_id": 32785,
+     "train_seconds": 0.897866,
+     "peak_rss_kb": 143740,
+     "score_bytes": 3146801,
+     "score_python_seconds": 0.102
+    },
+    {
+     "params": {
+      "k": 100,
+      "d": 6
+     },
+     "dict_id": 32786,
+     "train_seconds": 0.902153,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2579734,
+     "score_python_seconds": 0.092
+    },
+    {
+     "params": {
+      "k": 100,
+      "d": 8
+     },
+     "dict_id": 32787,
+     "train_seconds": 0.891663,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2593016,
+     "score_python_seconds": 0.091
+    },
+    {
+     "params": {
+      "k": 200,
+      "d": 6
+     },
+     "dict_id": 32788,
+     "train_seconds": 0.843828,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2351565,
+     "score_python_seconds": 0.088
+    },
+    {
+     "params": {
+      "k": 200,
+      "d": 8
+     },
+     "dict_id": 32789,
+     "train_seconds": 0.844807,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2256617,
+     "score_python_seconds": 0.089
+    },
+    {
+     "params": {
+      "k": 400,
+      "d": 6
+     },
+     "dict_id": 32790,
+     "train_seconds": 0.807661,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2099150,
+     "score_python_seconds": 0.086
+    },
+    {
+     "params": {
+      "k": 400,
+      "d": 8
+     },
+     "dict_id": 32791,
+     "train_seconds": 0.795734,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2103977,
+     "score_python_seconds": 0.083
+    },
+    {
+     "params": {
+      "k": 800,
+      "d": 6
+     },
+     "dict_id": 32792,
+     "train_seconds": 0.754762,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2233921,
+     "score_python_seconds": 0.087
+    },
+    {
+     "params": {
+      "k": 800,
+      "d": 8
+     },
+     "dict_id": 32793,
+     "train_seconds": 0.74874,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2085691,
+     "score_python_seconds": 0.083
+    },
+    {
+     "params": {
+      "k": 1600,
+      "d": 6
+     },
+     "dict_id": 32794,
+     "train_seconds": 0.700061,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2027439,
+     "score_python_seconds": 0.084
+    },
+    {
+     "params": {
+      "k": 1600,
+      "d": 8
+     },
+     "dict_id": 32795,
+     "train_seconds": 0.692368,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2088721,
+     "score_python_seconds": 0.085
+    },
+    {
+     "params": {
+      "k": 3200,
+      "d": 6
+     },
+     "dict_id": 32796,
+     "train_seconds": 0.691997,
+     "peak_rss_kb": 143740,
+     "score_bytes": 1968465,
+     "score_python_seconds": 0.082
+    },
+    {
+     "params": {
+      "k": 3200,
+      "d": 8
+     },
+     "dict_id": 32797,
+     "train_seconds": 0.687291,
+     "peak_rss_kb": 143740,
+     "score_bytes": 1994778,
+     "score_python_seconds": 0.083
+    },
+    {
+     "params": {
+      "k": 6400,
+      "d": 6
+     },
+     "dict_id": 32798,
+     "train_seconds": 0.678472,
+     "peak_rss_kb": 143740,
+     "score_bytes": 1978758,
+     "score_python_seconds": 0.084
+    },
+    {
+     "params": {
+      "k": 6400,
+      "d": 8
+     },
+     "dict_id": 32799,
+     "train_seconds": 0.673674,
+     "peak_rss_kb": 143740,
+     "score_bytes": 2008870,
+     "score_python_seconds": 0.084
+    }
+   ],
+   "train_seconds": 12.557879,
+   "tuning_seconds": 1.6840929620000498,
+   "peak_rss_kb": 143740,
+   "eval": {
+    "n_records": 84633,
+    "raw_bytes": 78563851,
+    "compressed_bytes": 9196062,
+    "frame_header_bytes": 761579,
+    "compressed_bytes_excl_header": 8434483,
+    "ratio": 8.543205885301774,
+    "sections": {
+     "frame_header": 761579,
+     "block_headers": 253899,
+     "literals_section": 4860664,
+     "sequences_section": 3319920
+    },
+    "literal_bytes_regenerated": 7935798,
+    "by_length_class": {
+     "<256": {
+      "n_records": 118,
+      "raw_bytes": 25842,
+      "compressed_bytes": 9693
+     },
+     "<512": {
+      "n_records": 27454,
+      "raw_bytes": 11241681,
+      "compressed_bytes": 2214350
+     },
+     "<1024": {
+      "n_records": 18482,
+      "raw_bytes": 11814965,
+      "compressed_bytes": 1741518
+     },
+     "<2048": {
+      "n_records": 38183,
+      "raw_bytes": 54514546,
+      "compressed_bytes": 5168491
+     },
+     "<4096": {
+      "n_records": 396,
+      "raw_bytes": 966817,
+      "compressed_bytes": 62010
+     }
+    },
+    "subblocks": {
+     "raw_bytes": [
+      3925205,
+      3882169,
+      3863845,
+      4050625,
+      3926905,
+      3925386,
+      3934370,
+      3949483,
+      3880747,
+      3920204,
+      3906119,
+      3913439,
+      4001929,
+      3887792,
+      3904100,
+      3993348,
+      3970136,
+      3905675,
+      3956382,
+      3865992
+     ],
+     "compressed_bytes": [
+      457691,
+      460517,
+      457799,
+      461410,
+      462454,
+      459001,
+      460992,
+      459679,
+      458650,
+      457003,
+      457785,
+      458223,
+      459629,
+      460432,
+      460171,
+      462510,
+      461921,
+      461032,
+      460433,
+      458730
+     ]
+    }
+   },
+   "eval_python_seconds": 0.523,
+   "dictionary": {
+    "path": "2026-11-25-headroom-otel-demo-logs-volume-100x/dicts/cover-tuned-32768.dict",
+    "bytes": 32768,
+    "dict_id": 32796,
+    "sha256": "0c5aa0fef941f4aa19c3db9e5c4c854b083601f97e0d4a5a73d4c33540dfda8e"
+   }
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "run_id": "revision-onpair-ait-russellmitchell-s1",
+ "dataset": "ait-russellmitchell",
+ "records_sha256": "fc55d6d5d5d880a6dcf3c0ca39c6d1aad3e70b7342d9265de9a10a02880170ad",
+ "seed": 1,
+ "n_records": 446132,
+ "training_records": 256,
+ "sample_sha256": "55cfd4255a3d8bae1fd3601a9b7637f088b23a73f8f67c4b887446ca635a3271",
+ "raw_bytes": 438183346,
+ "data_scored": {
+  "block": "validation",
+  "start": 2230693,
+  "end": 2676825
+ },
+ "provenance": {
+  "script": "paper/codecs/onpair.py",
+  "git_commit": "dc3512fc2f07363e1e09640661f9e262dcb2fd4c",
+  "created_utc": "2026-12-24T06:56:33+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "revision": "f8ecc64fa7786cfa6fc46d46564135ee99a8ba49",
+ "bits": 12,
+ "sample_fraction": 1.0,
+ "budget": 131072,
+ "roundtrip": true,
+ "binary_sha256": "cbf86d6a3d27bc4f03e6c106927459c077145a902569e50a57cab71cfabe253f",
+ "model_bytes": 35922,
+ "compressed_bytes": 86330172,
+ "boundary_index_bytes": 1784536
+}

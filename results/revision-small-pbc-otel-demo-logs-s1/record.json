@@ -1,0 +1,47 @@
+{
+ "run_id": "revision-small-pbc-otel-demo-logs-s1",
+ "dataset": "otel-demo-logs",
+ "records_sha256": "9b208eaef9e30fe53178c4fb10830b12c6ae09fe83ecb4de25cc374d386eb4c4",
+ "seed": 1,
+ "n_records": 84633,
+ "training_records": 96,
+ "sample_sha256": "996eb0009aa444e2d9e8c405e15c528b79b36d9b62229577c3e7cdf3d98bbf24",
+ "raw_bytes": 78563851,
+ "data_scored": {
+  "block": "validation",
+  "start": 423164,
+  "end": 507797
+ },
+ "provenance": {
+  "script": "paper/codecs/small_pbc.py",
+  "git_commit": "d1a25e4e3dbcd86993664762ca49ef3a786c32e4",
+  "created_utc": "2026-12-24T07:01:50+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "revision": "bac1f86d29624cb585bb4475235d22a28e60ffea",
+ "pbc_patterns": 50,
+ "budget": 131072,
+ "binary_sha256": "c3f7e57fcfe2e6cabd4512a8916eba5c2ffb18ee1ca5db43f2043d8761237007",
+ "results": [
+  {
+   "codec": "pbc",
+   "roundtrip": true,
+   "model_bytes": 7418,
+   "compressed_bytes": 75370468,
+   "fits": true
+  },
+  {
+   "codec": "pbc-fsst",
+   "roundtrip": true,
+   "model_bytes": 1748760,
+   "compressed_bytes": 37121678,
+   "fits": false
+  }
+ ]
+}

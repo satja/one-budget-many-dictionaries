@@ -1,0 +1,324 @@
+{
+ "run_id": "2026-11-30-v3-otel-demo-logs-s1-batch",
+ "kind": "measurement",
+ "script": "scripts/batch_test.py",
+ "source_run": "2026-11-30-v3-otel-demo-logs-s1",
+ "dataset": {
+  "corpus_id": "otel-demo-logs",
+  "records_sha256": "9b208eaef9e30fe53178c4fb10830b12c6ae09fe83ecb4de25cc374d386eb4c4",
+  "split_version": "v1"
+ },
+ "seed": 1,
+ "data_scored": {
+  "block": "validation",
+  "start": 423164,
+  "end": 507797,
+  "n_records": 84633
+ },
+ "raw_bytes": 78563851,
+ "compression_level": 3,
+ "batches": [
+  1,
+  4,
+  16,
+  64,
+  256
+ ],
+ "orders": [
+  "arrival",
+  "per-source"
+ ],
+ "curve_prefixes": [
+  "2026-11-26-curve",
+  "2026-11-30-curve"
+ ],
+ "results": [
+  {
+   "config": "none",
+   "budget": null,
+   "n_dictionaries": 0,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 37669768,
+      "n_frames": 84633
+     },
+     "4": {
+      "compressed_bytes": 19255858,
+      "n_frames": 21159
+     },
+     "16": {
+      "compressed_bytes": 11143872,
+      "n_frames": 5290
+     },
+     "64": {
+      "compressed_bytes": 7694636,
+      "n_frames": 1323
+     },
+     "256": {
+      "compressed_bytes": 6486521,
+      "n_frames": 331
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 37669768,
+      "n_frames": 84633
+     },
+     "4": {
+      "compressed_bytes": 15427902,
+      "n_frames": 21159
+     },
+     "16": {
+      "compressed_bytes": 8552036,
+      "n_frames": 5290
+     },
+     "64": {
+      "compressed_bytes": 6197607,
+      "n_frames": 1323
+     },
+     "256": {
+      "compressed_bytes": 5421563,
+      "n_frames": 331
+     }
+    }
+   }
+  },
+  {
+   "config": "single-32k",
+   "budget": 32768,
+   "n_dictionaries": 1,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 9395221,
+      "n_frames": 84633
+     },
+     "4": {
+      "compressed_bytes": 7001049,
+      "n_frames": 21159
+     },
+     "16": {
+      "compressed_bytes": 6105256,
+      "n_frames": 5290
+     },
+     "64": {
+      "compressed_bytes": 5734132,
+      "n_frames": 1323
+     },
+     "256": {
+      "compressed_bytes": 5454826,
+      "n_frames": 331
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 9395221,
+      "n_frames": 84633
+     },
+     "4": {
+      "compressed_bytes": 6710860,
+      "n_frames": 21159
+     },
+     "16": {
+      "compressed_bytes": 5791157,
+      "n_frames": 5290
+     },
+     "64": {
+      "compressed_bytes": 5409307,
+      "n_frames": 1323
+     },
+     "256": {
+      "compressed_bytes": 5131695,
+      "n_frames": 331
+     }
+    }
+   }
+  },
+  {
+   "config": "method-32k",
+   "budget": 32768,
+   "n_dictionaries": 12,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 8532913,
+      "n_frames": 84633
+     },
+     "4": {
+      "compressed_bytes": 7070965,
+      "n_frames": 46921
+     },
+     "16": {
+      "compressed_bytes": 6880005,
+      "n_frames": 42119
+     },
+     "64": {
+      "compressed_bytes": 6849439,
+      "n_frames": 41576
+     },
+     "256": {
+      "compressed_bytes": 6849439,
+      "n_frames": 41576
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 8532913,
+      "n_frames": 84633
+     },
+     "4": {
+      "compressed_bytes": 6280891,
+      "n_frames": 21162
+     },
+     "16": {
+      "compressed_bytes": 5634489,
+      "n_frames": 5295
+     },
+     "64": {
+      "compressed_bytes": 5390098,
+      "n_frames": 1329
+     },
+     "256": {
+      "compressed_bytes": 5184988,
+      "n_frames": 337
+     }
+    }
+   }
+  },
+  {
+   "config": "single-128k",
+   "budget": 131072,
+   "n_dictionaries": 1,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 9295951,
+      "n_frames": 84633
+     },
+     "4": {
+      "compressed_bytes": 6948373,
+      "n_frames": 21159
+     },
+     "16": {
+      "compressed_bytes": 6044825,
+      "n_frames": 5290
+     },
+     "64": {
+      "compressed_bytes": 5731957,
+      "n_frames": 1323
+     },
+     "256": {
+      "compressed_bytes": 5708740,
+      "n_frames": 331
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 9295951,
+      "n_frames": 84633
+     },
+     "4": {
+      "compressed_bytes": 6792097,
+      "n_frames": 21159
+     },
+     "16": {
+      "compressed_bytes": 5986003,
+      "n_frames": 5290
+     },
+     "64": {
+      "compressed_bytes": 5722588,
+      "n_frames": 1323
+     },
+     "256": {
+      "compressed_bytes": 5712616,
+      "n_frames": 331
+     }
+    }
+   }
+  },
+  {
+   "config": "method-128k",
+   "budget": 131072,
+   "n_dictionaries": 14,
+   "bytes": {
+    "arrival": {
+     "1": {
+      "compressed_bytes": 8038894,
+      "n_frames": 84633
+     },
+     "4": {
+      "compressed_bytes": 6651454,
+      "n_frames": 46925
+     },
+     "16": {
+      "compressed_bytes": 6453070,
+      "n_frames": 42123
+     },
+     "64": {
+      "compressed_bytes": 6417535,
+      "n_frames": 41580
+     },
+     "256": {
+      "compressed_bytes": 6417535,
+      "n_frames": 41580
+     }
+    },
+    "per-source": {
+     "1": {
+      "compressed_bytes": 8038894,
+      "n_frames": 84633
+     },
+     "4": {
+      "compressed_bytes": 5911158,
+      "n_frames": 21162
+     },
+     "16": {
+      "compressed_bytes": 5295890,
+      "n_frames": 5295
+     },
+     "64": {
+      "compressed_bytes": 5182409,
+      "n_frames": 1329
+     },
+     "256": {
+      "compressed_bytes": 5165956,
+      "n_frames": 337
+     }
+    }
+   }
+  }
+ ],
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "load_average": {
+  "start": [
+   3.93,
+   4.92,
+   4.88
+  ],
+  "end": [
+   4.04,
+   4.84,
+   4.86
+  ]
+ },
+ "provenance": {
+  "script": "scripts/batch_test.py",
+  "git_commit": "d62a96f86d5f48a9c53f4fdcb46de0f6804f7b03",
+  "created_utc": "2026-12-01T12:34:41+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+   "machine": "redacted"
+  }
+ },
+ "wall_seconds": 37.0
+}

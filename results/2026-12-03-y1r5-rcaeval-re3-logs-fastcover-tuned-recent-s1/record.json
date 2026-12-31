@@ -1,0 +1,1599 @@
+{
+ "run_id": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s1",
+ "kind": "baseline",
+ "dataset": {
+  "corpus_id": "rcaeval-re3-logs",
+  "records_sha256": "96435f6312a2939eae6a3f731ee9226d366846825cc3be4c29859d25b9314ca1",
+  "origin": {
+   "dataset_id": "rcaeval-re3-ob",
+   "archive": "raw/rcaeval-re3-ob/RE3-OB.zip",
+   "archive_sha256": "4885c87665ee4f1c80734b0e8f0411f91f6dae5751b7506ee90a29f12d952ee7",
+   "source_url": "https://zenodo.org/records/14590730/files/RE3-OB.zip",
+   "licence": "CC-BY-4.0"
+  },
+  "split_version": "v1"
+ },
+ "data_scored": {
+  "block": "validation",
+  "start": 1047603,
+  "end": 1257124,
+  "n_records": 209521,
+  "subblock_starts": [
+   1047603,
+   1058079,
+   1068555,
+   1079031,
+   1089507,
+   1099983,
+   1110459,
+   1120935,
+   1131411,
+   1141887,
+   1152363,
+   1162840,
+   1173316,
+   1183792,
+   1194268,
+   1204744,
+   1215220,
+   1225696,
+   1236172,
+   1246648
+  ]
+ },
+ "tuning_feedback": {
+  "block": "scoring",
+  "n_records": 74679,
+  "bytes": 16764611,
+  "max_bytes": 16777216
+ },
+ "seeds": {
+  "training_sample": 1,
+  "scoring_sample": 1
+ },
+ "training_samples": {
+  "65536": {
+   "block": "mining",
+   "selection": "recent",
+   "seed": 1,
+   "target_bytes": 6553600,
+   "n_records": 24320,
+   "bytes": 6553610,
+   "sha256": "5bd128aeacbf600331300789095922f1fe5443d49a34308731cc2a003111fef3"
+  },
+  "131072": {
+   "block": "mining",
+   "selection": "recent",
+   "seed": 1,
+   "target_bytes": 13107200,
+   "n_records": 50804,
+   "bytes": 13107337,
+   "sha256": "eea63be1beb20d21d210181dd46eea0ab78a16347c8f9b799147d20e116234f3"
+  },
+  "262144": {
+   "block": "mining",
+   "selection": "recent",
+   "seed": 1,
+   "target_bytes": 26214400,
+   "n_records": 109280,
+   "bytes": 26214535,
+   "sha256": "0a69de53a29fcb16ae625127095724651f9d116ffec544458b4cc8a2cfe70e00"
+  },
+  "524288": {
+   "block": "mining",
+   "selection": "recent",
+   "seed": 1,
+   "target_bytes": 52428800,
+   "n_records": 225757,
+   "bytes": 52428818,
+   "sha256": "c3c17f1f153a27579fe5ef0bec341ee7aa92b2c4a932c6be4f6ee062d5b0b331"
+  }
+ },
+ "protocol_version": "v1-draft.2",
+ "protocol": {
+  "protocol_version": "v1-draft.2",
+  "note": "Machine-readable settings of PROTOCOL.md. Values marked as starting points there may change once baseline variance is known; a change bumps protocol_version.",
+  "zstd": {
+   "version": "1.5.7",
+   "python_bindings": "zstandard 0.25.0 (bundled libzstd 1.5.7)",
+   "trainer": "build/bin/dtrain (tools/dtrain.c, static libzstd 1.5.7, single-threaded)"
+  },
+  "compression_level": 3,
+  "frame": {
+   "format": "zstd1",
+   "magic_number": true,
+   "checksum": false,
+   "content_size": true,
+   "dict_id": true
+  },
+  "dictionary_ids": {
+   "first": 32768,
+   "last": 65535,
+   "header_bytes": 2,
+   "assignment": "sequential from 'first' within a run, in the order the dictionaries are trained"
+  },
+  "dictionary_sizes": [
+   16384,
+   32768,
+   65536
+  ],
+  "development_size": 32768,
+  "training_sample": {
+   "block": "mining",
+   "target_bytes_per_dict_byte": 100,
+   "selection": {
+    "uniform": "records drawn uniformly without replacement from the whole mining block (seeded), kept in time order",
+    "recent": "the most recent records of the mining block, contiguous",
+    "oldest": "the earliest records of the mining block, contiguous (training-window reference only)"
+   },
+   "default_selection": "uniform",
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "tuning": {
+   "score_block": "scoring",
+   "score_max_bytes": 16777216,
+   "score_selection": "uniform without replacement (seed = training-sample seed), in time order, when the block is larger",
+   "fastcover_grid": {
+    "k": [
+     50,
+     100,
+     200,
+     400,
+     800,
+     1600,
+     3200,
+     6400
+    ],
+    "d": [
+     6,
+     8
+    ],
+    "f": [
+     20
+    ],
+    "accel": [
+     1
+    ]
+   },
+   "cover_grid": {
+    "k": [
+     50,
+     100,
+     200,
+     400,
+     800,
+     1600,
+     3200,
+     6400
+    ],
+    "d": [
+     6,
+     8
+    ]
+   },
+   "grid_rule": "points with k larger than the dictionary size are skipped",
+   "tie_break": "first grid point in listed order"
+  },
+  "fastcover_default": {
+   "description": "what `zstd --train` does: libzstd's FastCOVER search over k with d=8, f=20, steps=4, accel=1, scoring on the last 25% of the samples",
+   "optimize": true,
+   "d": 8,
+   "f": 20,
+   "accel": 1,
+   "steps": 4,
+   "split": 0.75
+  },
+  "evaluation": {
+   "unit": "each raw record compressed independently into one frame with the shared dictionary",
+   "report": [
+    "total frame bytes",
+    "frame bytes excluding frame headers",
+    "per sub-block bytes (bootstrap units)",
+    "bytes by record-length class (log2 buckets)"
+   ],
+   "roundtrip_check": true,
+   "allowed_blocks_without_ledger": [
+    "scoring",
+    "validation"
+   ]
+  },
+  "decision_rules": {
+   "screening_min_validation_reduction": 0.01,
+   "screening_reference": "strongest validation-selected built-in baseline at the same dictionary size",
+   "confirmation": {
+    "method": "paired block bootstrap over the evaluated block's sub-blocks, combined with retraining on each training-sample seed",
+    "resamples": 10000,
+    "confidence": 0.95,
+    "bootstrap_seed": 20261201,
+    "claim": "the 95% interval of the relative byte reduction excludes zero"
+   },
+   "reuse_period": {
+    "days": 30,
+    "records_per_day": 1000000000
+   },
+   "time_limits": "the step durations in RESEARCH_DIRECTIONS.md; record the result when a limit expires, extend only with a written reason under Decisions in ROADMAP.md"
+  }
+ },
+ "zstd": {
+  "compressor": "python zstandard (libzstd 1.5.7)",
+  "trainer_version": "1.5.7"
+ },
+ "frame_settings": {
+  "format": "zstd1",
+  "magic_number": true,
+  "checksum": false,
+  "content_size": true,
+  "dict_id": true
+ },
+ "compression_level": 3,
+ "finalization": {
+  "level": 3,
+  "samples": "the training sample of the same size"
+ },
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "load_average": {
+  "start": [
+   4.21,
+   4.44,
+   4.0
+  ],
+  "end": [
+   5.73,
+   4.94,
+   4.23
+  ],
+  "note": "1/5/15-minute load; timings are only valid on an otherwise idle machine"
+ },
+ "provenance": {
+  "script": "scripts/run_baseline.py",
+  "git_commit": "6589962fc7f244c3869b8415fa4a2ef0a984d80a",
+  "created_utc": "2026-12-03T09:20:02+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "wall_seconds": 110.3,
+ "results": [
+  {
+   "method": "fastcover-tuned",
+   "dict_size": 65536,
+   "params": {
+    "k": 800,
+    "d": 6,
+    "f": 20,
+    "accel": 1
+   },
+   "trainer": {
+    "method": "fastcover",
+    "optimize": false,
+    "dict_bytes": 65536,
+    "dict_id": 32776,
+    "level": 3,
+    "k": 800,
+    "d": 6,
+    "f": 20,
+    "accel": 1,
+    "steps": 4,
+    "split": 1,
+    "n_samples": 24320,
+    "sample_bytes": 6553610,
+    "train_seconds": 0.204013,
+    "peak_rss_kb": 125268,
+    "zstd_version": "1.5.7",
+    "wall_seconds": 0.214056
+   },
+   "tuning": [
+    {
+     "params": {
+      "k": 50,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32768,
+     "train_seconds": 0.197637,
+     "peak_rss_kb": 125268,
+     "score_bytes": 4950187,
+     "score_python_seconds": 0.446
+    },
+    {
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32769,
+     "train_seconds": 0.204144,
+     "peak_rss_kb": 125268,
+     "score_bytes": 4727678,
+     "score_python_seconds": 0.463
+    },
+    {
+     "params": {
+      "k": 100,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32770,
+     "train_seconds": 0.190337,
+     "peak_rss_kb": 125268,
+     "score_bytes": 4286297,
+     "score_python_seconds": 0.436
+    },
+    {
+     "params": {
+      "k": 100,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32771,
+     "train_seconds": 0.195221,
+     "peak_rss_kb": 125268,
+     "score_bytes": 4170364,
+     "score_python_seconds": 0.437
+    },
+    {
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32772,
+     "train_seconds": 0.190038,
+     "peak_rss_kb": 125268,
+     "score_bytes": 3187310,
+     "score_python_seconds": 0.417
+    },
+    {
+     "params": {
+      "k": 200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32773,
+     "train_seconds": 0.207343,
+     "peak_rss_kb": 125268,
+     "score_bytes": 3312902,
+     "score_python_seconds": 0.434
+    },
+    {
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32774,
+     "train_seconds": 0.208088,
+     "peak_rss_kb": 125268,
+     "score_bytes": 3089261,
+     "score_python_seconds": 0.455
+    },
+    {
+     "params": {
+      "k": 400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32775,
+     "train_seconds": 0.201487,
+     "peak_rss_kb": 125268,
+     "score_bytes": 3110204,
+     "score_python_seconds": 0.426
+    },
+    {
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32776,
+     "train_seconds": 0.204013,
+     "peak_rss_kb": 125268,
+     "score_bytes": 2978598,
+     "score_python_seconds": 0.431
+    },
+    {
+     "params": {
+      "k": 800,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32777,
+     "train_seconds": 0.217095,
+     "peak_rss_kb": 125268,
+     "score_bytes": 3066161,
+     "score_python_seconds": 0.432
+    },
+    {
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32778,
+     "train_seconds": 0.202604,
+     "peak_rss_kb": 125268,
+     "score_bytes": 3001596,
+     "score_python_seconds": 0.456
+    },
+    {
+     "params": {
+      "k": 1600,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32779,
+     "train_seconds": 0.212748,
+     "peak_rss_kb": 125268,
+     "score_bytes": 3053452,
+     "score_python_seconds": 0.459
+    },
+    {
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32780,
+     "train_seconds": 0.205069,
+     "peak_rss_kb": 125268,
+     "score_bytes": 3010112,
+     "score_python_seconds": 0.424
+    },
+    {
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32781,
+     "train_seconds": 0.204667,
+     "peak_rss_kb": 125268,
+     "score_bytes": 3096107,
+     "score_python_seconds": 0.437
+    },
+    {
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32782,
+     "train_seconds": 0.226158,
+     "peak_rss_kb": 125268,
+     "score_bytes": 3084584,
+     "score_python_seconds": 0.466
+    },
+    {
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32783,
+     "train_seconds": 0.212103,
+     "peak_rss_kb": 125268,
+     "score_bytes": 3005920,
+     "score_python_seconds": 0.443
+    }
+   ],
+   "train_seconds": 3.278752,
+   "tuning_seconds": 7.644888934994117,
+   "peak_rss_kb": 125268,
+   "eval": {
+    "n_records": 209521,
+    "raw_bytes": 47064536,
+    "compressed_bytes": 8849971,
+    "frame_header_bytes": 1698719,
+    "compressed_bytes_excl_header": 7151252,
+    "ratio": 5.318044093025842,
+    "sections": {
+     "frame_header": 1698719,
+     "block_headers": 628563,
+     "literals_section": 2638956,
+     "sequences_section": 3883733
+    },
+    "literal_bytes_regenerated": 3118211,
+    "by_length_class": {
+     "<256": {
+      "n_records": 186970,
+      "raw_bytes": 40075959,
+      "compressed_bytes": 7645809
+     },
+     "<512": {
+      "n_records": 22540,
+      "raw_bytes": 6979774,
+      "compressed_bytes": 1199965
+     },
+     "<1024": {
+      "n_records": 8,
+      "raw_bytes": 4912,
+      "compressed_bytes": 2611
+     },
+     "<2048": {
+      "n_records": 3,
+      "raw_bytes": 3891,
+      "compressed_bytes": 1586
+     }
+    },
+    "subblocks": {
+     "raw_bytes": [
+      2357845,
+      2359845,
+      2349201,
+      2354087,
+      2350249,
+      2353192,
+      2349563,
+      2351640,
+      2350637,
+      2352203,
+      2348173,
+      2344324,
+      2360946,
+      2363056,
+      2353321,
+      2350606,
+      2354115,
+      2356107,
+      2349877,
+      2355549
+     ],
+     "compressed_bytes": [
+      440797,
+      442293,
+      439890,
+      444906,
+      440608,
+      443390,
+      440614,
+      440439,
+      439828,
+      442750,
+      443370,
+      442724,
+      446836,
+      443115,
+      442020,
+      441321,
+      444296,
+      444004,
+      442115,
+      444655
+     ]
+    }
+   },
+   "eval_python_seconds": 1.578,
+   "dictionary": {
+    "path": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s1/dicts/fastcover-tuned-65536.dict",
+    "bytes": 65536,
+    "dict_id": 32776,
+    "sha256": "02726b962c2ede747c7554318487e853463c8dacf2d637dc46d8f09c3dd35605"
+   }
+  },
+  {
+   "method": "fastcover-tuned",
+   "dict_size": 131072,
+   "params": {
+    "k": 800,
+    "d": 6,
+    "f": 20,
+    "accel": 1
+   },
+   "trainer": {
+    "method": "fastcover",
+    "optimize": false,
+    "dict_bytes": 131072,
+    "dict_id": 32792,
+    "level": 3,
+    "k": 800,
+    "d": 6,
+    "f": 20,
+    "accel": 1,
+    "steps": 4,
+    "split": 1,
+    "n_samples": 50804,
+    "sample_bytes": 13107337,
+    "train_seconds": 0.42232,
+    "peak_rss_kb": 134692,
+    "zstd_version": "1.5.7",
+    "wall_seconds": 0.441247
+   },
+   "tuning": [
+    {
+     "params": {
+      "k": 50,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32784,
+     "train_seconds": 0.454035,
+     "peak_rss_kb": 134692,
+     "score_bytes": 5432527,
+     "score_python_seconds": 0.478
+    },
+    {
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32785,
+     "train_seconds": 0.430656,
+     "peak_rss_kb": 134692,
+     "score_bytes": 4773688,
+     "score_python_seconds": 0.487
+    },
+    {
+     "params": {
+      "k": 100,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32786,
+     "train_seconds": 0.412521,
+     "peak_rss_kb": 134692,
+     "score_bytes": 4068513,
+     "score_python_seconds": 0.443
+    },
+    {
+     "params": {
+      "k": 100,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32787,
+     "train_seconds": 0.432498,
+     "peak_rss_kb": 134692,
+     "score_bytes": 3983519,
+     "score_python_seconds": 0.462
+    },
+    {
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32788,
+     "train_seconds": 0.41079,
+     "peak_rss_kb": 134692,
+     "score_bytes": 3296643,
+     "score_python_seconds": 0.451
+    },
+    {
+     "params": {
+      "k": 200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32789,
+     "train_seconds": 0.447239,
+     "peak_rss_kb": 134692,
+     "score_bytes": 3379456,
+     "score_python_seconds": 0.721
+    },
+    {
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32790,
+     "train_seconds": 0.579802,
+     "peak_rss_kb": 134692,
+     "score_bytes": 3171584,
+     "score_python_seconds": 0.579
+    },
+    {
+     "params": {
+      "k": 400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32791,
+     "train_seconds": 0.569628,
+     "peak_rss_kb": 134692,
+     "score_bytes": 3098930,
+     "score_python_seconds": 0.56
+    },
+    {
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32792,
+     "train_seconds": 0.42232,
+     "peak_rss_kb": 134692,
+     "score_bytes": 3053502,
+     "score_python_seconds": 0.502
+    },
+    {
+     "params": {
+      "k": 800,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32793,
+     "train_seconds": 0.531611,
+     "peak_rss_kb": 134692,
+     "score_bytes": 3118170,
+     "score_python_seconds": 0.832
+    },
+    {
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32794,
+     "train_seconds": 0.500968,
+     "peak_rss_kb": 134692,
+     "score_bytes": 3092520,
+     "score_python_seconds": 0.788
+    },
+    {
+     "params": {
+      "k": 1600,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32795,
+     "train_seconds": 0.451843,
+     "peak_rss_kb": 134692,
+     "score_bytes": 3082162,
+     "score_python_seconds": 0.652
+    },
+    {
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32796,
+     "train_seconds": 0.522031,
+     "peak_rss_kb": 134692,
+     "score_bytes": 3109958,
+     "score_python_seconds": 0.45
+    },
+    {
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32797,
+     "train_seconds": 0.427057,
+     "peak_rss_kb": 134692,
+     "score_bytes": 3112280,
+     "score_python_seconds": 0.756
+    },
+    {
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32798,
+     "train_seconds": 0.460548,
+     "peak_rss_kb": 134692,
+     "score_bytes": 3108496,
+     "score_python_seconds": 0.555
+    },
+    {
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32799,
+     "train_seconds": 0.442482,
+     "peak_rss_kb": 134692,
+     "score_bytes": 3112461,
+     "score_python_seconds": 0.5
+    }
+   ],
+   "train_seconds": 7.496029,
+   "tuning_seconds": 9.798888934994116,
+   "peak_rss_kb": 134692,
+   "eval": {
+    "n_records": 209521,
+    "raw_bytes": 47064536,
+    "compressed_bytes": 9034349,
+    "frame_header_bytes": 1698719,
+    "compressed_bytes_excl_header": 7335630,
+    "ratio": 5.209510502638319,
+    "sections": {
+     "frame_header": 1698719,
+     "block_headers": 628563,
+     "literals_section": 1984284,
+     "sequences_section": 4722783
+    },
+    "literal_bytes_regenerated": 2009935,
+    "by_length_class": {
+     "<256": {
+      "n_records": 186970,
+      "raw_bytes": 40075959,
+      "compressed_bytes": 7739021
+     },
+     "<512": {
+      "n_records": 22540,
+      "raw_bytes": 6979774,
+      "compressed_bytes": 1292413
+     },
+     "<1024": {
+      "n_records": 8,
+      "raw_bytes": 4912,
+      "compressed_bytes": 2508
+     },
+     "<2048": {
+      "n_records": 3,
+      "raw_bytes": 3891,
+      "compressed_bytes": 407
+     }
+    },
+    "subblocks": {
+     "raw_bytes": [
+      2357845,
+      2359845,
+      2349201,
+      2354087,
+      2350249,
+      2353192,
+      2349563,
+      2351640,
+      2350637,
+      2352203,
+      2348173,
+      2344324,
+      2360946,
+      2363056,
+      2353321,
+      2350606,
+      2354115,
+      2356107,
+      2349877,
+      2355549
+     ],
+     "compressed_bytes": [
+      450209,
+      451665,
+      448674,
+      454520,
+      452130,
+      453155,
+      449712,
+      449866,
+      450079,
+      452719,
+      452565,
+      450752,
+      455119,
+      452067,
+      450810,
+      448822,
+      451969,
+      453629,
+      452345,
+      453542
+     ]
+    }
+   },
+   "eval_python_seconds": 1.778,
+   "dictionary": {
+    "path": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s1/dicts/fastcover-tuned-131072.dict",
+    "bytes": 131072,
+    "dict_id": 32792,
+    "sha256": "0e9ff3f63887876fc795e9fef1a1c5b58d61fa0e892f1df949860464f472c7c9"
+   }
+  },
+  {
+   "method": "fastcover-tuned",
+   "dict_size": 262144,
+   "params": {
+    "k": 3200,
+    "d": 8,
+    "f": 20,
+    "accel": 1
+   },
+   "trainer": {
+    "method": "fastcover",
+    "optimize": false,
+    "dict_bytes": 262144,
+    "dict_id": 32813,
+    "level": 3,
+    "k": 3200,
+    "d": 8,
+    "f": 20,
+    "accel": 1,
+    "steps": 4,
+    "split": 1,
+    "n_samples": 109280,
+    "sample_bytes": 26214535,
+    "train_seconds": 1.103976,
+    "peak_rss_kb": 150992,
+    "zstd_version": "1.5.7",
+    "wall_seconds": 1.14765
+   },
+   "tuning": [
+    {
+     "params": {
+      "k": 50,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32800,
+     "train_seconds": 0.937582,
+     "peak_rss_kb": 150992,
+     "score_bytes": 5019888,
+     "score_python_seconds": 0.539
+    },
+    {
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32801,
+     "train_seconds": 1.042462,
+     "peak_rss_kb": 150992,
+     "score_bytes": 4693892,
+     "score_python_seconds": 0.574
+    },
+    {
+     "params": {
+      "k": 100,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32802,
+     "train_seconds": 1.206199,
+     "peak_rss_kb": 150992,
+     "score_bytes": 4119252,
+     "score_python_seconds": 0.734
+    },
+    {
+     "params": {
+      "k": 100,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32803,
+     "train_seconds": 1.051843,
+     "peak_rss_kb": 150992,
+     "score_bytes": 4121301,
+     "score_python_seconds": 0.533
+    },
+    {
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32804,
+     "train_seconds": 1.03085,
+     "peak_rss_kb": 150992,
+     "score_bytes": 3112101,
+     "score_python_seconds": 0.528
+    },
+    {
+     "params": {
+      "k": 200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32805,
+     "train_seconds": 1.055823,
+     "peak_rss_kb": 150992,
+     "score_bytes": 3288854,
+     "score_python_seconds": 0.669
+    },
+    {
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32806,
+     "train_seconds": 1.135462,
+     "peak_rss_kb": 150992,
+     "score_bytes": 3136422,
+     "score_python_seconds": 0.562
+    },
+    {
+     "params": {
+      "k": 400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32807,
+     "train_seconds": 1.175894,
+     "peak_rss_kb": 150992,
+     "score_bytes": 3119589,
+     "score_python_seconds": 0.54
+    },
+    {
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32808,
+     "train_seconds": 0.884803,
+     "peak_rss_kb": 150992,
+     "score_bytes": 2959961,
+     "score_python_seconds": 0.482
+    },
+    {
+     "params": {
+      "k": 800,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32809,
+     "train_seconds": 0.949648,
+     "peak_rss_kb": 150992,
+     "score_bytes": 3117182,
+     "score_python_seconds": 0.506
+    },
+    {
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32810,
+     "train_seconds": 0.883571,
+     "peak_rss_kb": 150992,
+     "score_bytes": 3093205,
+     "score_python_seconds": 0.632
+    },
+    {
+     "params": {
+      "k": 1600,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32811,
+     "train_seconds": 0.888598,
+     "peak_rss_kb": 150992,
+     "score_bytes": 3028944,
+     "score_python_seconds": 0.602
+    },
+    {
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32812,
+     "train_seconds": 1.033233,
+     "peak_rss_kb": 150992,
+     "score_bytes": 3016457,
+     "score_python_seconds": 0.552
+    },
+    {
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32813,
+     "train_seconds": 1.103976,
+     "peak_rss_kb": 150992,
+     "score_bytes": 2958303,
+     "score_python_seconds": 0.56
+    },
+    {
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32814,
+     "train_seconds": 1.058137,
+     "peak_rss_kb": 150992,
+     "score_bytes": 3028207,
+     "score_python_seconds": 0.652
+    },
+    {
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32815,
+     "train_seconds": 0.961416,
+     "peak_rss_kb": 150992,
+     "score_bytes": 2968333,
+     "score_python_seconds": 0.536
+    }
+   ],
+   "train_seconds": 16.399497,
+   "tuning_seconds": 9.783888934994117,
+   "peak_rss_kb": 150992,
+   "eval": {
+    "n_records": 209521,
+    "raw_bytes": 47064536,
+    "compressed_bytes": 8732214,
+    "frame_header_bytes": 1698719,
+    "compressed_bytes_excl_header": 7033495,
+    "ratio": 5.38975980203875,
+    "sections": {
+     "frame_header": 1698719,
+     "block_headers": 628563,
+     "literals_section": 2308355,
+     "sequences_section": 4096577
+    },
+    "literal_bytes_regenerated": 2630488,
+    "by_length_class": {
+     "<256": {
+      "n_records": 186970,
+      "raw_bytes": 40075959,
+      "compressed_bytes": 7531473
+     },
+     "<512": {
+      "n_records": 22540,
+      "raw_bytes": 6979774,
+      "compressed_bytes": 1196561
+     },
+     "<1024": {
+      "n_records": 8,
+      "raw_bytes": 4912,
+      "compressed_bytes": 2597
+     },
+     "<2048": {
+      "n_records": 3,
+      "raw_bytes": 3891,
+      "compressed_bytes": 1583
+     }
+    },
+    "subblocks": {
+     "raw_bytes": [
+      2357845,
+      2359845,
+      2349201,
+      2354087,
+      2350249,
+      2353192,
+      2349563,
+      2351640,
+      2350637,
+      2352203,
+      2348173,
+      2344324,
+      2360946,
+      2363056,
+      2353321,
+      2350606,
+      2354115,
+      2356107,
+      2349877,
+      2355549
+     ],
+     "compressed_bytes": [
+      437133,
+      436857,
+      436010,
+      440070,
+      435285,
+      437502,
+      434421,
+      435720,
+      434346,
+      437331,
+      436686,
+      436148,
+      440332,
+      437489,
+      435522,
+      435490,
+      437417,
+      436737,
+      435281,
+      436437
+     ]
+    }
+   },
+   "eval_python_seconds": 2.082,
+   "dictionary": {
+    "path": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s1/dicts/fastcover-tuned-262144.dict",
+    "bytes": 262144,
+    "dict_id": 32813,
+    "sha256": "5fac0db95231c6746360aec7f6536388602ce7fccb4428aff03ad457b05c7821"
+   }
+  },
+  {
+   "method": "fastcover-tuned",
+   "dict_size": 524288,
+   "params": {
+    "k": 6400,
+    "d": 8,
+    "f": 20,
+    "accel": 1
+   },
+   "trainer": {
+    "method": "fastcover",
+    "optimize": false,
+    "dict_bytes": 524288,
+    "dict_id": 32831,
+    "level": 3,
+    "k": 6400,
+    "d": 8,
+    "f": 20,
+    "accel": 1,
+    "steps": 4,
+    "split": 1,
+    "n_samples": 225757,
+    "sample_bytes": 52428818,
+    "train_seconds": 1.915971,
+    "peak_rss_kb": 182912,
+    "zstd_version": "1.5.7",
+    "wall_seconds": 1.987812
+   },
+   "tuning": [
+    {
+     "params": {
+      "k": 50,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32816,
+     "train_seconds": 2.138727,
+     "peak_rss_kb": 182912,
+     "score_bytes": 5199230,
+     "score_python_seconds": 0.613
+    },
+    {
+     "params": {
+      "k": 50,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32817,
+     "train_seconds": 2.119715,
+     "peak_rss_kb": 182912,
+     "score_bytes": 5057874,
+     "score_python_seconds": 0.929
+    },
+    {
+     "params": {
+      "k": 100,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32818,
+     "train_seconds": 2.304846,
+     "peak_rss_kb": 182912,
+     "score_bytes": 3922932,
+     "score_python_seconds": 0.938
+    },
+    {
+     "params": {
+      "k": 100,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32819,
+     "train_seconds": 2.271716,
+     "peak_rss_kb": 182912,
+     "score_bytes": 3914702,
+     "score_python_seconds": 0.592
+    },
+    {
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32820,
+     "train_seconds": 2.073535,
+     "peak_rss_kb": 182912,
+     "score_bytes": 3459947,
+     "score_python_seconds": 0.884
+    },
+    {
+     "params": {
+      "k": 200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32821,
+     "train_seconds": 2.216354,
+     "peak_rss_kb": 182912,
+     "score_bytes": 3544390,
+     "score_python_seconds": 0.637
+    },
+    {
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32822,
+     "train_seconds": 2.161675,
+     "peak_rss_kb": 182912,
+     "score_bytes": 3394014,
+     "score_python_seconds": 0.637
+    },
+    {
+     "params": {
+      "k": 400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32823,
+     "train_seconds": 1.930928,
+     "peak_rss_kb": 182912,
+     "score_bytes": 3353068,
+     "score_python_seconds": 0.513
+    },
+    {
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32824,
+     "train_seconds": 1.731768,
+     "peak_rss_kb": 182912,
+     "score_bytes": 3334127,
+     "score_python_seconds": 0.513
+    },
+    {
+     "params": {
+      "k": 800,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32825,
+     "train_seconds": 1.784694,
+     "peak_rss_kb": 182912,
+     "score_bytes": 3383036,
+     "score_python_seconds": 0.476
+    },
+    {
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32826,
+     "train_seconds": 1.821562,
+     "peak_rss_kb": 182912,
+     "score_bytes": 3377136,
+     "score_python_seconds": 0.457
+    },
+    {
+     "params": {
+      "k": 1600,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32827,
+     "train_seconds": 1.745896,
+     "peak_rss_kb": 182912,
+     "score_bytes": 3381547,
+     "score_python_seconds": 0.518
+    },
+    {
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32828,
+     "train_seconds": 1.943486,
+     "peak_rss_kb": 182912,
+     "score_bytes": 3391400,
+     "score_python_seconds": 0.501
+    },
+    {
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32829,
+     "train_seconds": 2.072992,
+     "peak_rss_kb": 182912,
+     "score_bytes": 3305627,
+     "score_python_seconds": 0.593
+    },
+    {
+     "params": {
+      "k": 6400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32830,
+     "train_seconds": 1.996442,
+     "peak_rss_kb": 182912,
+     "score_bytes": 3338238,
+     "score_python_seconds": 0.565
+    },
+    {
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "dict_id": 32831,
+     "train_seconds": 1.915971,
+     "peak_rss_kb": 182912,
+     "score_bytes": 3249271,
+     "score_python_seconds": 0.507
+    }
+   ],
+   "train_seconds": 32.230306999999996,
+   "tuning_seconds": 10.455888934994116,
+   "peak_rss_kb": 182912,
+   "eval": {
+    "n_records": 209521,
+    "raw_bytes": 47064536,
+    "compressed_bytes": 9479843,
+    "frame_header_bytes": 1698719,
+    "compressed_bytes_excl_header": 7781124,
+    "ratio": 4.964695723336346,
+    "sections": {
+     "frame_header": 1698719,
+     "block_headers": 628563,
+     "literals_section": 2251028,
+     "sequences_section": 4901533
+    },
+    "literal_bytes_regenerated": 2680912,
+    "by_length_class": {
+     "<256": {
+      "n_records": 186970,
+      "raw_bytes": 40075959,
+      "compressed_bytes": 8206926
+     },
+     "<512": {
+      "n_records": 22540,
+      "raw_bytes": 6979774,
+      "compressed_bytes": 1270954
+     },
+     "<1024": {
+      "n_records": 8,
+      "raw_bytes": 4912,
+      "compressed_bytes": 1799
+     },
+     "<2048": {
+      "n_records": 3,
+      "raw_bytes": 3891,
+      "compressed_bytes": 164
+     }
+    },
+    "subblocks": {
+     "raw_bytes": [
+      2357845,
+      2359845,
+      2349201,
+      2354087,
+      2350249,
+      2353192,
+      2349563,
+      2351640,
+      2350637,
+      2352203,
+      2348173,
+      2344324,
+      2360946,
+      2363056,
+      2353321,
+      2350606,
+      2354115,
+      2356107,
+      2349877,
+      2355549
+     ],
+     "compressed_bytes": [
+      475227,
+      472394,
+      471146,
+      473797,
+      475047,
+      474049,
+      471594,
+      474913,
+      472849,
+      472855,
+      473082,
+      471816,
+      475856,
+      477332,
+      475294,
+      473982,
+      475513,
+      473601,
+      473435,
+      476061
+     ]
+    }
+   },
+   "eval_python_seconds": 1.964,
+   "dictionary": {
+    "path": "2026-12-03-y1r5-rcaeval-re3-logs-fastcover-tuned-recent-s1/dicts/fastcover-tuned-524288.dict",
+    "bytes": 524288,
+    "dict_id": 32831,
+    "sha256": "eaa94f30d7b79f631de96eff942adc4fde76228499315348b3fac48b2e9d6a3e"
+   }
+  }
+ ]
+}

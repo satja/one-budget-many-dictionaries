@@ -1,0 +1,59 @@
+{
+ "dataset": "rcaeval-re3-logs",
+ "records_sha256": "96435f6312a2939eae6a3f731ee9226d366846825cc3be4c29859d25b9314ca1",
+ "seed": 1,
+ "n_records": 209521,
+ "training_records": 256,
+ "sample_sha256": "04b905e6db77b6ef9d9b101cfeca34841429447ae517fbc2e8ff9b8ed4ec364a",
+ "raw_bytes": 47064536,
+ "data_scored": {
+  "block": "validation",
+  "start": 1047603,
+  "end": 1257124
+ },
+ "results": [
+  {
+   "codec": "fsst",
+   "binary_sha256": "d9b95dba830465a6c472152783f24370ba70e6c5067486a1f880defe26767b02",
+   "model_bytes": 786,
+   "compressed_bytes": 16342552,
+   "roundtrip": true,
+   "fits": true
+  },
+  {
+   "codec": "pbc",
+   "binary_sha256": "c3f7e57fcfe2e6cabd4512a8916eba5c2ffb18ee1ca5db43f2043d8761237007",
+   "model_bytes": 6887,
+   "compressed_bytes": 47274057,
+   "roundtrip": true,
+   "fits": true
+  },
+  {
+   "codec": "pbc-fsst",
+   "binary_sha256": "c3f7e57fcfe2e6cabd4512a8916eba5c2ffb18ee1ca5db43f2043d8761237007",
+   "model_bytes": 1748229,
+   "compressed_bytes": 22927407,
+   "roundtrip": true,
+   "fits": false
+  }
+ ],
+ "revisions": {
+  "fsst": "e638d4cf8c26129d73c242a4127b42b975de5b63",
+  "pbc": "bac1f86d29624cb585bb4475235d22a28e60ffea"
+ },
+ "pbc_patterns": 50,
+ "budget": 131072,
+ "run_id": "revision-codecs-rcaeval-re3-logs-s1",
+ "provenance": {
+  "script": "paper/codecs/compare.py",
+  "git_commit": "302fa67f07f119ebec696f935bb6d3e72f6af9f8",
+  "created_utc": "2026-12-24T06:50:17+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ }
+}

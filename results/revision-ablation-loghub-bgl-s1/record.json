@@ -1,0 +1,4173 @@
+{
+ "run_id": "revision-ablation-loghub-bgl-s1",
+ "source_run": "2026-12-01-v3g-loghub-bgl-s1",
+ "source_sha256": "94cbb1c1ec367b311187f7ade1342e5d4c9bf424ea448a3fac4ce81f5eb8326c",
+ "dataset": {
+  "corpus_id": "loghub-bgl",
+  "records_sha256": "4406d0df957f37e66766c2c68a629c7a5b0931fc50ae1f0a365fc261c99ee823",
+  "split_version": "v1"
+ },
+ "data_scored": {
+  "block": "validation",
+  "start": 2373975,
+  "end": 2848772,
+  "n_records": 474797
+ },
+ "seed": 1,
+ "results": [
+  {
+   "budget": 32768,
+   "variant": "equal",
+   "groups": [
+    {
+     "size": 32768,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 7031810,
+        "trainer_seconds": 0.190109
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 6890641,
+        "trainer_seconds": 0.197345
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 7128709,
+        "trainer_seconds": 0.204124
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 6900058,
+        "trainer_seconds": 0.192024
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 6975376,
+        "trainer_seconds": 0.184087
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 6960934,
+        "trainer_seconds": 0.18393
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 129974,
+      "refinalized": false,
+      "refinal_judge_bytes": 6907402
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/equal/32768/g0.dict",
+      "bytes": 32768,
+      "sha256": "61ad8d32b73e8e777b43f58779e61bcc8d3d3d4f0aeaa9c170c9d3a3aa94cbb0"
+     }
+    }
+   ],
+   "compressed_bytes": 27015147,
+   "subblocks": [
+    1234268,
+    1688776,
+    1496302,
+    1492554,
+    1437486,
+    1225622,
+    1273929,
+    1329501,
+    1478243,
+    1354799,
+    1340423,
+    1481472,
+    1508871,
+    1278570,
+    1249789,
+    1241096,
+    1227106,
+    1236857,
+    1219860,
+    1219623
+   ],
+   "workflow_seconds": 15.999776105993078
+  },
+  {
+   "budget": 32768,
+   "variant": "proportional",
+   "groups": [
+    {
+     "size": 32768,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 7031810,
+        "trainer_seconds": 0.189246
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 6890641,
+        "trainer_seconds": 0.186707
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 7128709,
+        "trainer_seconds": 0.182919
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 6900058,
+        "trainer_seconds": 0.184404
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 6975376,
+        "trainer_seconds": 0.182178
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 6960934,
+        "trainer_seconds": 0.186493
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 129974,
+      "refinalized": false,
+      "refinal_judge_bytes": 6907402
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/proportional/32768/g0.dict",
+      "bytes": 32768,
+      "sha256": "61ad8d32b73e8e777b43f58779e61bcc8d3d3d4f0aeaa9c170c9d3a3aa94cbb0"
+     }
+    }
+   ],
+   "compressed_bytes": 27015147,
+   "subblocks": [
+    1234268,
+    1688776,
+    1496302,
+    1492554,
+    1437486,
+    1225622,
+    1273929,
+    1329501,
+    1478243,
+    1354799,
+    1340423,
+    1481472,
+    1508871,
+    1278570,
+    1249789,
+    1241096,
+    1227106,
+    1236857,
+    1219860,
+    1219623
+   ],
+   "workflow_seconds": 15.136720833004802
+  },
+  {
+   "budget": 32768,
+   "variant": "label-dp",
+   "groups": [
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 445,
+        "trainer_seconds": 0.010189
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 422,
+        "trainer_seconds": 0.007529
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 429,
+        "trainer_seconds": 0.010221
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 272,
+        "trainer_seconds": 0.007561
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 442,
+        "trainer_seconds": 0.010148
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 426,
+        "trainer_seconds": 0.007328
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 6,
+      "refinalized": true,
+      "refinal_judge_bytes": 268
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/32768/g0.dict",
+      "bytes": 1023,
+      "sha256": "8e76e43a26d0c81f1be9166925115d397e3c86b2eb6e54620e79a1278240e79d"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 208,
+        "trainer_seconds": 0.010477
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 213,
+        "trainer_seconds": 0.006922
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 213,
+        "trainer_seconds": 0.009424
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 208,
+        "trainer_seconds": 0.007458
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 215,
+        "trainer_seconds": 0.009391
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 215,
+        "trainer_seconds": 0.007147
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 2,
+      "refinalized": false,
+      "refinal_judge_bytes": 208
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/32768/g1.dict",
+      "bytes": 1024,
+      "sha256": "6c04c11429a53629b94310a5c406920476f89d5b390d161b55409dd7b9e604e8"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 800,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 184,
+        "trainer_seconds": 0.011841
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 207,
+        "trainer_seconds": 0.007773
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 191,
+        "trainer_seconds": 0.01116
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 177,
+        "trainer_seconds": 0.009109
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 176,
+        "trainer_seconds": 0.010934
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 182,
+        "trainer_seconds": 0.008029
+       }
+      ],
+      "chosen": "mining+200",
+      "judge_records": 3,
+      "refinalized": true,
+      "refinal_judge_bytes": 175
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/32768/g2.dict",
+      "bytes": 1024,
+      "sha256": "048a7b09ed06d3faed7effc4d94c6626cbe536a1778bb27d317e937355690eff"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 317,
+        "trainer_seconds": 0.02245
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 321,
+        "trainer_seconds": 0.013488
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 331,
+        "trainer_seconds": 0.022304
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 313,
+        "trainer_seconds": 0.013349
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 317,
+        "trainer_seconds": 0.02279
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 307,
+        "trainer_seconds": 0.012957
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 7,
+      "refinalized": false,
+      "refinal_judge_bytes": 310
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/32768/g3.dict",
+      "bytes": 4096,
+      "sha256": "e0a47ddfd10f00f6a16da7eab8d2561dbc6bb1a8a5bcb51e22bdc0594388304a"
+     }
+    },
+    {
+     "size": 8192,
+     "calls": 22,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 93,
+        "trainer_seconds": 0.028796
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 122,
+        "trainer_seconds": 0.021749
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 93,
+        "trainer_seconds": 0.032026
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 92,
+        "trainer_seconds": 0.022937
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 93,
+        "trainer_seconds": 0.029023
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 96,
+        "trainer_seconds": 0.022126
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 2,
+      "refinalized": false,
+      "refinal_judge_bytes": 92
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/32768/g4.dict",
+      "bytes": 8192,
+      "sha256": "ec5fdceb498900da40b21391d12b47d2118bf623a2cae6650830bc1612aa8c7e"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 49,
+        "trainer_seconds": 0.01676
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 47,
+        "trainer_seconds": 0.01307
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 49,
+        "trainer_seconds": 0.017589
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 48,
+        "trainer_seconds": 0.015028
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 49,
+        "trainer_seconds": 0.014839
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 48,
+        "trainer_seconds": 0.012174
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 1,
+      "refinalized": false,
+      "refinal_judge_bytes": 48
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/32768/g5.dict",
+      "bytes": 4096,
+      "sha256": "6bd13af9e52fa50c73e84e3e3c1d9ed191e67b9ae72d10ee6a46aa4f3ca4a0c6"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.012256
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.012977
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.01215
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.012482
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.011975
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.013019
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 30,
+      "refinalized": true,
+      "refinal_judge_bytes": 1357
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/32768/g6.dict",
+      "bytes": 4096,
+      "sha256": "2454fc1bfcb188c48298f48a59ec8f084e2867528346b881e9a4b8c3afedcfd4"
+     }
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 85,
+        "trainer_seconds": 0.010002
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 86,
+        "trainer_seconds": 0.008583
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 85,
+        "trainer_seconds": 0.009731
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 88,
+        "trainer_seconds": 0.009256
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 85,
+        "trainer_seconds": 0.00994
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 85,
+        "trainer_seconds": 0.00864
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 2,
+      "refinalized": true,
+      "refinal_judge_bytes": 84
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/32768/g7.dict",
+      "bytes": 2048,
+      "sha256": "8059fb4a701f27c2e58515e9b01de15dde308f0b8e89f18cac09e2496aa1828e"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.008901
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1916,
+        "trainer_seconds": 0.009004
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.008803
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 2025,
+        "trainer_seconds": 0.008894
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.012061
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1959,
+        "trainer_seconds": 0.008932
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 44,
+      "refinalized": false,
+      "refinal_judge_bytes": 1917
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/32768/g10.dict",
+      "bytes": 2048,
+      "sha256": "38a0735465b9c41ff6b6863f8e27ee7f74d6fa62f8334089c6e6a4664198cd37"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 100,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 52,
+        "trainer_seconds": 0.008457
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 50,
+        "trainer_seconds": 0.006433
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 44,
+        "trainer_seconds": 0.008814
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 44,
+        "trainer_seconds": 0.007776
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 45,
+        "trainer_seconds": 0.008703
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 50,
+        "trainer_seconds": 0.008028
+       }
+      ],
+      "chosen": "mining+100",
+      "judge_records": 1,
+      "refinalized": false,
+      "refinal_judge_bytes": 44
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/32768/g12.dict",
+      "bytes": 1024,
+      "sha256": "0b5a3dc4d2894d7954da8749347c4b6593000bb5886ce98180367835431f6e2c"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 6961196,
+        "trainer_seconds": 0.034
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 6746874,
+        "trainer_seconds": 0.033158
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 6984951,
+        "trainer_seconds": 0.034841
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 6976483,
+        "trainer_seconds": 0.036385
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 7212720,
+        "trainer_seconds": 0.040057
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 7005475,
+        "trainer_seconds": 0.033459
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 129876,
+      "refinalized": true,
+      "refinal_judge_bytes": 6745468
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/32768/g15.dict",
+      "bytes": 4096,
+      "sha256": "5ae520fd3f72c92c96fcdf73479a47146ccfdbb8744a1654107c4e398d28dbb7"
+     }
+    }
+   ],
+   "compressed_bytes": 26797970,
+   "subblocks": [
+    1204900,
+    1739301,
+    1439960,
+    1447637,
+    1429322,
+    1205769,
+    1273348,
+    1322223,
+    1456552,
+    1331830,
+    1325362,
+    1463422,
+    1494889,
+    1283043,
+    1264747,
+    1256366,
+    1202761,
+    1252885,
+    1203883,
+    1199770
+   ],
+   "workflow_seconds": 14.076619526997092
+  },
+  {
+   "budget": 65536,
+   "variant": "equal",
+   "groups": [
+    {
+     "size": 65536,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 7101011,
+        "trainer_seconds": 0.369832
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 6934786,
+        "trainer_seconds": 0.367522
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 7096756,
+        "trainer_seconds": 0.370806
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 7034660,
+        "trainer_seconds": 0.375973
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 7181199,
+        "trainer_seconds": 0.405775
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 7064799,
+        "trainer_seconds": 0.386316
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 129974,
+      "refinalized": false,
+      "refinal_judge_bytes": 6935741
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/equal/65536/g0.dict",
+      "bytes": 65536,
+      "sha256": "514f92c1ef5230ac0465ff3d4baac05c698f46ce91c7e6d7fba911fd3c9b686b"
+     }
+    }
+   ],
+   "compressed_bytes": 26748839,
+   "subblocks": [
+    1258285,
+    1512608,
+    1442794,
+    1433511,
+    1385715,
+    1260109,
+    1294253,
+    1326810,
+    1439391,
+    1337367,
+    1339414,
+    1437501,
+    1481839,
+    1297027,
+    1259802,
+    1258185,
+    1234398,
+    1252022,
+    1253474,
+    1244334
+   ],
+   "workflow_seconds": 20.12170343499747
+  },
+  {
+   "budget": 65536,
+   "variant": "proportional",
+   "groups": [
+    {
+     "size": 65536,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 7101011,
+        "trainer_seconds": 0.443173
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 6934786,
+        "trainer_seconds": 0.364969
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 7096756,
+        "trainer_seconds": 0.390816
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 7034660,
+        "trainer_seconds": 0.387199
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 7181199,
+        "trainer_seconds": 0.380883
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 7064799,
+        "trainer_seconds": 0.407558
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 129974,
+      "refinalized": false,
+      "refinal_judge_bytes": 6935741
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/proportional/65536/g0.dict",
+      "bytes": 65536,
+      "sha256": "514f92c1ef5230ac0465ff3d4baac05c698f46ce91c7e6d7fba911fd3c9b686b"
+     }
+    }
+   ],
+   "compressed_bytes": 26748839,
+   "subblocks": [
+    1258285,
+    1512608,
+    1442794,
+    1433511,
+    1385715,
+    1260109,
+    1294253,
+    1326810,
+    1439391,
+    1337367,
+    1339414,
+    1437501,
+    1481839,
+    1297027,
+    1259802,
+    1258185,
+    1234398,
+    1252022,
+    1253474,
+    1244334
+   ],
+   "workflow_seconds": 22.008559455993236
+  },
+  {
+   "budget": 65536,
+   "variant": "label-dp",
+   "groups": [
+    {
+     "size": 16384,
+     "calls": 22,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 285,
+        "trainer_seconds": 0.104421
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 284,
+        "trainer_seconds": 0.048317
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 433,
+        "trainer_seconds": 0.092296
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 287,
+        "trainer_seconds": 0.062256
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 424,
+        "trainer_seconds": 0.097942
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 282,
+        "trainer_seconds": 0.062615
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 6,
+      "refinalized": false,
+      "refinal_judge_bytes": 282
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/65536/g0.dict",
+      "bytes": 16384,
+      "sha256": "713c3ec7aba841aeb29044b246c3ee8d2322ba296b709d229ffbdfdff9f48fde"
+     }
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 208,
+        "trainer_seconds": 0.013715
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 213,
+        "trainer_seconds": 0.009689
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 213,
+        "trainer_seconds": 0.012142
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 208,
+        "trainer_seconds": 0.011515
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 215,
+        "trainer_seconds": 0.011496
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 215,
+        "trainer_seconds": 0.010695
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 2,
+      "refinalized": false,
+      "refinal_judge_bytes": 208
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/65536/g1.dict",
+      "bytes": 1024,
+      "sha256": "6c04c11429a53629b94310a5c406920476f89d5b390d161b55409dd7b9e604e8"
+     }
+    },
+    {
+     "size": 16384,
+     "calls": 22,
+     "params": {
+      "k": 50,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 140,
+        "trainer_seconds": 0.118138
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 146,
+        "trainer_seconds": 0.048928
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 141,
+        "trainer_seconds": 0.120959
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 143,
+        "trainer_seconds": 0.052908
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 144,
+        "trainer_seconds": 0.118653
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 150,
+        "trainer_seconds": 0.066563
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 3,
+      "refinalized": false,
+      "refinal_judge_bytes": 140
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/65536/g2.dict",
+      "bytes": 16384,
+      "sha256": "ed92bbdad9e9dfb31aacb3d88c03c3fbc67d6d8fd231cc1711d29b321712822b"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 317,
+        "trainer_seconds": 0.028369
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 321,
+        "trainer_seconds": 0.020066
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 331,
+        "trainer_seconds": 0.027119
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 313,
+        "trainer_seconds": 0.021745
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 317,
+        "trainer_seconds": 0.037965
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 307,
+        "trainer_seconds": 0.025977
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 7,
+      "refinalized": false,
+      "refinal_judge_bytes": 310
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/65536/g3.dict",
+      "bytes": 4096,
+      "sha256": "e0a47ddfd10f00f6a16da7eab8d2561dbc6bb1a8a5bcb51e22bdc0594388304a"
+     }
+    },
+    {
+     "size": 8192,
+     "calls": 22,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 93,
+        "trainer_seconds": 0.037229
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 122,
+        "trainer_seconds": 0.036393
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 93,
+        "trainer_seconds": 0.042269
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 92,
+        "trainer_seconds": 0.029899
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 93,
+        "trainer_seconds": 0.034751
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 96,
+        "trainer_seconds": 0.028458
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 2,
+      "refinalized": false,
+      "refinal_judge_bytes": 92
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/65536/g4.dict",
+      "bytes": 8192,
+      "sha256": "ec5fdceb498900da40b21391d12b47d2118bf623a2cae6650830bc1612aa8c7e"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 49,
+        "trainer_seconds": 0.025012
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 47,
+        "trainer_seconds": 0.015904
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 49,
+        "trainer_seconds": 0.017325
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 48,
+        "trainer_seconds": 0.014732
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 49,
+        "trainer_seconds": 0.016786
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 48,
+        "trainer_seconds": 0.018502
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 1,
+      "refinalized": false,
+      "refinal_judge_bytes": 48
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/65536/g5.dict",
+      "bytes": 4096,
+      "sha256": "6bd13af9e52fa50c73e84e3e3c1d9ed191e67b9ae72d10ee6a46aa4f3ca4a0c6"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.019369
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.016842
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.014672
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.017824
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.018902
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.019953
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 30,
+      "refinalized": true,
+      "refinal_judge_bytes": 1357
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/65536/g6.dict",
+      "bytes": 4096,
+      "sha256": "2454fc1bfcb188c48298f48a59ec8f084e2867528346b881e9a4b8c3afedcfd4"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.017608
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.017885
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.018386
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.017088
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.014217
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.013532
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 2,
+      "refinalized": false,
+      "refinal_judge_bytes": 84
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/65536/g7.dict",
+      "bytes": 4096,
+      "sha256": "acc043a5591eb7730520b146166e08d2e08c7baf03e10992615d300d5315922d"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.01469
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1916,
+        "trainer_seconds": 0.013507
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.014656
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 2025,
+        "trainer_seconds": 0.015665
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.013749
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1959,
+        "trainer_seconds": 0.015172
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 44,
+      "refinalized": false,
+      "refinal_judge_bytes": 1917
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/65536/g10.dict",
+      "bytes": 2048,
+      "sha256": "38a0735465b9c41ff6b6863f8e27ee7f74d6fa62f8334089c6e6a4664198cd37"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 1024,
+     "calls": 16,
+     "params": {
+      "k": 100,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 52,
+        "trainer_seconds": 0.01366
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 50,
+        "trainer_seconds": 0.009982
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 44,
+        "trainer_seconds": 0.014055
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 44,
+        "trainer_seconds": 0.009808
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 45,
+        "trainer_seconds": 0.013509
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 50,
+        "trainer_seconds": 0.009563
+       }
+      ],
+      "chosen": "mining+100",
+      "judge_records": 1,
+      "refinalized": false,
+      "refinal_judge_bytes": 44
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/65536/g12.dict",
+      "bytes": 1024,
+      "sha256": "0b5a3dc4d2894d7954da8749347c4b6593000bb5886ce98180367835431f6e2c"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 6961196,
+        "trainer_seconds": 0.037199
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 6746874,
+        "trainer_seconds": 0.051279
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 6984951,
+        "trainer_seconds": 0.053798
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 6976483,
+        "trainer_seconds": 0.053293
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 7212720,
+        "trainer_seconds": 0.038843
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 7005475,
+        "trainer_seconds": 0.046903
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 129876,
+      "refinalized": true,
+      "refinal_judge_bytes": 6745468
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/65536/g15.dict",
+      "bytes": 4096,
+      "sha256": "5ae520fd3f72c92c96fcdf73479a47146ccfdbb8744a1654107c4e398d28dbb7"
+     }
+    }
+   ],
+   "compressed_bytes": 26797495,
+   "subblocks": [
+    1204900,
+    1739305,
+    1439956,
+    1447622,
+    1429258,
+    1205778,
+    1273335,
+    1322223,
+    1456517,
+    1331785,
+    1325255,
+    1463358,
+    1494845,
+    1283011,
+    1264667,
+    1256366,
+    1202751,
+    1252885,
+    1203892,
+    1199786
+   ],
+   "workflow_seconds": 23.393327472003875
+  },
+  {
+   "budget": 131072,
+   "variant": "equal",
+   "groups": [
+    {
+     "size": 131072,
+     "calls": 22,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 7454232,
+        "trainer_seconds": 0.775568
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 7278707,
+        "trainer_seconds": 0.786488
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 7467252,
+        "trainer_seconds": 0.745159
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 7358871,
+        "trainer_seconds": 0.778394
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 7521333,
+        "trainer_seconds": 0.684334
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 7313903,
+        "trainer_seconds": 0.699186
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 129974,
+      "refinalized": true,
+      "refinal_judge_bytes": 7276840
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/equal/131072/g0.dict",
+      "bytes": 131072,
+      "sha256": "7be9c136ea5a7179ced34226698d87d113f052419e87df6697a62f5494d90aa2"
+     }
+    }
+   ],
+   "compressed_bytes": 27285059,
+   "subblocks": [
+    1342751,
+    1560299,
+    1306952,
+    1305647,
+    1326524,
+    1306789,
+    1352483,
+    1376122,
+    1432308,
+    1356163,
+    1368303,
+    1435149,
+    1479864,
+    1360019,
+    1339643,
+    1327728,
+    1320002,
+    1336740,
+    1327125,
+    1324448
+   ],
+   "workflow_seconds": 29.283441231993493
+  },
+  {
+   "budget": 131072,
+   "variant": "proportional",
+   "groups": [
+    {
+     "size": 131072,
+     "calls": 22,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 7454232,
+        "trainer_seconds": 0.744437
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 7278707,
+        "trainer_seconds": 1.077323
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 7467252,
+        "trainer_seconds": 1.134519
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 7358871,
+        "trainer_seconds": 1.180881
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 7521333,
+        "trainer_seconds": 1.219272
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 7313903,
+        "trainer_seconds": 1.161095
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 129974,
+      "refinalized": true,
+      "refinal_judge_bytes": 7276840
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/proportional/131072/g0.dict",
+      "bytes": 131072,
+      "sha256": "7be9c136ea5a7179ced34226698d87d113f052419e87df6697a62f5494d90aa2"
+     }
+    }
+   ],
+   "compressed_bytes": 27285059,
+   "subblocks": [
+    1342751,
+    1560299,
+    1306952,
+    1305647,
+    1326524,
+    1306789,
+    1352483,
+    1376122,
+    1432308,
+    1356163,
+    1368303,
+    1435149,
+    1479864,
+    1360019,
+    1339643,
+    1327728,
+    1320002,
+    1336740,
+    1327125,
+    1324448
+   ],
+   "workflow_seconds": 39.70881996200478
+  },
+  {
+   "budget": 131072,
+   "variant": "label-dp",
+   "groups": [
+    {
+     "size": 16384,
+     "calls": 22,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 285,
+        "trainer_seconds": 0.140528
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 284,
+        "trainer_seconds": 0.077413
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 433,
+        "trainer_seconds": 0.163826
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 287,
+        "trainer_seconds": 0.070208
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 424,
+        "trainer_seconds": 0.130801
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 282,
+        "trainer_seconds": 0.074431
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 6,
+      "refinalized": false,
+      "refinal_judge_bytes": 282
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/131072/g0.dict",
+      "bytes": 16384,
+      "sha256": "713c3ec7aba841aeb29044b246c3ee8d2322ba296b709d229ffbdfdff9f48fde"
+     }
+    },
+    {
+     "size": 65536,
+     "calls": 22,
+     "params": {
+      "k": 400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 106,
+        "trainer_seconds": 0.395223
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 136,
+        "trainer_seconds": 0.200492
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 126,
+        "trainer_seconds": 0.471699
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 103,
+        "trainer_seconds": 0.25159
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 125,
+        "trainer_seconds": 0.360197
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 104,
+        "trainer_seconds": 0.209987
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 2,
+      "refinalized": false,
+      "refinal_judge_bytes": 103
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/131072/g1.dict",
+      "bytes": 65536,
+      "sha256": "21a420d872940a954fc73769bbaee286d00b94f1bd5030e9fea0ebf3321996a5"
+     }
+    },
+    {
+     "size": 16384,
+     "calls": 22,
+     "params": {
+      "k": 50,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 140,
+        "trainer_seconds": 0.135631
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 146,
+        "trainer_seconds": 0.057447
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 141,
+        "trainer_seconds": 0.186359
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 143,
+        "trainer_seconds": 0.071995
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 144,
+        "trainer_seconds": 0.095175
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 150,
+        "trainer_seconds": 0.061939
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 3,
+      "refinalized": false,
+      "refinal_judge_bytes": 140
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/131072/g2.dict",
+      "bytes": 16384,
+      "sha256": "ed92bbdad9e9dfb31aacb3d88c03c3fbc67d6d8fd231cc1711d29b321712822b"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 317,
+        "trainer_seconds": 0.03348
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 321,
+        "trainer_seconds": 0.020216
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 331,
+        "trainer_seconds": 0.034413
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 313,
+        "trainer_seconds": 0.026051
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 317,
+        "trainer_seconds": 0.035168
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 307,
+        "trainer_seconds": 0.020167
+       }
+      ],
+      "chosen": "recent+200",
+      "judge_records": 7,
+      "refinalized": false,
+      "refinal_judge_bytes": 310
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/131072/g3.dict",
+      "bytes": 4096,
+      "sha256": "e0a47ddfd10f00f6a16da7eab8d2561dbc6bb1a8a5bcb51e22bdc0594388304a"
+     }
+    },
+    {
+     "size": 8192,
+     "calls": 22,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 93,
+        "trainer_seconds": 0.051349
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 122,
+        "trainer_seconds": 0.036857
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 93,
+        "trainer_seconds": 0.072012
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 92,
+        "trainer_seconds": 0.036729
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 93,
+        "trainer_seconds": 0.047137
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 96,
+        "trainer_seconds": 0.036922
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 2,
+      "refinalized": false,
+      "refinal_judge_bytes": 92
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/131072/g4.dict",
+      "bytes": 8192,
+      "sha256": "ec5fdceb498900da40b21391d12b47d2118bf623a2cae6650830bc1612aa8c7e"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 49,
+        "trainer_seconds": 0.019525
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 47,
+        "trainer_seconds": 0.020612
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 49,
+        "trainer_seconds": 0.021448
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 48,
+        "trainer_seconds": 0.018313
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 49,
+        "trainer_seconds": 0.022898
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 48,
+        "trainer_seconds": 0.019392
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 1,
+      "refinalized": false,
+      "refinal_judge_bytes": 48
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/131072/g5.dict",
+      "bytes": 4096,
+      "sha256": "6bd13af9e52fa50c73e84e3e3c1d9ed191e67b9ae72d10ee6a46aa4f3ca4a0c6"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.017127
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.019396
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.028142
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.028796
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.028554
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.019598
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 30,
+      "refinalized": true,
+      "refinal_judge_bytes": 1357
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/131072/g6.dict",
+      "bytes": 4096,
+      "sha256": "2454fc1bfcb188c48298f48a59ec8f084e2867528346b881e9a4b8c3afedcfd4"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.017356
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.019207
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.01915
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.017436
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.020936
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.015625
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 2,
+      "refinalized": false,
+      "refinal_judge_bytes": 84
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/131072/g7.dict",
+      "bytes": 4096,
+      "sha256": "acc043a5591eb7730520b146166e08d2e08c7baf03e10992615d300d5315922d"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.014972
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1916,
+        "trainer_seconds": 0.016431
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.014662
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 2025,
+        "trainer_seconds": 0.020154
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.015376
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1959,
+        "trainer_seconds": 0.014498
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 44,
+      "refinalized": false,
+      "refinal_judge_bytes": 1917
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/131072/g10.dict",
+      "bytes": 2048,
+      "sha256": "38a0735465b9c41ff6b6863f8e27ee7f74d6fa62f8334089c6e6a4664198cd37"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 50,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 49,
+        "trainer_seconds": 0.013025
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 49,
+        "trainer_seconds": 0.012732
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 49,
+        "trainer_seconds": 0.016042
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 49,
+        "trainer_seconds": 0.013399
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 49,
+        "trainer_seconds": 0.01424
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 50,
+        "trainer_seconds": 0.011962
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 1,
+      "refinalized": false,
+      "refinal_judge_bytes": 54
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/131072/g12.dict",
+      "bytes": 2048,
+      "sha256": "36ba458242c6bc7b022d3e2d3de25d386d43b7b3cb960a5da751c9cbbb1c8543"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 6961196,
+        "trainer_seconds": 0.04953
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 6746874,
+        "trainer_seconds": 0.035067
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 6984951,
+        "trainer_seconds": 0.038232
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 6976483,
+        "trainer_seconds": 0.047073
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 7212720,
+        "trainer_seconds": 0.044391
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 7005475,
+        "trainer_seconds": 0.042182
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 129876,
+      "refinalized": true,
+      "refinal_judge_bytes": 6745468
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/131072/g15.dict",
+      "bytes": 4096,
+      "sha256": "5ae520fd3f72c92c96fcdf73479a47146ccfdbb8744a1654107c4e398d28dbb7"
+     }
+    }
+   ],
+   "compressed_bytes": 26797379,
+   "subblocks": [
+    1204860,
+    1739283,
+    1439957,
+    1447618,
+    1429258,
+    1205782,
+    1273334,
+    1322223,
+    1456500,
+    1331789,
+    1325259,
+    1463364,
+    1494818,
+    1283011,
+    1264663,
+    1256348,
+    1202749,
+    1252885,
+    1203892,
+    1199786
+   ],
+   "workflow_seconds": 33.27384539399645
+  },
+  {
+   "budget": 262144,
+   "variant": "equal",
+   "groups": [
+    {
+     "size": 262144,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 7240928,
+        "trainer_seconds": 1.75697
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 7222642,
+        "trainer_seconds": 1.525635
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 7194480,
+        "trainer_seconds": 1.571016
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 7151577,
+        "trainer_seconds": 1.525207
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 7278073,
+        "trainer_seconds": 1.451302
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 7194473,
+        "trainer_seconds": 1.664756
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 129974,
+      "refinalized": false,
+      "refinal_judge_bytes": 7151925
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/equal/262144/g0.dict",
+      "bytes": 262144,
+      "sha256": "958e667b5b15aec206d2a53b2daeb8cbebb686d3e9f2fa08a9e2c8b0f1c682d6"
+     }
+    }
+   ],
+   "compressed_bytes": 26809584,
+   "subblocks": [
+    1303693,
+    1518229,
+    1369118,
+    1366605,
+    1354367,
+    1287024,
+    1314012,
+    1341063,
+    1383337,
+    1316369,
+    1328818,
+    1388871,
+    1433751,
+    1333974,
+    1300159,
+    1288778,
+    1284148,
+    1300916,
+    1298583,
+    1297769
+   ],
+   "workflow_seconds": 58.469546852997155
+  },
+  {
+   "budget": 262144,
+   "variant": "proportional",
+   "groups": [
+    {
+     "size": 262144,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 7240928,
+        "trainer_seconds": 1.626107
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 7222642,
+        "trainer_seconds": 1.715128
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 7194480,
+        "trainer_seconds": 1.599057
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 7151577,
+        "trainer_seconds": 1.756751
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 7278073,
+        "trainer_seconds": 1.590963
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 7194473,
+        "trainer_seconds": 1.828398
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 129974,
+      "refinalized": false,
+      "refinal_judge_bytes": 7151925
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/proportional/262144/g0.dict",
+      "bytes": 262144,
+      "sha256": "958e667b5b15aec206d2a53b2daeb8cbebb686d3e9f2fa08a9e2c8b0f1c682d6"
+     }
+    }
+   ],
+   "compressed_bytes": 26809584,
+   "subblocks": [
+    1303693,
+    1518229,
+    1369118,
+    1366605,
+    1354367,
+    1287024,
+    1314012,
+    1341063,
+    1383337,
+    1316369,
+    1328818,
+    1388871,
+    1433751,
+    1333974,
+    1300159,
+    1288778,
+    1284148,
+    1300916,
+    1298583,
+    1297769
+   ],
+   "workflow_seconds": 59.56663282599766
+  },
+  {
+   "budget": 262144,
+   "variant": "label-dp",
+   "groups": [
+    {
+     "size": 65536,
+     "calls": 22,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 285,
+        "trainer_seconds": 0.379329
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 301,
+        "trainer_seconds": 0.201036
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 293,
+        "trainer_seconds": 0.37419
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 295,
+        "trainer_seconds": 0.225132
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 292,
+        "trainer_seconds": 0.397463
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 295,
+        "trainer_seconds": 0.204922
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 6,
+      "refinalized": false,
+      "refinal_judge_bytes": 285
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/262144/g0.dict",
+      "bytes": 65536,
+      "sha256": "6872c06b04471165889cb1477f513b67a05e596465ed6fe5dfa66f7f8da43a7e"
+     }
+    },
+    {
+     "size": 65536,
+     "calls": 22,
+     "params": {
+      "k": 400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 106,
+        "trainer_seconds": 0.36225
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 136,
+        "trainer_seconds": 0.215692
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 126,
+        "trainer_seconds": 0.414832
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 103,
+        "trainer_seconds": 0.224588
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 125,
+        "trainer_seconds": 0.37566
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 104,
+        "trainer_seconds": 0.218318
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 2,
+      "refinalized": false,
+      "refinal_judge_bytes": 103
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/262144/g1.dict",
+      "bytes": 65536,
+      "sha256": "21a420d872940a954fc73769bbaee286d00b94f1bd5030e9fea0ebf3321996a5"
+     }
+    },
+    {
+     "size": 32768,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 138,
+        "trainer_seconds": 0.148012
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 144,
+        "trainer_seconds": 0.116639
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 138,
+        "trainer_seconds": 0.158688
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 140,
+        "trainer_seconds": 0.084629
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 138,
+        "trainer_seconds": 0.131713
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 183,
+        "trainer_seconds": 0.08811
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 3,
+      "refinalized": false,
+      "refinal_judge_bytes": 138
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/262144/g2.dict",
+      "bytes": 32768,
+      "sha256": "35b4beb7f27d8e0bcffa34583d8bc67dc5a8066585e26cbe23fadf2489d7a116"
+     }
+    },
+    {
+     "size": 32768,
+     "calls": 22,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 321,
+        "trainer_seconds": 0.038059
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 329,
+        "trainer_seconds": 0.046048
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 321,
+        "trainer_seconds": 0.049882
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 329,
+        "trainer_seconds": 0.04986
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 321,
+        "trainer_seconds": 0.048617
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 329,
+        "trainer_seconds": 0.048456
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 7,
+      "refinalized": false,
+      "refinal_judge_bytes": 321
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/262144/g3.dict",
+      "bytes": 32768,
+      "sha256": "40837ea3be2668334f97c6a830f9e2a07cfb97545033c84c4d8e108e4cb2d1ff"
+     }
+    },
+    {
+     "size": 16384,
+     "calls": 22,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 89,
+        "trainer_seconds": 0.04558
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 89,
+        "trainer_seconds": 0.045067
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 89,
+        "trainer_seconds": 0.042868
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 89,
+        "trainer_seconds": 0.041203
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 89,
+        "trainer_seconds": 0.041163
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 89,
+        "trainer_seconds": 0.043674
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 2,
+      "refinalized": false,
+      "refinal_judge_bytes": 89
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/262144/g4.dict",
+      "bytes": 16384,
+      "sha256": "0d8ea36a74774c30a77afad319162ec8c863288301cf10a1f87ab43aae920e44"
+     }
+    },
+    {
+     "size": 8192,
+     "calls": 22,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 45,
+        "trainer_seconds": 0.023044
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 50,
+        "trainer_seconds": 0.02187
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 45,
+        "trainer_seconds": 0.02203
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 50,
+        "trainer_seconds": 0.022469
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 45,
+        "trainer_seconds": 0.02362
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 50,
+        "trainer_seconds": 0.024162
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 1,
+      "refinalized": false,
+      "refinal_judge_bytes": 45
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/262144/g5.dict",
+      "bytes": 8192,
+      "sha256": "64238ab456a4b038a224bf09a1ec5f4a29ab212824aac03219906702eb495804"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.017048
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.017683
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.018113
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.018762
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.018094
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.018716
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 30,
+      "refinalized": true,
+      "refinal_judge_bytes": 1357
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/262144/g6.dict",
+      "bytes": 4096,
+      "sha256": "2454fc1bfcb188c48298f48a59ec8f084e2867528346b881e9a4b8c3afedcfd4"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.01703
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.017838
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.017315
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.016756
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.017638
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.019436
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 2,
+      "refinalized": false,
+      "refinal_judge_bytes": 84
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/262144/g7.dict",
+      "bytes": 4096,
+      "sha256": "acc043a5591eb7730520b146166e08d2e08c7baf03e10992615d300d5315922d"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.01294
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1916,
+        "trainer_seconds": 0.013028
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.012971
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 2025,
+        "trainer_seconds": 0.013013
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.013251
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1959,
+        "trainer_seconds": 0.013011
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 44,
+      "refinalized": false,
+      "refinal_judge_bytes": 1917
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/262144/g10.dict",
+      "bytes": 2048,
+      "sha256": "38a0735465b9c41ff6b6863f8e27ee7f74d6fa62f8334089c6e6a4664198cd37"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 100,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 46,
+        "trainer_seconds": 0.013884
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 45,
+        "trainer_seconds": 0.013538
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 46,
+        "trainer_seconds": 0.009537
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 45,
+        "trainer_seconds": 0.009687
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 46,
+        "trainer_seconds": 0.010324
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 45,
+        "trainer_seconds": 0.012989
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 1,
+      "refinalized": false,
+      "refinal_judge_bytes": 45
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/262144/g12.dict",
+      "bytes": 4096,
+      "sha256": "55aa0b05b6a1d20a9d4cd0d12efcbd9722d98072db3377c524974edbe1750149"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 6961196,
+        "trainer_seconds": 0.042574
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 6746874,
+        "trainer_seconds": 0.053693
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 6984951,
+        "trainer_seconds": 0.049232
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 6976483,
+        "trainer_seconds": 0.049476
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 7212720,
+        "trainer_seconds": 0.035876
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 7005475,
+        "trainer_seconds": 0.050512
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 129876,
+      "refinalized": true,
+      "refinal_judge_bytes": 6745468
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/262144/g15.dict",
+      "bytes": 4096,
+      "sha256": "5ae520fd3f72c92c96fcdf73479a47146ccfdbb8744a1654107c4e398d28dbb7"
+     }
+    }
+   ],
+   "compressed_bytes": 26797033,
+   "subblocks": [
+    1204870,
+    1739262,
+    1439924,
+    1447592,
+    1429155,
+    1205775,
+    1273325,
+    1322223,
+    1456422,
+    1331768,
+    1325234,
+    1463324,
+    1494829,
+    1283019,
+    1264670,
+    1256354,
+    1202735,
+    1252882,
+    1203890,
+    1199780
+   ],
+   "workflow_seconds": 39.66236409699195
+  },
+  {
+   "budget": 524288,
+   "variant": "equal",
+   "groups": [
+    {
+     "size": 524288,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 7362309,
+        "trainer_seconds": 4.151848
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 7196263,
+        "trainer_seconds": 4.274007
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 7407425,
+        "trainer_seconds": 4.598784
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 7188338,
+        "trainer_seconds": 4.559431
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 7396046,
+        "trainer_seconds": 4.416013
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 7226446,
+        "trainer_seconds": 4.437822
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 129974,
+      "refinalized": false,
+      "refinal_judge_bytes": 7188357
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/equal/524288/g0.dict",
+      "bytes": 524288,
+      "sha256": "aeaf03bc0eaa847f3e078065b2a1d271fb959218cbb6d26c0429ccd12661e64d"
+     }
+    }
+   ],
+   "compressed_bytes": 26895261,
+   "subblocks": [
+    1324864,
+    1537684,
+    1329570,
+    1318274,
+    1325676,
+    1288380,
+    1325237,
+    1351111,
+    1394295,
+    1321532,
+    1336387,
+    1396433,
+    1440851,
+    1343369,
+    1327318,
+    1298686,
+    1302368,
+    1313821,
+    1306261,
+    1313144
+   ],
+   "workflow_seconds": 110.87118094299512
+  },
+  {
+   "budget": 524288,
+   "variant": "proportional",
+   "groups": [
+    {
+     "size": 524288,
+     "calls": 22,
+     "params": {
+      "k": 6400,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 7362309,
+        "trainer_seconds": 4.219024
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 7196263,
+        "trainer_seconds": 4.467252
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 7407425,
+        "trainer_seconds": 4.252869
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 7188338,
+        "trainer_seconds": 4.385659
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 7396046,
+        "trainer_seconds": 4.262765
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 7226446,
+        "trainer_seconds": 4.529033
+       }
+      ],
+      "chosen": "recent+100",
+      "judge_records": 129974,
+      "refinalized": false,
+      "refinal_judge_bytes": 7188357
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/proportional/524288/g0.dict",
+      "bytes": 524288,
+      "sha256": "aeaf03bc0eaa847f3e078065b2a1d271fb959218cbb6d26c0429ccd12661e64d"
+     }
+    }
+   ],
+   "compressed_bytes": 26895261,
+   "subblocks": [
+    1324864,
+    1537684,
+    1329570,
+    1318274,
+    1325676,
+    1288380,
+    1325237,
+    1351111,
+    1394295,
+    1321532,
+    1336387,
+    1396433,
+    1440851,
+    1343369,
+    1327318,
+    1298686,
+    1302368,
+    1313821,
+    1306261,
+    1313144
+   ],
+   "workflow_seconds": 126.09319216001313
+  },
+  {
+   "budget": 524288,
+   "variant": "label-dp",
+   "groups": [
+    {
+     "size": 65536,
+     "calls": 22,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 285,
+        "trainer_seconds": 0.499201
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 301,
+        "trainer_seconds": 0.233924
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 293,
+        "trainer_seconds": 0.500969
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 295,
+        "trainer_seconds": 0.271774
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 292,
+        "trainer_seconds": 0.479369
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 295,
+        "trainer_seconds": 0.24472
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 6,
+      "refinalized": false,
+      "refinal_judge_bytes": 285
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/524288/g0.dict",
+      "bytes": 65536,
+      "sha256": "6872c06b04471165889cb1477f513b67a05e596465ed6fe5dfa66f7f8da43a7e"
+     }
+    },
+    {
+     "size": 262144,
+     "calls": 22,
+     "params": {
+      "k": 800,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 108,
+        "trainer_seconds": 0.670433
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 108,
+        "trainer_seconds": 0.634855
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 108,
+        "trainer_seconds": 0.632832
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 108,
+        "trainer_seconds": 0.638027
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 108,
+        "trainer_seconds": 0.79963
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 108,
+        "trainer_seconds": 0.753164
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 2,
+      "refinalized": true,
+      "refinal_judge_bytes": 107
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/524288/g1.dict",
+      "bytes": 262144,
+      "sha256": "fe082aee5944b843d4d65b8e1577484f873971893b0e8576519bef4367d9378b"
+     }
+    },
+    {
+     "size": 32768,
+     "calls": 22,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 138,
+        "trainer_seconds": 0.208758
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 144,
+        "trainer_seconds": 0.118646
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 138,
+        "trainer_seconds": 0.17082
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 140,
+        "trainer_seconds": 0.202691
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 138,
+        "trainer_seconds": 0.215823
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 183,
+        "trainer_seconds": 0.231181
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 3,
+      "refinalized": false,
+      "refinal_judge_bytes": 138
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/524288/g2.dict",
+      "bytes": 32768,
+      "sha256": "35b4beb7f27d8e0bcffa34583d8bc67dc5a8066585e26cbe23fadf2489d7a116"
+     }
+    },
+    {
+     "size": 32768,
+     "calls": 22,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 321,
+        "trainer_seconds": 0.061561
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 329,
+        "trainer_seconds": 0.065695
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 321,
+        "trainer_seconds": 0.06488
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 329,
+        "trainer_seconds": 0.062451
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 321,
+        "trainer_seconds": 0.062577
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 329,
+        "trainer_seconds": 0.064329
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 7,
+      "refinalized": false,
+      "refinal_judge_bytes": 321
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/524288/g3.dict",
+      "bytes": 32768,
+      "sha256": "40837ea3be2668334f97c6a830f9e2a07cfb97545033c84c4d8e108e4cb2d1ff"
+     }
+    },
+    {
+     "size": 16384,
+     "calls": 22,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 89,
+        "trainer_seconds": 0.052598
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 89,
+        "trainer_seconds": 0.058528
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 89,
+        "trainer_seconds": 0.057803
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 89,
+        "trainer_seconds": 0.061371
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 89,
+        "trainer_seconds": 0.06172
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 89,
+        "trainer_seconds": 0.061016
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 2,
+      "refinalized": false,
+      "refinal_judge_bytes": 89
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/524288/g4.dict",
+      "bytes": 16384,
+      "sha256": "0d8ea36a74774c30a77afad319162ec8c863288301cf10a1f87ab43aae920e44"
+     }
+    },
+    {
+     "size": 8192,
+     "calls": 22,
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 45,
+        "trainer_seconds": 0.02986
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 50,
+        "trainer_seconds": 0.024214
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 45,
+        "trainer_seconds": 0.029193
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 50,
+        "trainer_seconds": 0.028879
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 45,
+        "trainer_seconds": 0.03414
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 50,
+        "trainer_seconds": 0.050082
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 1,
+      "refinalized": false,
+      "refinal_judge_bytes": 45
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/524288/g5.dict",
+      "bytes": 8192,
+      "sha256": "64238ab456a4b038a224bf09a1ec5f4a29ab212824aac03219906702eb495804"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.054346
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.06066
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.051147
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.044962
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1371,
+        "trainer_seconds": 0.04494
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1363,
+        "trainer_seconds": 0.020049
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 30,
+      "refinalized": true,
+      "refinal_judge_bytes": 1357
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/524288/g6.dict",
+      "bytes": 4096,
+      "sha256": "2454fc1bfcb188c48298f48a59ec8f084e2867528346b881e9a4b8c3afedcfd4"
+     }
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.01843
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.018464
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.018353
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.019673
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.01904
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 83,
+        "trainer_seconds": 0.019464
+       }
+      ],
+      "chosen": "mining+0",
+      "judge_records": 2,
+      "refinalized": false,
+      "refinal_judge_bytes": 84
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/524288/g7.dict",
+      "bytes": 4096,
+      "sha256": "acc043a5591eb7730520b146166e08d2e08c7baf03e10992615d300d5315922d"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 2048,
+     "calls": 18,
+     "params": {
+      "k": 400,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.014805
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 1916,
+        "trainer_seconds": 0.01449
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.014798
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 2025,
+        "trainer_seconds": 0.021082
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 1952,
+        "trainer_seconds": 0.014219
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 1959,
+        "trainer_seconds": 0.013927
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 44,
+      "refinalized": false,
+      "refinal_judge_bytes": 1917
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/524288/g10.dict",
+      "bytes": 2048,
+      "sha256": "38a0735465b9c41ff6b6863f8e27ee7f74d6fa62f8334089c6e6a4664198cd37"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 100,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 46,
+        "trainer_seconds": 0.01578
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 45,
+        "trainer_seconds": 0.014662
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 46,
+        "trainer_seconds": 0.01459
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 45,
+        "trainer_seconds": 0.017128
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 46,
+        "trainer_seconds": 0.014629
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 45,
+        "trainer_seconds": 0.021539
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 1,
+      "refinalized": false,
+      "refinal_judge_bytes": 45
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/524288/g12.dict",
+      "bytes": 4096,
+      "sha256": "55aa0b05b6a1d20a9d4cd0d12efcbd9722d98072db3377c524974edbe1750149"
+     }
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 0,
+     "calls": 0
+    },
+    {
+     "size": 4096,
+     "calls": 20,
+     "params": {
+      "k": 3200,
+      "d": 8,
+      "f": 20,
+      "accel": 1
+     },
+     "pick": {
+      "attempts": [
+       {
+        "tag": "mining+0",
+        "judge_bytes": 6961196,
+        "trainer_seconds": 0.056993
+       },
+       {
+        "tag": "recent+0",
+        "judge_bytes": 6746874,
+        "trainer_seconds": 0.054172
+       },
+       {
+        "tag": "mining+100",
+        "judge_bytes": 6984951,
+        "trainer_seconds": 0.054875
+       },
+       {
+        "tag": "recent+100",
+        "judge_bytes": 6976483,
+        "trainer_seconds": 0.061031
+       },
+       {
+        "tag": "mining+200",
+        "judge_bytes": 7212720,
+        "trainer_seconds": 0.051282
+       },
+       {
+        "tag": "recent+200",
+        "judge_bytes": 7005475,
+        "trainer_seconds": 0.053816
+       }
+      ],
+      "chosen": "recent+0",
+      "judge_records": 129876,
+      "refinalized": true,
+      "refinal_judge_bytes": 6745468
+     },
+     "dictionary": {
+      "path": "revision-ablation-loghub-bgl-s1/dicts/label-dp/524288/g15.dict",
+      "bytes": 4096,
+      "sha256": "5ae520fd3f72c92c96fcdf73479a47146ccfdbb8744a1654107c4e398d28dbb7"
+     }
+    }
+   ],
+   "compressed_bytes": 26797032,
+   "subblocks": [
+    1204875,
+    1739259,
+    1439924,
+    1447588,
+    1429155,
+    1205775,
+    1273325,
+    1322223,
+    1456422,
+    1331768,
+    1325234,
+    1463324,
+    1494829,
+    1283019,
+    1264670,
+    1256355,
+    1202735,
+    1252882,
+    1203890,
+    1199780
+   ],
+   "workflow_seconds": 57.8352782150032
+  }
+ ],
+ "label_grouping": "source:16",
+ "label_curves": [
+  {
+   "0": 854,
+   "1024": 576,
+   "2048": 581,
+   "4096": 588,
+   "8192": 586,
+   "16384": 381,
+   "32768": 383,
+   "65536": 380,
+   "131072": 382,
+   "262144": 393,
+   "524288": 396
+  },
+  {
+   "0": 264,
+   "1024": 214,
+   "2048": 211,
+   "4096": 214,
+   "8192": 211,
+   "16384": 215,
+   "32768": 211,
+   "65536": 126,
+   "131072": 149,
+   "262144": 108
+  },
+  {
+   "0": 107,
+   "1024": 61,
+   "2048": 61,
+   "4096": 62,
+   "8192": 58,
+   "16384": 45,
+   "32768": 44,
+   "65536": 46
+  },
+  {
+   "0": 536,
+   "1024": 302,
+   "2048": 247,
+   "4096": 225,
+   "8192": 235,
+   "16384": 222,
+   "32768": 221
+  },
+  {
+   "0": 218,
+   "1024": 122,
+   "2048": 119,
+   "4096": 121,
+   "8192": 94,
+   "16384": 90
+  },
+  {
+   "0": 1013,
+   "1024": 454,
+   "2048": 432,
+   "4096": 392,
+   "8192": 389
+  },
+  {
+   "0": 3980,
+   "1024": 1766,
+   "2048": 1637,
+   "4096": 1513,
+   "8192": 1519
+  },
+  {
+   "0": 319,
+   "1024": 163,
+   "2048": 131,
+   "4096": 122
+  },
+  {
+   "0": 0,
+   "1024": 0,
+   "2048": 0,
+   "4096": 0
+  },
+  {
+   "0": 0,
+   "1024": 0,
+   "2048": 0,
+   "4096": 0
+  },
+  {
+   "0": 6039,
+   "1024": 1933,
+   "2048": 1922,
+   "4096": 1924
+  },
+  {
+   "0": 0,
+   "1024": 0,
+   "2048": 0,
+   "4096": 0
+  },
+  {
+   "0": 108,
+   "1024": 50,
+   "2048": 46,
+   "4096": 43
+  },
+  {
+   "0": 0,
+   "1024": 0,
+   "2048": 0,
+   "4096": 0
+  },
+  {
+   "0": 0,
+   "1024": 0,
+   "2048": 0,
+   "4096": 0
+  },
+  {
+   "0": 14196568,
+   "1024": 6979344,
+   "2048": 7012151,
+   "4096": 6845659,
+   "8192": 6864666,
+   "16384": 6932061,
+   "32768": 6932777,
+   "65536": 7007901,
+   "131072": 7321018,
+   "262144": 7185967,
+   "524288": 7263701
+  }
+ ],
+ "curve_calls": 205,
+ "roundtrip": true,
+ "provenance": {
+  "script": "scripts/paper_ablation.py",
+  "git_commit": "a5bd4be16de1ff13337ed92bd20679b98e18424f",
+  "created_utc": "2026-12-24T06:44:31+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "compression_level": 3,
+ "protocol_version": "v1-draft.2",
+ "frame": {
+  "format": "zstd1",
+  "magic_number": true,
+  "checksum": false,
+  "content_size": true,
+  "dict_id": true
+ }
+}

@@ -1,0 +1,17 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+A dictionary byte has a different return in each group of sources.
+On fixed source partitions, optimizing sizes saves a median 1.36\%
+over proportional allocation on held-out records. A store with
+informative service labels can use the size optimizer directly.
+When the grouping key is unclear, the hierarchy chooses groups and
+sizes together. It saves a median 0.85\% against rules and sizes
+selected for each stream and budget. A fixed proportional rule costs
+less to train, and a single dictionary can win under a tight memory
+limit.
+
+Future work could optimize dictionary content within each group
+and adapt allocations as source distributions change. Learned
+estimates of compression gains could also reduce the cost of
+exploring candidate configurations.

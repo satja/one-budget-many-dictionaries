@@ -1,0 +1,163 @@
+{
+ "run_id": "2026-12-01-v3g-rcaeval-re3-tt-logs-s2-levels",
+ "kind": "measurement",
+ "script": "scripts/level_test.py",
+ "source_run": "2026-12-01-v3g-rcaeval-re3-tt-logs-s2",
+ "dataset": {
+  "corpus_id": "rcaeval-re3-tt-logs",
+  "records_sha256": "3ee4619127f1e1af37c39073e76c16f0d17ba0343a7ee4259047378128ff38e5",
+  "split_version": "v1"
+ },
+ "seed": 2,
+ "data_scored": {
+  "block": "validation",
+  "start": 813932,
+  "end": 976718,
+  "n_records": 162786
+ },
+ "raw_bytes": 79252028,
+ "levels": [
+  1,
+  3,
+  9
+ ],
+ "dictionary_level": 3,
+ "curve_prefixes": [
+  "2026-11-26-curve",
+  "2026-11-30-curve"
+ ],
+ "results": [
+  {
+   "budget": 32768,
+   "levels": {
+    "1": {
+     "none": 49214299,
+     "method": 12486885,
+     "single": 14421798
+    },
+    "3": {
+     "none": 49163704,
+     "method": 12215022,
+     "single": 13671039
+    },
+    "9": {
+     "none": 49063431,
+     "method": 11826942,
+     "single": 12828495
+    }
+   }
+  },
+  {
+   "budget": 65536,
+   "levels": {
+    "1": {
+     "none": 49214299,
+     "method": 11669659,
+     "single": 13093170
+    },
+    "3": {
+     "none": 49163704,
+     "method": 11411268,
+     "single": 12746220
+    },
+    "9": {
+     "none": 49063431,
+     "method": 11393154,
+     "single": 12091053
+    }
+   }
+  },
+  {
+   "budget": 131072,
+   "levels": {
+    "1": {
+     "none": 49214299,
+     "method": 10654689,
+     "single": 12923174
+    },
+    "3": {
+     "none": 49163704,
+     "method": 10592398,
+     "single": 13058543
+    },
+    "9": {
+     "none": 49063431,
+     "method": 10688302,
+     "single": 11915259
+    }
+   }
+  },
+  {
+   "budget": 262144,
+   "levels": {
+    "1": {
+     "none": 49214299,
+     "method": 10603026,
+     "single": 13307771
+    },
+    "3": {
+     "none": 49163704,
+     "method": 10489368,
+     "single": 12666740
+    },
+    "9": {
+     "none": 49063431,
+     "method": 10535336,
+     "single": 11466604
+    }
+   }
+  },
+  {
+   "budget": 524288,
+   "levels": {
+    "1": {
+     "none": 49214299,
+     "method": 10575914,
+     "single": 13028858
+    },
+    "3": {
+     "none": 49163704,
+     "method": 10499402,
+     "single": 12615433
+    },
+    "9": {
+     "none": 49063431,
+     "method": 10549082,
+     "single": 11385558
+    }
+   }
+  }
+ ],
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "load_average": {
+  "start": [
+   4.04,
+   5.6,
+   4.88
+  ],
+  "end": [
+   5.62,
+   5.63,
+   4.96
+  ]
+ },
+ "provenance": {
+  "script": "scripts/level_test.py",
+  "git_commit": "d62a96f86d5f48a9c53f4fdcb46de0f6804f7b03",
+  "created_utc": "2026-12-01T12:24:45+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+   "machine": "redacted"
+  }
+ },
+ "wall_seconds": 103.6
+}

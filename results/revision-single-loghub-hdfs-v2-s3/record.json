@@ -1,0 +1,1841 @@
+{
+ "run_id": "revision-single-loghub-hdfs-v2-s3",
+ "kind": "method",
+ "method": "greedy-split v3 (tree frontier, per-group pick, re-finalize)",
+ "script": "scripts/greedy_split.py",
+ "dataset": {
+  "corpus_id": "loghub-hdfs-v2",
+  "records_sha256": "d982e551a06fd241bfdd0e1719bb93e4d95f62b300d2d064d9b8e408f5d08f71",
+  "split_version": "v1"
+ },
+ "data_scored": {
+  "block": "validation",
+  "start": 35558392,
+  "end": 42670071,
+  "n_records": 7111679,
+  "subblock_starts": [
+   35558392,
+   35913976,
+   36269560,
+   36625142,
+   36980728,
+   37336312,
+   37691895,
+   38047480,
+   38403067,
+   38758661,
+   39114241,
+   39469815,
+   39825400,
+   40180982,
+   40536567,
+   40892146,
+   41247718,
+   41603319,
+   41958901,
+   42314487
+  ]
+ },
+ "seed": 3,
+ "settings": {
+  "mode": "tree",
+  "pick": true,
+  "min_gain_pct": 0.0,
+  "exclude_heldout": false,
+  "excluded_sources": 0,
+  "pick_seed_offsets": [
+   0,
+   100,
+   200
+  ],
+  "max_units": 0,
+  "cuts": [],
+  "select_k": [
+   200,
+   800,
+   3200
+  ],
+  "select_d": 6,
+  "fingerprint_bytes": 262144,
+  "ngram": 4,
+  "min_sample_multiple": 20,
+  "sample_multiple": 100
+ },
+ "units": [
+  {
+   "name": "*rest*",
+   "mining_bytes": 4940538977
+  }
+ ],
+ "mode": "tree",
+ "cuts": {},
+ "tree_merges": [],
+ "groups": [
+  {
+   "members": [
+    0
+   ],
+   "mining_bytes": 4940538977,
+   "cost": {
+    "0": 12983296,
+    "1024": 7537118,
+    "2048": 6273313,
+    "4096": 6147703,
+    "8192": 6420196,
+    "16384": 6403315,
+    "32768": 6624684,
+    "65536": 6554037,
+    "131072": 6419733,
+    "262144": 6553538,
+    "524288": 6058784
+   },
+   "select": {
+    "1024": [
+     {
+      "k": 200,
+      "cost": 7537118
+     },
+     {
+      "k": 800,
+      "cost": 7877654
+     }
+    ],
+    "2048": [
+     {
+      "k": 200,
+      "cost": 6582179
+     },
+     {
+      "k": 800,
+      "cost": 6273313
+     }
+    ],
+    "4096": [
+     {
+      "k": 200,
+      "cost": 6503155
+     },
+     {
+      "k": 800,
+      "cost": 6147703
+     },
+     {
+      "k": 3200,
+      "cost": 6782972
+     }
+    ],
+    "8192": [
+     {
+      "k": 200,
+      "cost": 6595722
+     },
+     {
+      "k": 800,
+      "cost": 6534224
+     },
+     {
+      "k": 3200,
+      "cost": 6420196
+     }
+    ],
+    "16384": [
+     {
+      "k": 200,
+      "cost": 7347797
+     },
+     {
+      "k": 800,
+      "cost": 6414168
+     },
+     {
+      "k": 3200,
+      "cost": 6403315
+     }
+    ],
+    "32768": [
+     {
+      "k": 200,
+      "cost": 6706087
+     },
+     {
+      "k": 800,
+      "cost": 6624684
+     },
+     {
+      "k": 3200,
+      "cost": 6632030
+     }
+    ],
+    "65536": [
+     {
+      "k": 200,
+      "cost": 6649208
+     },
+     {
+      "k": 800,
+      "cost": 6579813
+     },
+     {
+      "k": 3200,
+      "cost": 6554037
+     }
+    ],
+    "131072": [
+     {
+      "k": 200,
+      "cost": 6645979
+     },
+     {
+      "k": 800,
+      "cost": 6480861
+     },
+     {
+      "k": 3200,
+      "cost": 6419733
+     }
+    ],
+    "262144": [
+     {
+      "k": 200,
+      "cost": 6553538
+     },
+     {
+      "k": 800,
+      "cost": 6607009
+     },
+     {
+      "k": 3200,
+      "cost": 6606224
+     }
+    ],
+    "524288": [
+     {
+      "k": 200,
+      "cost": 6058784
+     },
+     {
+      "k": 800,
+      "cost": 6302409
+     },
+     {
+      "k": 3200,
+      "cost": 6217098
+     }
+    ]
+   }
+  }
+ ],
+ "select_seconds": 16.2,
+ "protocol_version": "v1-draft.2",
+ "compression_level": 3,
+ "frame_settings": {
+  "format": "zstd1",
+  "magic_number": true,
+  "checksum": false,
+  "content_size": true,
+  "dict_id": true
+ },
+ "hardware": {
+  "logical_cpus": 8,
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "mem_total_gib": 31.1
+ },
+ "load_average": {
+  "start": [
+   2.05,
+   1.81,
+   2.73
+  ],
+  "end": [
+   1.38,
+   1.75,
+   2.42
+  ]
+ },
+ "provenance": {
+  "script": "scripts/greedy_split.py",
+  "git_commit": "d68a710cd93487045a6f282e5060fa503d6cfdec",
+  "created_utc": "2026-12-24T08:29:59+00:00",
+  "environment": {
+   "python": "3.12.14",
+   "zstandard": "0.25.0",
+   "libzstd": "1.5.7",
+   "numpy": "2.5.5",
+   "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+ },
+ "wall_seconds": 422.7,
+ "results": [
+  {
+   "budget": 32768,
+   "cut": 1,
+   "frontier_nodes": [
+    0
+   ],
+   "n_groups": 1,
+   "n_dictionaries": 1,
+   "dict_bytes_total": 4096,
+   "estimated_cost": 6147703,
+   "compressed_bytes": 504603211,
+   "subblocks": {
+    "raw_bytes": [
+     105973296,
+     105589567,
+     105318316,
+     105564419,
+     105636709,
+     106026346,
+     106287274,
+     105593016,
+     105092967,
+     104233930,
+     98101973,
+     98109949,
+     98116393,
+     101055884,
+     108307909,
+     108365706,
+     108349617,
+     106547197,
+     106870596,
+     106744937
+    ],
+    "compressed_bytes": [
+     25734050,
+     25248787,
+     25415291,
+     25076608,
+     25301802,
+     25486055,
+     25603481,
+     25308503,
+     25424960,
+     25255487,
+     23945145,
+     24013276,
+     24089525,
+     24759968,
+     25927664,
+     26239098,
+     26080102,
+     25811598,
+     25366610,
+     24515201
+    ]
+   },
+   "raw_bytes": 2095886001,
+   "seconds": 49.9,
+   "per_cut": {},
+   "guard": {
+    "min_gain_pct": 0.0,
+    "estimated_gain_pct": 0.0,
+    "root_estimated_cost": 6147703,
+    "root_size": 4096,
+    "fell_back": false
+   },
+   "groups": [
+    {
+     "members": [
+      "*rest*"
+     ],
+     "n_members": 1,
+     "dict_size": 4096,
+     "mining_bytes": 4940538977,
+     "estimated_cost": 6147703,
+     "train_records": 2359,
+     "train_bytes": 407493,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6979108,
+       "train_seconds": 0.013189
+      },
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 7149449,
+       "train_seconds": 0.010323
+      },
+      {
+       "params": {
+        "k": 100,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6719633,
+       "train_seconds": 0.010714
+      },
+      {
+       "params": {
+        "k": 100,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6725700,
+       "train_seconds": 0.010945
+      },
+      {
+       "params": {
+        "k": 200,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6503155,
+       "train_seconds": 0.010905
+      },
+      {
+       "params": {
+        "k": 200,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6404373,
+       "train_seconds": 0.011414
+      },
+      {
+       "params": {
+        "k": 400,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6296095,
+       "train_seconds": 0.012182
+      },
+      {
+       "params": {
+        "k": 400,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6418730,
+       "train_seconds": 0.014406
+      },
+      {
+       "params": {
+        "k": 800,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6147703,
+       "train_seconds": 0.013244
+      },
+      {
+       "params": {
+        "k": 800,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6180161,
+       "train_seconds": 0.01479
+      },
+      {
+       "params": {
+        "k": 1600,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6106685,
+       "train_seconds": 0.014629
+      },
+      {
+       "params": {
+        "k": 1600,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6112347,
+       "train_seconds": 0.015119
+      },
+      {
+       "params": {
+        "k": 3200,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6782972,
+       "train_seconds": 0.016607
+      },
+      {
+       "params": {
+        "k": 3200,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6750038,
+       "train_seconds": 0.016827
+      }
+     ],
+     "pick": {
+      "judge_records": 56337,
+      "judge_bytes": {
+       "mining+0": 6735141,
+       "recent+0": 4142108,
+       "mining+100": 7098853,
+       "recent+100": 4110550,
+       "mining+200": 6847026,
+       "recent+200": 4045470
+      },
+      "chosen": "recent+200",
+      "refinalized_judge_bytes": 4044573,
+      "refinalized": true
+     },
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "revision-single-loghub-hdfs-v2-s3/dicts/32k/g0.dict",
+      "bytes": 4096,
+      "dict_id": 32787,
+      "sha256": "f03a2cc4a7772ee42bfde005d92f82f8f398df1d6af9c0567de65ec411b2270f"
+     },
+     "eval": {
+      "n_records": 7111679,
+      "raw_bytes": 2095886001,
+      "compressed_bytes": 504603211,
+      "frame_header_bytes": 60632516,
+      "compressed_bytes_excl_header": 443970695,
+      "ratio": 4.1535328260128725,
+      "sections": {
+       "frame_header": 60632516,
+       "block_headers": 21335037,
+       "literals_section": 260324977,
+       "sequences_section": 162310681
+      },
+      "literal_bytes_regenerated": 418075025,
+      "subblocks": {
+       "raw_bytes": [
+        105973296,
+        105589567,
+        105318316,
+        105564419,
+        105636709,
+        106026346,
+        106287274,
+        105593016,
+        105092967,
+        104233930,
+        98101973,
+        98109949,
+        98116393,
+        101055884,
+        108307909,
+        108365706,
+        108349617,
+        106547197,
+        106870596,
+        106744937
+       ],
+       "compressed_bytes": [
+        25734050,
+        25248787,
+        25415291,
+        25076608,
+        25301802,
+        25486055,
+        25603481,
+        25308503,
+        25424960,
+        25255487,
+        23945145,
+        24013276,
+        24089525,
+        24759968,
+        25927664,
+        26239098,
+        26080102,
+        25811598,
+        25366610,
+        24515201
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "budget": 65536,
+   "cut": 1,
+   "frontier_nodes": [
+    0
+   ],
+   "n_groups": 1,
+   "n_dictionaries": 1,
+   "dict_bytes_total": 4096,
+   "estimated_cost": 6147703,
+   "compressed_bytes": 504603211,
+   "subblocks": {
+    "raw_bytes": [
+     105973296,
+     105589567,
+     105318316,
+     105564419,
+     105636709,
+     106026346,
+     106287274,
+     105593016,
+     105092967,
+     104233930,
+     98101973,
+     98109949,
+     98116393,
+     101055884,
+     108307909,
+     108365706,
+     108349617,
+     106547197,
+     106870596,
+     106744937
+    ],
+    "compressed_bytes": [
+     25734050,
+     25248787,
+     25415291,
+     25076608,
+     25301802,
+     25486055,
+     25603481,
+     25308503,
+     25424960,
+     25255487,
+     23945145,
+     24013276,
+     24089525,
+     24759968,
+     25927664,
+     26239098,
+     26080102,
+     25811598,
+     25366610,
+     24515201
+    ]
+   },
+   "raw_bytes": 2095886001,
+   "seconds": 49.2,
+   "per_cut": {},
+   "guard": {
+    "min_gain_pct": 0.0,
+    "estimated_gain_pct": 0.0,
+    "root_estimated_cost": 6147703,
+    "root_size": 4096,
+    "fell_back": false
+   },
+   "groups": [
+    {
+     "members": [
+      "*rest*"
+     ],
+     "n_members": 1,
+     "dict_size": 4096,
+     "mining_bytes": 4940538977,
+     "estimated_cost": 6147703,
+     "train_records": 2359,
+     "train_bytes": 407493,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6979108,
+       "train_seconds": 0.014804
+      },
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 7149449,
+       "train_seconds": 0.010731
+      },
+      {
+       "params": {
+        "k": 100,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6719633,
+       "train_seconds": 0.014827
+      },
+      {
+       "params": {
+        "k": 100,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6725700,
+       "train_seconds": 0.011198
+      },
+      {
+       "params": {
+        "k": 200,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6503155,
+       "train_seconds": 0.012588
+      },
+      {
+       "params": {
+        "k": 200,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6404373,
+       "train_seconds": 0.012949
+      },
+      {
+       "params": {
+        "k": 400,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6296095,
+       "train_seconds": 0.012614
+      },
+      {
+       "params": {
+        "k": 400,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6418730,
+       "train_seconds": 0.012818
+      },
+      {
+       "params": {
+        "k": 800,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6147703,
+       "train_seconds": 0.013352
+      },
+      {
+       "params": {
+        "k": 800,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6180161,
+       "train_seconds": 0.012877
+      },
+      {
+       "params": {
+        "k": 1600,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6106685,
+       "train_seconds": 0.014238
+      },
+      {
+       "params": {
+        "k": 1600,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6112347,
+       "train_seconds": 0.014044
+      },
+      {
+       "params": {
+        "k": 3200,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6782972,
+       "train_seconds": 0.018279
+      },
+      {
+       "params": {
+        "k": 3200,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6750038,
+       "train_seconds": 0.016892
+      }
+     ],
+     "pick": {
+      "judge_records": 56337,
+      "judge_bytes": {
+       "mining+0": 6735141,
+       "recent+0": 4142108,
+       "mining+100": 7098853,
+       "recent+100": 4110550,
+       "mining+200": 6847026,
+       "recent+200": 4045470
+      },
+      "chosen": "recent+200",
+      "refinalized_judge_bytes": 4044573,
+      "refinalized": true
+     },
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "revision-single-loghub-hdfs-v2-s3/dicts/64k/g0.dict",
+      "bytes": 4096,
+      "dict_id": 32787,
+      "sha256": "f03a2cc4a7772ee42bfde005d92f82f8f398df1d6af9c0567de65ec411b2270f"
+     },
+     "eval": {
+      "n_records": 7111679,
+      "raw_bytes": 2095886001,
+      "compressed_bytes": 504603211,
+      "frame_header_bytes": 60632516,
+      "compressed_bytes_excl_header": 443970695,
+      "ratio": 4.1535328260128725,
+      "sections": {
+       "frame_header": 60632516,
+       "block_headers": 21335037,
+       "literals_section": 260324977,
+       "sequences_section": 162310681
+      },
+      "literal_bytes_regenerated": 418075025,
+      "subblocks": {
+       "raw_bytes": [
+        105973296,
+        105589567,
+        105318316,
+        105564419,
+        105636709,
+        106026346,
+        106287274,
+        105593016,
+        105092967,
+        104233930,
+        98101973,
+        98109949,
+        98116393,
+        101055884,
+        108307909,
+        108365706,
+        108349617,
+        106547197,
+        106870596,
+        106744937
+       ],
+       "compressed_bytes": [
+        25734050,
+        25248787,
+        25415291,
+        25076608,
+        25301802,
+        25486055,
+        25603481,
+        25308503,
+        25424960,
+        25255487,
+        23945145,
+        24013276,
+        24089525,
+        24759968,
+        25927664,
+        26239098,
+        26080102,
+        25811598,
+        25366610,
+        24515201
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "budget": 131072,
+   "cut": 1,
+   "frontier_nodes": [
+    0
+   ],
+   "n_groups": 1,
+   "n_dictionaries": 1,
+   "dict_bytes_total": 4096,
+   "estimated_cost": 6147703,
+   "compressed_bytes": 504603211,
+   "subblocks": {
+    "raw_bytes": [
+     105973296,
+     105589567,
+     105318316,
+     105564419,
+     105636709,
+     106026346,
+     106287274,
+     105593016,
+     105092967,
+     104233930,
+     98101973,
+     98109949,
+     98116393,
+     101055884,
+     108307909,
+     108365706,
+     108349617,
+     106547197,
+     106870596,
+     106744937
+    ],
+    "compressed_bytes": [
+     25734050,
+     25248787,
+     25415291,
+     25076608,
+     25301802,
+     25486055,
+     25603481,
+     25308503,
+     25424960,
+     25255487,
+     23945145,
+     24013276,
+     24089525,
+     24759968,
+     25927664,
+     26239098,
+     26080102,
+     25811598,
+     25366610,
+     24515201
+    ]
+   },
+   "raw_bytes": 2095886001,
+   "seconds": 49.6,
+   "per_cut": {},
+   "guard": {
+    "min_gain_pct": 0.0,
+    "estimated_gain_pct": 0.0,
+    "root_estimated_cost": 6147703,
+    "root_size": 4096,
+    "fell_back": false
+   },
+   "groups": [
+    {
+     "members": [
+      "*rest*"
+     ],
+     "n_members": 1,
+     "dict_size": 4096,
+     "mining_bytes": 4940538977,
+     "estimated_cost": 6147703,
+     "train_records": 2359,
+     "train_bytes": 407493,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6979108,
+       "train_seconds": 0.0132
+      },
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 7149449,
+       "train_seconds": 0.010598
+      },
+      {
+       "params": {
+        "k": 100,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6719633,
+       "train_seconds": 0.010725
+      },
+      {
+       "params": {
+        "k": 100,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6725700,
+       "train_seconds": 0.010842
+      },
+      {
+       "params": {
+        "k": 200,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6503155,
+       "train_seconds": 0.011035
+      },
+      {
+       "params": {
+        "k": 200,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6404373,
+       "train_seconds": 0.011875
+      },
+      {
+       "params": {
+        "k": 400,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6296095,
+       "train_seconds": 0.011218
+      },
+      {
+       "params": {
+        "k": 400,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6418730,
+       "train_seconds": 0.01123
+      },
+      {
+       "params": {
+        "k": 800,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6147703,
+       "train_seconds": 0.011397
+      },
+      {
+       "params": {
+        "k": 800,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6180161,
+       "train_seconds": 0.012776
+      },
+      {
+       "params": {
+        "k": 1600,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6106685,
+       "train_seconds": 0.01337
+      },
+      {
+       "params": {
+        "k": 1600,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6112347,
+       "train_seconds": 0.014565
+      },
+      {
+       "params": {
+        "k": 3200,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6782972,
+       "train_seconds": 0.016454
+      },
+      {
+       "params": {
+        "k": 3200,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6750038,
+       "train_seconds": 0.016559
+      }
+     ],
+     "pick": {
+      "judge_records": 56337,
+      "judge_bytes": {
+       "mining+0": 6735141,
+       "recent+0": 4142108,
+       "mining+100": 7098853,
+       "recent+100": 4110550,
+       "mining+200": 6847026,
+       "recent+200": 4045470
+      },
+      "chosen": "recent+200",
+      "refinalized_judge_bytes": 4044573,
+      "refinalized": true
+     },
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "revision-single-loghub-hdfs-v2-s3/dicts/128k/g0.dict",
+      "bytes": 4096,
+      "dict_id": 32787,
+      "sha256": "f03a2cc4a7772ee42bfde005d92f82f8f398df1d6af9c0567de65ec411b2270f"
+     },
+     "eval": {
+      "n_records": 7111679,
+      "raw_bytes": 2095886001,
+      "compressed_bytes": 504603211,
+      "frame_header_bytes": 60632516,
+      "compressed_bytes_excl_header": 443970695,
+      "ratio": 4.1535328260128725,
+      "sections": {
+       "frame_header": 60632516,
+       "block_headers": 21335037,
+       "literals_section": 260324977,
+       "sequences_section": 162310681
+      },
+      "literal_bytes_regenerated": 418075025,
+      "subblocks": {
+       "raw_bytes": [
+        105973296,
+        105589567,
+        105318316,
+        105564419,
+        105636709,
+        106026346,
+        106287274,
+        105593016,
+        105092967,
+        104233930,
+        98101973,
+        98109949,
+        98116393,
+        101055884,
+        108307909,
+        108365706,
+        108349617,
+        106547197,
+        106870596,
+        106744937
+       ],
+       "compressed_bytes": [
+        25734050,
+        25248787,
+        25415291,
+        25076608,
+        25301802,
+        25486055,
+        25603481,
+        25308503,
+        25424960,
+        25255487,
+        23945145,
+        24013276,
+        24089525,
+        24759968,
+        25927664,
+        26239098,
+        26080102,
+        25811598,
+        25366610,
+        24515201
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "budget": 262144,
+   "cut": 1,
+   "frontier_nodes": [
+    0
+   ],
+   "n_groups": 1,
+   "n_dictionaries": 1,
+   "dict_bytes_total": 4096,
+   "estimated_cost": 6147703,
+   "compressed_bytes": 504603211,
+   "subblocks": {
+    "raw_bytes": [
+     105973296,
+     105589567,
+     105318316,
+     105564419,
+     105636709,
+     106026346,
+     106287274,
+     105593016,
+     105092967,
+     104233930,
+     98101973,
+     98109949,
+     98116393,
+     101055884,
+     108307909,
+     108365706,
+     108349617,
+     106547197,
+     106870596,
+     106744937
+    ],
+    "compressed_bytes": [
+     25734050,
+     25248787,
+     25415291,
+     25076608,
+     25301802,
+     25486055,
+     25603481,
+     25308503,
+     25424960,
+     25255487,
+     23945145,
+     24013276,
+     24089525,
+     24759968,
+     25927664,
+     26239098,
+     26080102,
+     25811598,
+     25366610,
+     24515201
+    ]
+   },
+   "raw_bytes": 2095886001,
+   "seconds": 49.7,
+   "per_cut": {},
+   "guard": {
+    "min_gain_pct": 0.0,
+    "estimated_gain_pct": 0.0,
+    "root_estimated_cost": 6147703,
+    "root_size": 4096,
+    "fell_back": false
+   },
+   "groups": [
+    {
+     "members": [
+      "*rest*"
+     ],
+     "n_members": 1,
+     "dict_size": 4096,
+     "mining_bytes": 4940538977,
+     "estimated_cost": 6147703,
+     "train_records": 2359,
+     "train_bytes": 407493,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6979108,
+       "train_seconds": 0.01315
+      },
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 7149449,
+       "train_seconds": 0.010319
+      },
+      {
+       "params": {
+        "k": 100,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6719633,
+       "train_seconds": 0.010748
+      },
+      {
+       "params": {
+        "k": 100,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6725700,
+       "train_seconds": 0.010509
+      },
+      {
+       "params": {
+        "k": 200,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6503155,
+       "train_seconds": 0.013849
+      },
+      {
+       "params": {
+        "k": 200,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6404373,
+       "train_seconds": 0.013803
+      },
+      {
+       "params": {
+        "k": 400,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6296095,
+       "train_seconds": 0.011556
+      },
+      {
+       "params": {
+        "k": 400,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6418730,
+       "train_seconds": 0.0122
+      },
+      {
+       "params": {
+        "k": 800,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6147703,
+       "train_seconds": 0.013323
+      },
+      {
+       "params": {
+        "k": 800,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6180161,
+       "train_seconds": 0.014078
+      },
+      {
+       "params": {
+        "k": 1600,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6106685,
+       "train_seconds": 0.015367
+      },
+      {
+       "params": {
+        "k": 1600,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6112347,
+       "train_seconds": 0.014674
+      },
+      {
+       "params": {
+        "k": 3200,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6782972,
+       "train_seconds": 0.019211
+      },
+      {
+       "params": {
+        "k": 3200,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6750038,
+       "train_seconds": 0.017937
+      }
+     ],
+     "pick": {
+      "judge_records": 56337,
+      "judge_bytes": {
+       "mining+0": 6735141,
+       "recent+0": 4142108,
+       "mining+100": 7098853,
+       "recent+100": 4110550,
+       "mining+200": 6847026,
+       "recent+200": 4045470
+      },
+      "chosen": "recent+200",
+      "refinalized_judge_bytes": 4044573,
+      "refinalized": true
+     },
+     "params": {
+      "k": 1600,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "revision-single-loghub-hdfs-v2-s3/dicts/256k/g0.dict",
+      "bytes": 4096,
+      "dict_id": 32787,
+      "sha256": "f03a2cc4a7772ee42bfde005d92f82f8f398df1d6af9c0567de65ec411b2270f"
+     },
+     "eval": {
+      "n_records": 7111679,
+      "raw_bytes": 2095886001,
+      "compressed_bytes": 504603211,
+      "frame_header_bytes": 60632516,
+      "compressed_bytes_excl_header": 443970695,
+      "ratio": 4.1535328260128725,
+      "sections": {
+       "frame_header": 60632516,
+       "block_headers": 21335037,
+       "literals_section": 260324977,
+       "sequences_section": 162310681
+      },
+      "literal_bytes_regenerated": 418075025,
+      "subblocks": {
+       "raw_bytes": [
+        105973296,
+        105589567,
+        105318316,
+        105564419,
+        105636709,
+        106026346,
+        106287274,
+        105593016,
+        105092967,
+        104233930,
+        98101973,
+        98109949,
+        98116393,
+        101055884,
+        108307909,
+        108365706,
+        108349617,
+        106547197,
+        106870596,
+        106744937
+       ],
+       "compressed_bytes": [
+        25734050,
+        25248787,
+        25415291,
+        25076608,
+        25301802,
+        25486055,
+        25603481,
+        25308503,
+        25424960,
+        25255487,
+        23945145,
+        24013276,
+        24089525,
+        24759968,
+        25927664,
+        26239098,
+        26080102,
+        25811598,
+        25366610,
+        24515201
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "budget": 524288,
+   "cut": 1,
+   "frontier_nodes": [
+    0
+   ],
+   "n_groups": 1,
+   "n_dictionaries": 1,
+   "dict_bytes_total": 524288,
+   "estimated_cost": 6058784,
+   "compressed_bytes": 459055358,
+   "subblocks": {
+    "raw_bytes": [
+     105973296,
+     105589567,
+     105318316,
+     105564419,
+     105636709,
+     106026346,
+     106287274,
+     105593016,
+     105092967,
+     104233930,
+     98101973,
+     98109949,
+     98116393,
+     101055884,
+     108307909,
+     108365706,
+     108349617,
+     106547197,
+     106870596,
+     106744937
+    ],
+    "compressed_bytes": [
+     22954582,
+     22954438,
+     23111930,
+     23077171,
+     23075784,
+     23026714,
+     23057172,
+     22912239,
+     23046539,
+     23102513,
+     22945151,
+     23036370,
+     22832341,
+     22828654,
+     22999568,
+     23014620,
+     23032905,
+     22852894,
+     22611170,
+     22582603
+    ]
+   },
+   "raw_bytes": 2095886001,
+   "seconds": 75.8,
+   "per_cut": {},
+   "guard": {
+    "min_gain_pct": 0.0,
+    "estimated_gain_pct": 0.0,
+    "root_estimated_cost": 6058784,
+    "root_size": 524288,
+    "fell_back": false
+   },
+   "groups": [
+    {
+     "members": [
+      "*rest*"
+     ],
+     "n_members": 1,
+     "dict_size": 524288,
+     "mining_bytes": 4940538977,
+     "estimated_cost": 6058784,
+     "train_records": 301876,
+     "train_bytes": 52386646,
+     "tuning": [
+      {
+       "params": {
+        "k": 50,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6785700,
+       "train_seconds": 1.148009
+      },
+      {
+       "params": {
+        "k": 50,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6617254,
+       "train_seconds": 1.214809
+      },
+      {
+       "params": {
+        "k": 100,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6421647,
+       "train_seconds": 1.273523
+      },
+      {
+       "params": {
+        "k": 100,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6472970,
+       "train_seconds": 1.18151
+      },
+      {
+       "params": {
+        "k": 200,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6058784,
+       "train_seconds": 1.10908
+      },
+      {
+       "params": {
+        "k": 200,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6159867,
+       "train_seconds": 1.226733
+      },
+      {
+       "params": {
+        "k": 400,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6224592,
+       "train_seconds": 1.153634
+      },
+      {
+       "params": {
+        "k": 400,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6367336,
+       "train_seconds": 1.199829
+      },
+      {
+       "params": {
+        "k": 800,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6302409,
+       "train_seconds": 1.188857
+      },
+      {
+       "params": {
+        "k": 800,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6372499,
+       "train_seconds": 1.206357
+      },
+      {
+       "params": {
+        "k": 1600,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6468209,
+       "train_seconds": 1.170327
+      },
+      {
+       "params": {
+        "k": 1600,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6463284,
+       "train_seconds": 1.145705
+      },
+      {
+       "params": {
+        "k": 3200,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6217098,
+       "train_seconds": 1.11211
+      },
+      {
+       "params": {
+        "k": 3200,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6437638,
+       "train_seconds": 1.231755
+      },
+      {
+       "params": {
+        "k": 6400,
+        "d": 6,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6366249,
+       "train_seconds": 1.20138
+      },
+      {
+       "params": {
+        "k": 6400,
+        "d": 8,
+        "f": 20,
+        "accel": 1
+       },
+       "score_bytes": 6469780,
+       "train_seconds": 1.230844
+      }
+     ],
+     "pick": {
+      "judge_records": 56337,
+      "judge_bytes": {
+       "mining+0": 6649164,
+       "recent+0": 3681977,
+       "mining+100": 6831668,
+       "recent+100": 3667394,
+       "mining+200": 6795061,
+       "recent+200": 3651072
+      },
+      "chosen": "recent+200",
+      "refinalized_judge_bytes": 3651090,
+      "refinalized": false
+     },
+     "params": {
+      "k": 200,
+      "d": 6,
+      "f": 20,
+      "accel": 1
+     },
+     "dictionary": {
+      "path": "revision-single-loghub-hdfs-v2-s3/dicts/512k/g0.dict",
+      "bytes": 524288,
+      "dict_id": 32788,
+      "sha256": "9ed170b4e637ee099d8949f65e554639cd90c660b7457c343067f1f4b71eb3b5"
+     },
+     "eval": {
+      "n_records": 7111679,
+      "raw_bytes": 2095886001,
+      "compressed_bytes": 459055358,
+      "frame_header_bytes": 60632516,
+      "compressed_bytes_excl_header": 398422842,
+      "ratio": 4.56564979468119,
+      "sections": {
+       "frame_header": 60632516,
+       "block_headers": 21335037,
+       "literals_section": 99670963,
+       "sequences_section": 277416842
+      },
+      "literal_bytes_regenerated": 148836472,
+      "subblocks": {
+       "raw_bytes": [
+        105973296,
+        105589567,
+        105318316,
+        105564419,
+        105636709,
+        106026346,
+        106287274,
+        105593016,
+        105092967,
+        104233930,
+        98101973,
+        98109949,
+        98116393,
+        101055884,
+        108307909,
+        108365706,
+        108349617,
+        106547197,
+        106870596,
+        106744937
+       ],
+       "compressed_bytes": [
+        22954582,
+        22954438,
+        23111930,
+        23077171,
+        23075784,
+        23026714,
+        23057172,
+        22912239,
+        23046539,
+        23102513,
+        22945151,
+        23036370,
+        22832341,
+        22828654,
+        22999568,
+        23014620,
+        23032905,
+        22852894,
+        22611170,
+        22582603
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+\section{Introduction}
+\label{sec:intro}
+
+A log store that compresses each record independently can retrieve
+one event without decoding its neighbors. A shared dictionary
+restores some of the lost context, and a \zstd{}
+frame can identify the dictionary a standard decoder needs~\cite{rfc8878}.
+
+Consider a collector receiving firewall alerts, mail logs and web
+requests. Training one dictionary across all three favors frequent
+strings. Training three isolates the formats but duplicates shared
+strings and entropy tables. Even when the formats differ, a rare
+source may save too few bytes to justify its own dictionary.
+How should the collector divide 32--512\,KiB of dictionary space
+among its sources?
+
+Volume alone can be misleading. On our enterprise stream, two
+groups contribute 826 and 673\,MB of training records. At a 32\,KiB
+budget our algorithm assigns them 16 and 2\,KiB. The key measurement
+is how many frame bytes each group saves with more dictionary space.
+We measure this curve on a later sample, including the cost of using
+no dictionary. A dynamic program combines the curves to minimize
+total frame bytes under the budget.
+
+Operators with reliable labels can supply the groups directly.
+Otherwise we build a hierarchy from source content. At each node
+the algorithm compares a shared dictionary with the best division
+of space between its children. The same curves serve many budgets.
+Figure~\ref{fig:routing} shows the resulting allocation for ten
+Online Boutique services.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/routing.pdf}
+\caption{Online Boutique at 32\,KiB, seed 1. Dots mark the selected
+frontier. Each shaded pair shares a dictionary. Bars show allocated
+space. The excerpts show part of each service's message field in
+the RCAEval training data~\cite{rcaevaldata}.}
+\label{fig:routing}
+\Description{The tree groups cart and checkout under one 16 KiB
+dictionary and frontend and Redis under one 4 KiB dictionary. Each of the
+six remaining services uses its own dictionary of 1 to 4 KiB.}
+\end{figure*}
+
+When do labels suffice? With source groups fixed,
+optimized sizes beat proportional allocation in 19 of 25 held-out
+comparisons across five mixed streams. On the OpenTelemetry stream,
+sizing one dictionary per service comes within 0.04\% of the
+hierarchy at every budget. On enterprise logs at 32\,KiB, the
+hierarchy saves 37.51\% against optimized sizes on a source partition.
+An operator who knows to group by log type can narrow that gap
+to 2.79\%.
+
+How close can one automatic procedure come to choosing the best
+rule for each workload? We give simple rules the same six training
+samples per group and select both rule and size on validation.
+Across six mixed streams and five budgets the hierarchy saves a
+median 0.85\% on the subsequent test block. It costs more to train
+than a fixed rule and takes fewer trainer calls than searching
+the full set. We also measure the trade-offs in point reads,
+memory for prepared dictionaries and routing unseen sources.

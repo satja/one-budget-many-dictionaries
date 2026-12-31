@@ -1,0 +1,86 @@
+\section{Benchmark}
+\label{sec:benchmark}
+
+\subsection{Corpora}
+
+The seven main log streams come from LogHub~\cite{loghub},
+RCAEval~\cite{rcaeval}, our OpenTelemetry demo capture and AIT-LDS~\cite{aitlds}.
+Table~\ref{tab:corpora} lists six mixed-source streams and one single-system control. Each record has a source label.
+
+\begin{itemize}
+\item \textbf{AIT} covers 123 host and log-file pairs from the
+  \emph{russellmitchell} scenario of AIT-LDS v2, including firewall,
+  mail, web, DNS, VPN and intrusion detection logs.
+\item \textbf{RE3-TT} and \textbf{RE2-TT} contain Train Ticket logs
+  from RCAEval's code-level and resource-fault suites, respectively.
+  Each microservice is a source.
+\item \textbf{RE3-OB} contains Online Boutique logs from ten services
+  in RCAEval's RE3 suite.
+\item \textbf{OTel} covers 14 sources in an eight-hour capture of the
+  OpenTelemetry Astronomy Shop demo with the upstream images and load generator.
+\item \textbf{Mix} combines 14 LogHub systems, including BGL.
+  We retain up to 200{,}000 evenly spaced records per system and merge by
+  fractional position in each input. A source label starts with the system name.
+\item \textbf{BGL} is the BlueGene/L RAS log. The reporting node identifies
+  the source within this single system.
+\end{itemize}
+
+We also evaluate the frozen algorithm on a second single-system log,
+LogHub HDFS-v2. Each source combines a daemon and a node from the log
+file name. We kept this stream out of algorithm development. The HDFS
+input in Mix comes from a different release, HDFS-v1.
+
+\begin{table*}[t]
+  \centering
+  \caption{Record counts and input volumes by block. Volumes exclude the
+  newline used for storage. HDFS-v2 is a validation-only control.}
+  \label{tab:corpora}
+  \input{tables/blocks.tex}
+\end{table*}
+
+\subsection{Splits}
+
+We use the first 40\% of records for mining, the next 10\% for scoring
+and the following 10\% for validation, preserving stream order.
+Boundaries are adjusted to avoid separating equal timestamps where possible.
+Mining supplies the initial samples. Scoring supplies the feedback for
+choosing the partition and the training samples. Validation informs
+algorithm development and comparator selection. The winners at
+each nominal size (\texttt{eda8d5d7}) and the four ablation variants
+use the same test records, the final 8\% of the stream
+(\texttt{reserve}). Validation selects each baseline size within
+the budget. The gap between validation and test covers 32\%
+of the stream. For each held-out comparison we draw
+10,000 paired bootstrap replicates, resampling three training seeds
+and 20 contiguous time sub-blocks with replacement. All seeds and
+both arms share each time draw. We report the 2.5th and 97.5th
+percentiles of the mean percentage savings. These intervals describe
+variation over training samples and time within a stream. We use
+pointwise intervals, with no adjustment across budgets.
+
+For streams with at least ten sources, the unseen-source experiment
+(\S\ref{sec:eval-unseen}) holds out each source whose seeded name hash,
+scaled to the unit interval, falls below 0.2. Held-out sources stay
+in their time blocks but take no part in training or tuning.
+
+\subsection{Protocol}
+
+Our dictionary allocation experiments use \zstd{} 1.5.7 at level 3 (the default), standard frames with magic number and
+content size, no checksum, and a dictionary identifier. Identifiers are assigned explicitly from
+32768--65535, so every frame with a dictionary carries the same two-byte field. Each record is one
+frame. We report total frame bytes, headers included.
+
+A dictionary of size $s$ is trained on a uniform sample of about $100s$ bytes of mining records
+(the size \zstd{} recommends), seeded and kept in time order. The \emph{tuned} trainer runs
+FastCOVER over a grid ($k \in \{50, 100, \dots, 6400\}$ doubling, $d \in \{6, 8\}$, skipping
+$k > s$) and keeps the point that compresses a seeded 16\,MiB uniform sample of the scoring block
+best. We use this search for the tuned single dictionary and within each
+tuned split. The \emph{default} trainer follows \texttt{zstd --train},
+using libzstd's own search over $k$ with $d=8$ and scoring on the
+last 25\% of its samples. Dictionaries are finalised at level 3 with their own training sample.
+The primary comparison uses training-sample seeds 1--3. We identify single-seed diagnostics separately.
+
+We report $100(1-b/b_{\mathrm{ref}})$ for the total frame bytes $b$
+and reference bytes $b_{\mathrm{ref}}$ on the same records. We average
+these percentages over paired training seeds. Positive values indicate
+a saving. A compression ratio is raw input bytes divided by frame bytes.

@@ -1,0 +1,43 @@
+{
+  "run_id": "2026-12-04-y1r5-train-ait-russellmitchell-method-profile",
+  "source_run": "2026-12-04-y1r5-train-ait-russellmitchell-method",
+  "command": [
+    "ait-russellmitchell",
+    "--seed",
+    "1",
+    "--run-id",
+    "2026-12-04-y1r5-train-ait-russellmitchell-method",
+    "--budgets",
+    "131072",
+    "--pick",
+    "--min-gain",
+    "1",
+    "--jobs",
+    "1"
+  ],
+  "script_measured": "greedy_split.py",
+  "dataset": {
+    "corpus_id": "ait-russellmitchell",
+    "records_sha256": "fc55d6d5d5d880a6dcf3c0ca39c6d1aad3e70b7342d9265de9a10a02880170ad",
+    "split_version": "v1"
+  },
+  "seed": 1,
+  "budget": 131072,
+  "arm": "method",
+  "trainer_calls": 2767,
+  "trainer_wall_seconds": 109.90344841498882,
+  "workflow_seconds": 156.9,
+  "max_individual_process_rss_kib": 1678092,
+  "provenance": {
+    "script": "scripts/paper_training_cost.py",
+    "git_commit": "13f4b796a1db4c9242f427dd7825d4973459d74e",
+    "created_utc": "2026-12-04T16:25:09+00:00",
+    "environment": {
+      "python": "3.12.14",
+      "zstandard": "0.25.0",
+      "libzstd": "1.5.7",
+      "numpy": "2.5.5",
+      "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+    }
+  }
+}
