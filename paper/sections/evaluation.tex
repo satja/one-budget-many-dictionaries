@@ -33,11 +33,9 @@ groups and allocation separately for each stream and budget.
 
 \begin{table*}[t]
 \centering
-\caption{Rule selected at each budget and mean validation bytes saved by Tree (\%). T and D indicate tuned and default FastCOVER
-parameters. S, H and L denote source, host and log type. The optional
-number is the group cap. The suffix p or e denotes proportional or even
-allocation. TS16p is SourceProp. R uses a single dictionary with parameters tuned on a recent
-mining window. All winners use the six-sample search.}
+\caption{Baseline selected on validation for each stream and budget.
+Numbers indicate the maximum number of groups. Shares are equal
+or proportional (prop.) to input volume.}
 \label{tab:main}
 \input{tables/matched.tex}
 \end{table*}
@@ -76,8 +74,12 @@ At 32, 64, 128, 256 and 512\,KiB, Pool and Rules each select
 the configuration with the fewest total validation bytes across
 the three seeds, breaking ties lexicographically. Every winner in Rules uses the six-sample search.
 
-Giving Rules the same sample search narrows the advantage of Tree
-(Table~\ref{tab:main}). At 128\,KiB on RE3-OB the saving falls
+The winning rule varies by stream and budget (Table~\ref{tab:main}).
+On AIT, the preferred grouping switches from log type to source
+at 128\,KiB. On RE3-OB, equal shares by source win at every budget.
+
+Giving Rules the same sample search narrows the advantage of Tree.
+At 128\,KiB on RE3-OB the saving falls
 from 8.26\% against conventional training to 2.73\% against matched
 training. On AIT the corresponding change is from 3.88\% to 0.16\%.
 At 32\,KiB on AIT, by contrast, Tree retains a 5.12\% advantage

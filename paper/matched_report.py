@@ -1,12 +1,13 @@
 """Recompute the complete matched validation pool and cap/guard sensitivities."""
 import hashlib
 import json
+import re
 from statistics import mean
 
 from dtesrc.paths import REPO_ROOT, RESULTS
 from paper_diagnostic_tables import LABELS, write_table
 from paper_tests_report import BUDGETS
-from validation_report import read, short_name
+from validation_report import read
 
 PLAN = REPO_ROOT / "configs/y1r5-freeze.json"
 SEEDS = (1, 2, 3)
@@ -78,6 +79,20 @@ def sensitivity(corpus, cells):
     return rows
 
 
+def rule_label(comparator):
+    if comparator == "six/fastcover-tuned/recent":
+        return "One dictionary"
+    match = re.fullmatch(r"six/(?:default|tuned)/mining-(source|host|type)(\d*)-(equal|total)", comparator)
+    if not match:
+        raise ValueError(f"Unknown validation winner: {comparator}")
+    key, cap, allocation = match.groups()
+    group = {"source": "Source", "host": "Host", "type": "Log type"}[key]
+    if cap:
+        group += f"-{cap}"
+    shares = "equal" if allocation == "equal" else "prop."
+    return f"{group} {shares}"
+
+
 def main():
     plan = json.loads(PLAN.read_bytes())
     summary, effects, report = [], [], []
@@ -85,16 +100,11 @@ def main():
         cells = list(matched(corpus, [c for c in plan["cells"] if c["corpus"] == corpus]))
         if tuple(c["kib"] for c in cells) != BUDGETS:
             raise ValueError(corpus)
-        row = [label]
-        for c in cells:
-            key = c["comparator"][4:]
-            code = "R" if key == "fastcover-tuned/recent" else short_name(key)
-            row.append(f"{code} {c['gain']:+.2f}")
-        summary.append(row)
+        summary.append([label, *[rule_label(c["comparator"]) for c in cells]])
         effects.extend(sensitivity(corpus, cells))
         report.extend(cells)
     headers = [f"{k} KiB" for k in BUDGETS]
-    write_table("matched.tex", ["Corpus", *headers], summary)
+    write_table("matched.tex", ["Stream", *headers], summary)
     write_table("sensitivity.tex", ["Corpus", "Variant", *headers], effects)
     lines = ["# Matched validation comparison", "",
              "All choices minimize summed frame bytes over seeds 1–3. Positive means fewer tree bytes.",
