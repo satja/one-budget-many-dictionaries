@@ -6,7 +6,10 @@ from functools import lru_cache
 from statistics import median
 
 import numpy as np
+from matplotlib import rc_context
+from matplotlib.figure import Figure
 
+from dtesrc.paths import REPO_ROOT
 from matched_report import matched, PLAN as ORIGINAL, saving, SEEDS
 from revision_report import (BUDGETS, DIGEST, FROZEN, HEADERS, LABELS, PLAN, RESULTS,
                              compact, read, reductions, write_table)
@@ -63,6 +66,48 @@ def choose(options):
     return min(options, key=lambda k: (sum(options[k]), k))
 
 
+def plot_savings(estimates):
+    """Plot the unrounded paired estimates used in cap-reserve.tex."""
+    streams = ("AIT", "RE3-TT", "RE2-TT", "RE3-OB", "OTel", "Mix", "BGL")
+    references = (
+        ("single", "Single", "o", "#176786", -0.24),
+        ("builtin", "Pool", "s", "#B44F16", 0),
+        ("strongest", "Rules", "D", "#503479", 0.24),
+    )
+    fig = Figure(figsize=(7.1, 3.65))
+    axes = fig.subplots(2, 4, sharex=True, sharey=True)
+    rows = np.arange(len(BUDGETS))
+    for ax, stream in zip(axes.flat, streams):
+        ax.set_title("BGL (control)" if stream == "BGL" else stream, fontsize=9, loc="left", pad=4)
+        for row in rows[1::2]:
+            ax.axhspan(row - 0.5, row + 0.5, color="#F1F3F4", zorder=0)
+        ax.axvline(0, color="#52575C", linewidth=0.8, zorder=1)
+        for tag, name, marker, color, offset in references:
+            points, lower, upper = np.array([estimates[stream, k, tag] for k in BUDGETS]).T
+            ax.errorbar(points, rows + offset, xerr=(points - lower, upper - points),
+                        fmt=marker, color=color, label=name, markersize=3.1,
+                        markeredgewidth=0.7, capsize=1.5, elinewidth=0.9)
+        ax.set_yticks(rows)
+        ax.set_yticklabels(BUDGETS)
+        ax.set_ylim(len(rows) - 0.5, -0.5)
+        ax.set_xticks([-10, 0, 10, 20, 30])
+        ax.set_xlim(-12, 31)
+        ax.tick_params(axis="both", labelsize=7, length=0, pad=2, labelbottom=True)
+        for spine in ax.spines.values():
+            spine.set_visible(False)
+
+    legend = axes[1, 3]
+    legend.set_axis_off()
+    handles, names = axes[0, 0].get_legend_handles_labels()
+    legend.legend(handles, names, title="Reference", loc="center", frameon=False,
+                  fontsize=8, title_fontsize=8, labelspacing=0.9)
+    fig.subplots_adjust(left=0.08, right=0.985, top=0.93, bottom=0.12, wspace=0.18, hspace=0.45)
+    fig.text(0.012, 0.52, "Budget ceiling (KiB)", rotation=90, va="center", fontsize=8)
+    fig.text(0.52, 0.015, "Test bytes saved by Tree (%)", ha="center", fontsize=8)
+    with rc_context({"pdf.fonttype": 42}):
+        fig.savefig(REPO_ROOT / "paper/figures/savings.pdf", metadata={"CreationDate": None})
+
+
 def main():
     plan = json.loads(PLAN.read_bytes())
     if hashlib.sha256(ORIGINAL.read_bytes()).hexdigest() != plan["source_sha256"]:
@@ -73,6 +118,7 @@ def main():
     seeds = rng.integers(3, size=(boot["resamples"], 3))
     blocks = rng.integers(20, size=(boot["resamples"], 20))
     table, variants, costs, summary = [], [], [], []
+    estimates = {}
     tally = defaultdict(list)
     lines = ["# Budget ceilings, exploratory reanalysis", "",
              f"Archived freeze {FROZEN}. No new held-out scores.",
@@ -144,6 +190,7 @@ def main():
                     tally[tag].append((point, lo, hi))
                 lines.append(f"| {k} | {tag} | {size} | {name} | {point:+.3f} [{lo:+.3f}, {hi:+.3f}] |")
                 if tag in refs:
+                    estimates[label, k, tag] = point, lo, hi
                     refs[tag].append(f"{size} / {compact(point)} [{compact(lo)}, {compact(hi)}]")
             row = [str(k)]
             for tag in VARIANTS:
@@ -196,6 +243,7 @@ def main():
         lines.append(f"| {tag} | {median(points):+.4f} | {sum(x > 0 for x in points)} | {ci} |")
     (RESULTS / "revision-cap-report.md").write_text("\n".join(lines)+"\n")
     write_table("cap-reserve.tex", ["Corpus"] + HEADERS, table)
+    plot_savings(estimates)
     write_table("cap-validation.tex", ["Corpus", "Variant"] + HEADERS, variants)
     write_table("training-summary.tex", ["Corpus", "Winner (s)", "Tree (s)", "SourceProp", "Labels",
                                          "Tree", "Distinct", "Sweep"], summary)

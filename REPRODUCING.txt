@@ -26,7 +26,11 @@ See paper/evidence.md for a section-by-section guide to the measurements.
   results/revision-reserve-report.md gives additional precision.
   paper/allocation_figure.py joins those records to the training runs
   to plot installed dictionary sizes and test bytes per record.
-* paper/cap_report.py generates results/revision-cap-report.md. The
+* paper/cap_report.py generates the forest plot in paper/figures/savings.pdf
+  and the full numerical table in paper/tables/cap-reserve.tex. Each cell
+  gives the selected baseline size in KiB, mean test savings in percent
+  and the paired 95% interval. See results/revision-cap-report.md for
+  the selected rules and higher-precision estimates. The
   follow-up analysis selects a reference size on validation from the
   archived grid at or below each ceiling. It reuses the original test
   measurements. The validation ablations use the same size rule.

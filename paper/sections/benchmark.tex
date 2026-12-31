@@ -74,21 +74,20 @@ in their time blocks but take no part in training or tuning.
 
 \subsection{Compression and measurement protocol}
 
-Our dictionary allocation experiments use \zstd{} 1.5.7 at level 3 (the default), standard frames with magic number and
-content size, no checksum, and a dictionary identifier. Identifiers are assigned explicitly from
-32768--65535, so every frame with a dictionary carries the same two-byte field. Each record is one
-frame. We report total frame bytes, headers included.
+We use \zstd{} 1.5.7 at level 3. Each record occupies one standard
+frame with magic number, content size and no checksum. Dictionary
+IDs in 32768--65535 take two bytes each. We count all frame bytes,
+including headers.
 
-For a dictionary of size $s$, we initially sample about $100s$ bytes
-of mining records uniformly, as recommended by \zstd{}. We use a
-fixed seed and keep the sampled records in time order. The \emph{tuned} trainer runs
+For size $s$, we sample about $100s$ mining bytes uniformly and
+keep the records in time order. We use seeds 1--3 unless stated
+otherwise.
+The \emph{tuned} trainer runs
 FastCOVER over a grid ($k \in \{50, 100, \dots, 6400\}$ doubling, $d \in \{6, 8\}$, skipping
 $k > s$) and keeps the point that compresses a seeded 16\,MiB uniform sample of the scoring block
-best. We use this search for the tuned single dictionary and for
-final training in each tuned split. The \emph{default} trainer follows \texttt{zstd --train},
+best. The \emph{default} trainer follows \texttt{zstd --train},
 using libzstd's own search over $k$ with $d=8$ and scoring on the
 last 25\% of its samples. Dictionaries are finalized at level 3 with their own training sample.
-We use training-sample seeds 1--3 unless stated otherwise.
 
 We report $100(1-b/b_{\mathrm{ref}})$ for the total frame bytes $b$
 and reference bytes $b_{\mathrm{ref}}$ on the same records. We average
@@ -105,20 +104,22 @@ stream. Intervals are pointwise, without adjustment across budgets.
 \subsection{Methods compared}
 \label{sec:methods}
 
-Table~\ref{tab:methods} separates the choice of groups from the
-choice of sizes. Tree and Labels use the same size optimizer.
+The first three baselines in Table~\ref{tab:methods} give an
+operator progressively more choices.
 
 \begin{table}[t]
 \centering
-\caption{Dictionary strategies. Tree is the proposed joint optimizer.
-Proportional shares follow each group's volume in mining bytes.}
+\caption{Dictionary strategies. Tree is the proposed joint optimizer.}
 \label{tab:methods}
 \small
 \begin{tabular}{@{}lll@{}}
 \toprule
-Method & Groups & Dictionary sizes \\
+Method & Groups & Allocation \\
 \midrule
-Single & All sources together & One dictionary \\
+Single & All sources together & One tuned dictionary \\
+Pool & All sources together & One dictionary or none \\
+Rules & \multicolumn{2}{l@{}}{Pool plus simple splits and six-sample search} \\
+\midrule
 SourceProp & Up to 16 source groups & Proportional \\
 Labels & Fixed by label & Optimized \\
 Even & From Tree & Equal \\
@@ -128,15 +129,25 @@ Tree & Chosen from the hierarchy & Optimized \\
 \end{tabular}
 \end{table}
 
-Single uses tuned FastCOVER on one mining sample.
-SourceProp assigns one group per source. With more than 16 sources,
-it keeps the 15 largest by mining volume and pools the rest. Labels uses the same partition
-except on Mix, where it groups by host. Even and Volume divide space
-among the active groups of Tree, leaving groups assigned zero without
-a dictionary. These four comparisons and Tree use the same final
-tuning grid and six-sample search per active group.
+\emph{Single} trains one dictionary for the whole stream with
+tuned FastCOVER. Validation chooses only its size.
 
-Two further baselines use validation to select a strategy
-(\S\ref{sec:eval-main}). \emph{Pool} selects a conventional single
-dictionary or none. \emph{Rules} also considers simple partitions
-and the six-sample search.
+\emph{Pool} lets a store try several ways to train one dictionary.
+It compares Single with other trainers, training on recent records
+and compression without a dictionary, keeping the option that
+uses the fewest validation bytes.
+
+\emph{Rules} models an operator willing to search for the best
+rule for each stream and budget. It includes every option in Pool
+and tries grouping by source, host or log type, varying the group
+count and dividing space equally or in proportion to input volume.
+It also tries the same six-sample search as Tree. All three baselines
+can choose a smaller size if it compresses better on validation
+(\S\ref{sec:heldout}).
+
+SourceProp divides space among sources in proportion to mining
+bytes. Above 16 sources, it keeps the 15 largest and pools the rest.
+Labels applies Tree's size optimizer to these groups, except on Mix,
+where it uses hosts. Even and Volume redistribute space among Tree's
+active groups, keeping zero allocations fixed. All four use Tree's
+final tuning grid and six-sample search.

@@ -27,9 +27,9 @@ sources (\S\ref{sec:eval-unseen}) and measure costs (\S\ref{sec:eval-cost}).
 \subsection{Selecting the baselines}
 \label{sec:eval-main}
 
-A store can often group logs by a field it already has. We give
-these simple rules the benefit of choosing the field, number of
-groups and allocation separately for each stream and budget.
+For each stream and budget, we simulate an operator trying the
+available configurations on validation and keeping the one that
+produces the fewest bytes.
 
 \begin{table*}[t]
 \centering
@@ -40,11 +40,11 @@ or proportional (prop.) to input volume.}
 \input{tables/matched.tex}
 \end{table*}
 
-We start with Pool. Its candidates are Single, default FastCOVER,
-tuned COVER on the same $k,d$ grid, tuned FastCOVER on the most
-recent mining records up to the sample target, and frames without
-a dictionary. Rules adds splits trained with default or tuned
-FastCOVER per group.
+In addition to Single and dictionary-free frames, Pool tries
+default FastCOVER, tuned COVER on the same $k,d$ grid and tuned
+FastCOVER on the most recent mining records up to the sample
+target. Rules trains each split with default or tuned FastCOVER
+per group.
 
 A source key is the full label. A host key is its first path component,
 and a log-type key is its last component. With cap $q$, we rank keys by
@@ -62,6 +62,21 @@ redistribute the remainder among the others, and repeat until all
 groups fit. Integer rounding leaves any spare bytes with the largest
 weight, with ties going to the first group. We omit partitions whose
 floors exceed the budget.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/savings.pdf}
+\caption{Test bytes saved by Tree relative to Single, Pool and Rules
+at their validation-selected sizes. Markers show mean savings over
+three seeds. Whiskers show paired 95\% intervals. Values to the
+right of zero favor Tree. The artifact lists the selected sizes and
+all 105 estimates and intervals.}
+\Description{Seven panels show savings at five budget ceilings.
+Tree usually saves more against Single and Pool than against Rules.
+On Online Boutique, Rules beats Tree at every budget. On Mix,
+Single and Pool beat Tree at the first four budgets.}
+\label{fig:savings}
+\end{figure*}
 
 Rules tries each layout with and without the six-sample search
 and re-finalization of \S\ref{sec:final}, keeping each group's
@@ -102,18 +117,8 @@ sizes. For Rules this amounts to choosing among the winners in
 Table~\ref{tab:main} up to $B$. Tree allocates space at $B$ from
 its scoring measurements and may leave space unused.
 
-\begin{table*}[t]
-\centering
-\caption{Test results for Tree (proposed). Each cell gives the reference size selected on validation (KiB) /
-mean frame bytes saved by Tree (\%) with a paired 95\% interval.
-Single uses tuned FastCOVER. Pool selects among conventional single dictionaries and no dictionary.
-Rules also considers partitions and six training samples per group. Positive values favor Tree.}
-\label{tab:reserve}
-\resizebox{\textwidth}{!}{\input{tables/cap-reserve.tex}}
-\end{table*}
-
 Across the 30 mixed-stream cases, Tree saves a median 8.85\% over
-Single and 8.27\% over Pool (Table~\ref{tab:reserve}). Both gains
+Single and 8.27\% over Pool (Figure~\ref{fig:savings}). Both gains
 include the benefit of six-sample selection. At 128\,KiB,
 Tree saves 6.9--16.7\% over Pool on five mixed streams. On Mix it
 uses 2.8\% more. Although host grouping wins on validation, one
@@ -216,7 +221,7 @@ budget. On AIT, Tree saves 37.51\% and 8.32\% over
 Labels at 32 and 64\,KiB. Here the key matters. At the same
 budgets a proportional split by log type brings Tree's
 advantage down to 2.79\% and 4.80\%, respectively
-(Table~\ref{tab:reserve}).
+(Figure~\ref{fig:savings}).
 
 Two other choices affect these results. On AIT and RE3-TT, selecting
 among six samples per group saves 0.8--3.4\% on validation with
