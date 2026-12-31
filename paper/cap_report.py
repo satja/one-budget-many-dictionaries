@@ -114,8 +114,12 @@ def main():
             raise ValueError("incomplete fit identities")
         if len(counts) != len(fair[0]["results"]):
             raise ValueError("duplicate layout")
-        references = {"single": "Single", "builtin": "Pool", "strongest": "Rules"}
-        refs = {tag: [f"{label} ({name})"] for tag, name in references.items()}
+        spacing = r"\addlinespace[2.5pt] " if table else ""
+        refs = {
+            "single": [f"{spacing}{label} (Single)"],
+            "builtin": [f"{label} (Pool)"],
+            "strongest": [rf"{label} (\textbf{{Rules}})"],
+        }
         val = {tag: [label, name] for tag, name in VARIANTS.items()}
         cost = [label]
         pools = defaultdict(dict)

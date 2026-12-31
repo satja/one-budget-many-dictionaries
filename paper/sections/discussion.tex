@@ -1,32 +1,38 @@
 \section{Discussion and Limitations}
 \label{sec:discussion}
 
-A store with a useful grouping key can often dispense with
-clustering. On OTel, optimizing sizes by service comes within
-0.04\% of Tree at every budget. On AIT, grouping by log type
-recovers much of the advantage Tree has over grouping by source.
+For a store that already groups logs by service, the first question
+is whether those groups separate the message formats. If they do,
+Labels can use the existing routes and optimize only dictionary
+sizes. On OTel, Labels comes within 0.04\% of Tree at every budget
+and requires fewer trainer calls (Table~\ref{tab:sweep}).
 
-Labels can even preserve information lost during clustering.
-In Mix, the host key identifies the constituent system by
-construction. It can separate two rare sources that Tree pools
-into one unit. Those sources must share a route under every
-frontier, however large the budget. This feature of Mix limits
-how closely it models production traffic.
+When several sources share a format and the grouping key is
+unclear, Tree can discover which sources benefit from sharing a
+dictionary. On AIT the choice matters most when space is scarce.
+Tree saves 37.51\% over Labels at 32\,KiB and 1.01\% at 512\,KiB.
+An operator who recognizes that log type is informative can
+recover much of the small-budget gain with a simple rule.
 
-The guard compares a split with the best root dictionary on the
-scoring sample. Other sampling rules may yield a better dictionary. On BGL it keeps a 16\,KiB dictionary
-at every budget. Rules selects a single dictionary tuned on recent
-records through 256\,KiB and an even split among 16 groups at
-512\,KiB. On the test block the fallback uses 0.71\% more bytes
-than Rules at the first four ceilings and saves 2.32\% at the largest.
+Single is a practical starting point when memory is tight or much
+of the traffic comes from new sources. Under equal memory limits,
+Single beats Tree on AIT and Mix. On new AIT sources, even after
+probing, Tree uses 10.7\% more bytes than Single. A store that
+rotates dictionaries must also keep older versions accessible
+while live frames refer to them. Our measurements cover one
+preloaded generation. Routing, cache misses, network distribution
+and cold starts can change serving costs.
+
+Two design choices limit what Tree can learn. Once Tree pools
+rare sources into one unit, they must share a route at every budget.
+In Mix, the host key identifies the constituent system by construction
+and can separate sources that Tree has pooled. The guard can reject
+a split, but it compares only against the best root dictionary on
+the scoring sample. On BGL it keeps a 16\,KiB dictionary at every
+budget. A single dictionary tuned on recent records saves slightly
+more space at the first four ceilings.
 
 The win counts summarize six mixed workloads at five budgets.
 All budgets for a stream reuse the same test records, the two
 Train Ticket suites share an application, and Mix includes a
 sample of BGL.
-
-With equal memory limits, Single wins on AIT and Mix even with one
-generation of dictionaries loaded. Rotation can increase memory use
-further because readers need access to every dictionary named by a
-live frame. Routing, cache misses, network distribution and cold
-starts can also affect serving costs.
