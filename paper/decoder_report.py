@@ -2,6 +2,7 @@
 import hashlib
 import json
 from revision_report import LABELS, PLAN, RESULTS, read, write_table
+from validation_report import highlight_best_ratios
 
 
 def main():
@@ -54,7 +55,7 @@ def main():
             raise ValueError(f"{corpus}: inconsistent codec inputs or model budget")
         def ratio(r):
             return large["raw_bytes"]/r["compressed_bytes"]
-        rows.append([label] + [f"{ratio(r):.2f}" for r in (fsst, onpair, point)])
+        rows.append([label, *highlight_best_ratios(ratio(fsst), ratio(onpair), ratio(point))])
         saved = 100*(1-onpair["compressed_bytes"]/old["compressed_bytes"])
         volume.append(f"| {label} | {large['training_records']} | {large['training_bytes']} | "
                       f"{fsst['model_bytes']} | {onpair['model_bytes']} | {ratio(fsst):.4f} | {ratio(old):.4f} | "

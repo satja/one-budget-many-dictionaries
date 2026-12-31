@@ -257,7 +257,7 @@ while retaining the standard \zstd{} decoder.
 \begin{table}[t]
 \centering
 \caption{Validation compression ratios for FSST, OnPair and Tree
-at 128\,KiB, seed 1. Higher ratios mean fewer compressed bytes.}
+at 128\,KiB, seed 1. Bold marks the highest ratio per stream.}
 \label{tab:codecs}
 \input{tables/record-codecs.tex}
 \end{table}
@@ -290,8 +290,9 @@ cache hits and early termination.
 \centering
 \caption{Validation compression ratios in arrival order, seed 1.
 N uses no dictionary. Single and Tree have a 128\,KiB budget.
-Numbers indicate the batch limit. Read is the
-expected records per point lookup for N64.}
+Numbers indicate the batch limit. Bold marks the highest ratio
+per stream separately for limits of 1 and 64 records. Read is
+the expected number of records decoded per lookup for N64.}
 \label{tab:batch}
 \setlength{\tabcolsep}{3pt}
 \resizebox{\columnwidth}{!}{\input{tables/batch.tex}}

@@ -72,11 +72,17 @@ def memory_row(corpus, label):
     return result
 
 
+def highlight_best_ratios(*ratios):
+    """Compare unrounded ratios within one set of competing methods."""
+    best = max(ratios)
+    return [rf"\textbf{{{value:.2f}}}" if value == best else f"{value:.2f}" for value in ratios]
+
+
 def batch_row(corpus, label):
     rec, = measurements("batch", corpus)
     by_name = {r["config"]: r["bytes"]["arrival"] for r in rec["results"]}
     def ratio(config, n):
-        return f'{rec["raw_bytes"]/by_name[config][str(n)]["compressed_bytes"]:.2f}'
+        return rec["raw_bytes"] / by_name[config][str(n)]["compressed_bytes"]
     n = rec["data_scored"]["n_records"]
     if rec["compression_level"] != 3 or any(
             by_name[config]["1"]["n_frames"] != n for config in ("none", "single-128k", "method-128k")):
@@ -89,8 +95,9 @@ def batch_row(corpus, label):
         raise ValueError("unexpected batch count")
     # Uniformly sampled record, decoder reads through the end of its frame.
     expected = (full * 64**2 + last**2) / n
-    row = [label, ratio("none", 1), ratio("single-128k", 1), ratio("method-128k", 1),
-           ratio("none", 4), ratio("none", 16), ratio("none", 64), ratio("single-128k", 64), f"{expected:.3f}"]
+    individual = highlight_best_ratios(ratio("none", 1), ratio("single-128k", 1), ratio("method-128k", 1))
+    batched = highlight_best_ratios(ratio("none", 64), ratio("single-128k", 64))
+    row = [label, *individual, f"{ratio('none', 4):.2f}", f"{ratio('none', 16):.2f}", *batched, f"{expected:.3f}"]
     return row, savings
 
 
