@@ -1,12 +1,11 @@
 \begin{figure*}[t]
   \centering
   \includegraphics[width=\textwidth]{figures/headroom.pdf}
-  \caption{Validation bytes saved relative to Single at 32\,KiB
-  on the same stream and seed. The solid curves average the relative
-  savings over seeds 1--3. At each budget we select one simple split for all
-  three seeds by its mean percentage saving over the same-budget single dictionary.
-  The dashed curve shows a single dictionary trained and tuned on validation
-  itself, measured only for seed~1. All dictionaries use tuned FastCOVER.}
+  \caption{Validation bytes saved by Single (circles), the best simple
+  split (squares) and the hindsight dictionary (triangles), each relative
+  to Single at 32\,KiB on the same stream and seed. Solid curves average
+  seeds 1--3. The dashed curve uses one dictionary trained and tuned on
+  validation itself (seed~1). All three use tuned FastCOVER.}
   \Description{Seven budget curves. On AIT and RE3-TT the selected simple split
   gains more as the budget grows. On the BGL control a larger single dictionary
   loses ground relative to the 32 KiB reference.}
