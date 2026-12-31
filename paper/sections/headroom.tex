@@ -1,18 +1,15 @@
-\subsection{Potential gains from dictionary allocation}
+\subsection{Gains from multiple dictionaries}
 \label{sec:headroom}
 
 % Diagnostics on the validation block (hindsight training needs the scored block itself, which the
 % protocol allows only for validation). Sources: results/2026-11-24/25-headroom-report.md,
 % results/2026-11-26-curve-report.md, results/2026-11-30-curve-report.md, results/2026-11-26-refit-report.md.
 
-We first use the validation block to measure how much simple
-partitions can save over a single tuned dictionary.
-
-\paragraph{Splitting under a fixed budget.}
-Figure~\ref{fig:headroom} compares the return from a larger single dictionary
-with the return from splitting the same budget. On AIT, expanding one dictionary
+Given more space, should a store enlarge its dictionary or train
+several smaller ones? Figure~\ref{fig:headroom} compares Single
+with simple splits on the validation block. On AIT, expanding one dictionary
 from 32 to 512\,KiB saved 10.2\% on average. At 32\,KiB, splitting by log type
-saved another 3.4\% relative to one dictionary at that budget. At 512\,KiB,
+saved 3.4\% relative to one dictionary at that budget. At 512\,KiB,
 splitting by source saved 16.0\% relative to one 512\,KiB dictionary.
 On RE3-TT the larger single dictionary saved only 3.2\% over the 32\,KiB
 reference, while a simple split saved 14.9\% over one dictionary at 512\,KiB.
@@ -20,26 +17,11 @@ The winning split in this diagnostic uses validation outcomes to choose its
 grouping and allocation. It measures the opportunity available to a method
 that must make that choice earlier.
 
-\begin{figure*}[t]
-  \centering
-  \includegraphics[width=\textwidth]{figures/headroom.pdf}
-  \caption{Validation frame bytes saved relative to one mining-trained 32\,KiB
-  dictionary on the same corpus and seed. The solid curves average the relative
-  savings over seeds 1--3. At each budget we select one simple split for all
-  three seeds by its mean percentage saving over the same-budget single dictionary.
-  The dashed curve shows a single dictionary trained and tuned on validation
-  itself, measured only for seed~1. All dictionaries use tuned FastCOVER.}
-  \Description{Seven budget curves. On AIT and RE3-TT the selected simple split
-  gains more as the budget grows. On the BGL control a larger single dictionary
-  loses ground relative to the 32 KiB reference.}
-  \label{fig:headroom}
-\end{figure*}
-
-\paragraph{Sensitivity to the training sample.}
-A separate diagnostic kept the tree frontier, dictionary sizes and trainer
-parameters fixed and varied the training records. At 32\,KiB, training on the
+The age of the training records also affects the return from extra
+space. We kept the groups, sizes and trainer parameters of Tree
+fixed and varied the training records. At 32\,KiB, training on the
 validation records themselves saved 0.4\% on AIT and 6.9\% on RE3-TT relative
 to the mining-trained split. At 512\,KiB the corresponding savings rose to
-10.4\% and 23.6\%. We obtained part of this gain before validation. Drawing half of each group's sample from the preceding scoring block saved
+10.4\% and 23.6\%. Drawing half of each group's sample from the preceding scoring block saved
 1.5\% on AIT and 5.8\% on RE3-TT at 512\,KiB. At 32\,KiB the same recency
 rule increased bytes on both streams.

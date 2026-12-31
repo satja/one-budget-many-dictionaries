@@ -51,7 +51,7 @@ def main():
             sizes.append(mean(size))
         for ax, values in zip(axes, (costs, sizes)):
             ax.plot(range(5), values, color=("#135D77", "#AC471B")[i], marker=("o", "s")[i],
-                    linestyle=("-", "--")[i], markersize=4, linewidth=1.35, label=("Tree", "Equal, full")[i], clip_on=False)
+                    linestyle=("-", "--")[i], markersize=4, linewidth=1.35, label=("Tree (proposed)", "Equal, full")[i], clip_on=False)
             if role == "strongest":
                 capped = [values[BUDGETS.index(b)] for b in selected]
                 ax.plot(range(5), capped, color="#533477", marker="^", markerfacecolor="white",
@@ -72,7 +72,7 @@ def main():
     axes[1].set_xticklabels(BUDGETS)
     axes[1].set_xlabel("Serialized budget (KiB)", fontsize=8, labelpad=2)
     axes[0].legend(loc="upper center", bbox_to_anchor=(.43,1.35), ncol=3, fontsize=7, frameon=False,
-                   columnspacing=.9, handletextpad=.4, handlelength=1.6)
+                   columnspacing=.75, handletextpad=.35, handlelength=1.2)
     fig.subplots_adjust(left=.205, right=.95, top=.865, bottom=.16, hspace=.16)
     fig.savefig(REPO_ROOT / "paper/figures/allocation.pdf", metadata={"CreationDate": None})
     (RESULTS / "revision-allocation-example.md").write_text("\n".join(lines)+"\n")

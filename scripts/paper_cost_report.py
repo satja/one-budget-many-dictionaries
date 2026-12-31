@@ -25,7 +25,7 @@ def at_budget(rec):
 def main():
     lines = [r"\begin{tabular}{lrrrrrr}", r"\toprule",
              r" & \multicolumn{2}{c}{Compress} & \multicolumn{2}{c}{Decompress} & \multicolumn{2}{c}{Loaded MiB} \\",
-             r"Corpus & Split & Single & Split & Single & Split & Single \\", r"\midrule"]
+             r"Corpus & Tree & Single & Tree & Single & Tree & Single \\", r"\midrule"]
     ait = []
     for corpus, label in LABELS.items():
         rows = []

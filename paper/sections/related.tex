@@ -20,25 +20,18 @@ segments for coverage~\cite{liao2016rlz}. Tong et~al.\ prune RLZ dictionaries by
 contribution~\cite{tong2014pruning} and add small auxiliary dictionaries as a collection
 grows~\cite{tong2014auxiliary}. We use an existing trainer to estimate the benefit of assigning bytes to different source groups.
 
-\paragraph{Random access to compressed strings.}
-FSST~\cite{fsst} substitutes short byte sequences with codes from a
+\paragraph{Independent access to compressed records.}
+FSST~\cite{fsst} replaces short byte sequences with codes from a
 shared symbol table. OnPair~\cite{onpair} builds longer entries by
-merging adjacent substrings while scanning a sample. Both preserve
-independent string access. Their symbol choices interact because
-encoding one substring changes which adjacent substrings remain
-available. Our optimization operates one level higher. Once we have
-measured the cost of each group at each size, the cost of serving
-disjoint groups is additive. This property permits exact allocation
-within the tree even though the underlying trainers are heuristic.
+merging adjacent substrings in a sample. Both preserve independent
+string access. Our optimizer can allocate space exactly despite
+heuristic trainers because the measured costs of disjoint groups
+add across independently compressed records.
 
-\paragraph{Choosing encodings in a storage engine.}
-BtrBlocks~\cite{btrblocks} uses sampling to choose lightweight encodings
-for columnar data, including combinations of dictionary encoding and
-FSST. A column segment provides a natural boundary for that choice.
-In a multiplexed log, a format may recur at widely separated positions.
-Our groups can thus span many noncontiguous records. They compete for
-a single space budget, so the cheapest choice for one group depends
-on how other groups can use those bytes.
+BtrBlocks~\cite{btrblocks} samples column segments to choose among
+encodings, including dictionary encoding and FSST. In a log stream,
+records of one format may recur at widely separated positions.
+Our groups can span those records and compete for a common budget.
 
 \paragraph{Log representations.}
 CLP~\cite{clp} separates a message into a log type and variables and
@@ -58,19 +51,13 @@ Its cache introduces a dependency on preceding records that a point
 reader with only a frame and a static dictionary cannot resolve.
 
 \paragraph{How systems assign dictionaries.}
-Facebook's managed compression is a close production precedent. It groups cache values
-using the structure of their keys, trains dictionaries for high-volume categories, and
-compares replacement dictionaries with those in use~\cite{managed}. RocksDB trains a
+Facebook groups cache values by key structure, trains dictionaries
+for high-volume categories and checks replacements against deployed
+dictionaries~\cite{managed}. RocksDB trains a
 dictionary from data blocks within an SST file and stores it in that file so blocks remain
 independently readable~\cite{rocksdb}. The sqlite-zstd extension lets the application
 supply a SQL expression that selects a dictionary group for each row~\cite{sqlitezstd}.
-These designs motivate our source, host and log-type baselines. We ask when measured
-compression costs justify learning both the grouping and the allocation under a common
-limit on serialized bytes. Dictionary delivery is a separate problem. For example,
-HTTP clients and servers can negotiate reuse of a previously delivered resource as a
+These designs motivate our source, host and log-type baselines.
+Dictionary delivery is a separate problem. For example, HTTP can
+negotiate reuse of a previously delivered resource as a
 dictionary~\cite{rfc9842}.
-
-\paragraph{Benchmarks.} LogHub~\cite{loghub} and RCAEval~\cite{rcaeval} collect logs and telemetry
-for log analysis and root-cause analysis. AIT-LDS~\cite{aitlds} provides labelled enterprise logs
-for intrusion detection. We reuse them with time-ordered splits and a
-fixed accounting of frame bytes for compression.

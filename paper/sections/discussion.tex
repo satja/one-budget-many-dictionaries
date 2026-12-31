@@ -1,40 +1,32 @@
 \section{Discussion and Limitations}
 \label{sec:discussion}
 
-\paragraph{What a label reveals.}
-The host key in Mix identifies the constituent system by construction.
-It can separate two otherwise rare sources even when both fall outside
-the tree's individual units. Once pooled into the same unit, they must
-share a route under every frontier, regardless of budget. This gives
-a reason to retain a host baseline even when a similarity tree captures
-the formats of the largest sources. It also limits the interpretation
-of Mix as a model of production traffic.
+A store with a useful grouping key can often dispense with
+clustering. On OTel, optimizing sizes by service comes within
+0.04\% of Tree at every budget. On AIT, grouping by log type
+recovers much of the advantage Tree has over grouping by source.
 
-\paragraph{What the guard protects.}
-The guard compares a split with the cheapest root on the scoring sample.
-On BGL the fallback uses 16\,KiB even when the budget is 512\,KiB.
-It therefore competes with larger single dictionaries and with
-label-based partitions that retain node-specific content. At 32\,KiB
-the validation winner uses a single dictionary with parameters
-tuned on the recent mining window. With a budget ceiling this configuration
-remains the validation winner through 256\,KiB. At 512\,KiB an
-even split among 16 groups wins. On the later test block the
-16\,KiB fallback loses by 0.71\% at the first four ceilings and
-wins by 2.32\% at the largest. The guard compares estimated costs within a tree.
-It has no estimate of the return from a different sampling rule
-or a partition outside that tree.
+Labels can even preserve information lost during clustering.
+In Mix, the host key identifies the constituent system by
+construction. It can separate two rare sources that Tree pools
+into one unit. Those sources must share a route under every
+frontier, however large the budget. This feature of Mix limits
+how closely it models production traffic.
 
-\paragraph{Scope.}
-The two Train Ticket suites share an application, and Mix includes
-a sample of BGL. All budgets and ablations on a stream
-use the same test records. The counts summarize how often a decision
-helps across the grid. They represent six mixed workloads.
+The guard compares a split with the best root dictionary on the
+scoring sample. Other sampling rules may yield a better dictionary. On BGL it keeps a 16\,KiB dictionary
+at every budget. Rules selects a single dictionary tuned on recent
+records through 256\,KiB and an even split among 16 groups at
+512\,KiB. On the test block the fallback uses 0.71\% more bytes
+than Rules at the first four ceilings and saves 2.32\% at the largest.
 
-\paragraph{Deployment costs.}
-Prepared dictionaries can use five times the memory of one
-dictionary at the same serialized budget. On AIT, imposing a
-common memory limit reverses the choice. Our measurements cover
-one preloaded generation. Readers must retain access to every
-dictionary named by a live frame, so rotating dictionaries can
-increase memory pressure further. Cache misses, routing, network
-distribution and cold starts can change the trade-off in a store.
+The win counts summarize six mixed workloads at five budgets.
+All budgets for a stream reuse the same test records, the two
+Train Ticket suites share an application, and Mix includes a
+sample of BGL.
+
+With equal memory limits, Single wins on AIT and Mix even with one
+generation of dictionaries loaded. Rotation can increase memory use
+further because readers need access to every dictionary named by a
+live frame. Routing, cache misses, network distribution and cold
+starts can also affect serving costs.

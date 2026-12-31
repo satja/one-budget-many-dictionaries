@@ -12,7 +12,7 @@ from revision_report import (BUDGETS, DIGEST, FROZEN, HEADERS, LABELS, PLAN, RES
                              compact, read, reductions, write_table)
 
 FIXED = "tuned/mining-source16-total"
-VARIANTS = {"equal": "Even", "proportional": "Volume", "label-dp": "Labels", "fixed": "TS16p"}
+VARIANTS = {"equal": "Even", "proportional": "Volume", "label-dp": "Labels", "fixed": "SourceProp"}
 
 
 @lru_cache(maxsize=24)
@@ -80,13 +80,13 @@ def main():
              "over the available sizes up to B, breaking ties towards the smaller size.",
              "For a pool this is the minimum over its per-size winners. Positive savings favour the tree.",
              "Intervals use the frozen paired bootstrap. The cap rule was added after viewing the results.",
-             "Fixed uses six-sample tuned FastCOVER on up to 16 source groups with proportional shares.",
+             "SourceProp uses six-sample tuned FastCOVER on up to 16 source groups with proportional shares.",
              "Even and Volume retain the frontier at their selected size. Labels optimizes sizes on labels.",
              "Calls count seed 1 including failed attempts. Sweep includes original tuning once per layout",
              "and all matched retraining. Distinct requests use grouping key, member list, size, trainer,",
              "parameters and sampling rule including seed offset. IDs can be reassigned in this estimate.",
              "Different sampling rules can still yield the same records.",
-             "Fixed and Sweep accumulate across sizes. Winner rebuilds one layout.", ""]
+             "SourceProp and Sweep accumulate across sizes. Winner rebuilds one layout.", ""]
     for corpus, label in LABELS.items():
         rec = json.loads((RESULTS / f"revision-reserve-{corpus}/record.json").read_bytes())
         if (rec["freeze_sha256"] != DIGEST or rec["frozen_commit"] != FROZEN or rec["dataset"] != corpus
@@ -114,15 +114,16 @@ def main():
             raise ValueError("incomplete fit identities")
         if len(counts) != len(fair[0]["results"]):
             raise ValueError("duplicate layout")
-        refs = {tag: [label + " (" + name + ")"] for tag, name in (("strongest", "all"), ("builtin", "one"))}
+        references = {"single": "Single", "builtin": "Pool", "strongest": "Rules"}
+        refs = {tag: [f"{label} ({name})"] for tag, name in references.items()}
         val = {tag: [label, name] for tag, name in VARIANTS.items()}
         cost = [label]
         pools = defaultdict(dict)
         lines.extend([f"## {label}", "", "### Held-out reductions (%)", "",
                       "| Cap KiB | Pool | Selected KiB | Rule | Mean [95% interval] |", "|---|---|---|---|---|"])
         details = ["", "### Validation reductions (%) and trainer calls", "",
-                   "| Cap KiB | Even KiB / % | Volume KiB / % | Labels KiB / % | Fixed KiB / % | "
-                   "Tree | Winner | Fixed | Sweep at cap only | Sweep |", "|" + "---|" * 10]
+                   "| Cap KiB | Even KiB / % | Volume KiB / % | Labels KiB / % | SourceProp KiB / % | "
+                   "Tree | Winner | SourceProp | Sweep at cap only | Sweep |", "|" + "---|" * 10]
         for k in BUDGETS:
             cell = cells[k]
             method = scores(rec, cell, "method")
@@ -192,7 +193,7 @@ def main():
     (RESULTS / "revision-cap-report.md").write_text("\n".join(lines)+"\n")
     write_table("cap-reserve.tex", ["Corpus"] + HEADERS, table)
     write_table("cap-validation.tex", ["Corpus", "Variant"] + HEADERS, variants)
-    write_table("training-summary.tex", ["Corpus", "Winner (s)", "Tree (s)", "TS16p", "Labels",
+    write_table("training-summary.tex", ["Corpus", "Winner (s)", "Tree (s)", "SourceProp", "Labels",
                                          "Tree", "Distinct", "Sweep"], summary)
     write_table("cap-cost.tex", ["Corpus"] + HEADERS + ["Labels", "Tree", "Distinct"], costs)
 

@@ -38,49 +38,105 @@ input in Mix comes from a different release, HDFS-v1.
   \input{tables/blocks.tex}
 \end{table*}
 
-\subsection{Splits}
+\subsection{Training, validation and test records}
+\label{sec:splits}
 
-We use the first 40\% of records for mining, the next 10\% for scoring
-and the following 10\% for validation, preserving stream order.
-Boundaries are adjusted to avoid separating equal timestamps where possible.
-Mining supplies the initial samples. Scoring supplies the feedback for
-choosing the partition and the training samples. Validation informs
-algorithm development and comparator selection. The winners at
-each nominal size (\texttt{eda8d5d7}) and the four ablation variants
-use the same test records, the final 8\% of the stream
-(\texttt{reserve}). Validation selects each baseline size within
-the budget. The gap between validation and test covers 32\%
-of the stream. For each held-out comparison we draw
-10,000 paired bootstrap replicates, resampling three training seeds
-and 20 contiguous time sub-blocks with replacement. All seeds and
-both arms share each time draw. We report the 2.5th and 97.5th
-percentiles of the mean percentage savings. These intervals describe
-variation over training samples and time within a stream. We use
-pointwise intervals, with no adjustment across budgets.
+We divide each stream into consecutive blocks by record count,
+keeping equal timestamps together where possible.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrp{.62\columnwidth}@{}}
+\toprule
+Block & Share & Use in the experiment \\
+\midrule
+Mining & 40\% & Build the similarity tree and train candidate
+dictionaries (\S\S\ref{sec:units}--\ref{sec:curves}). \\
+Scoring & 10\% & Measure cost curves, allocate space and choose
+the final dictionaries (\S\S\ref{sec:curves}--\ref{sec:final}). \\
+Validation & 10\% & Develop the method and select baseline rules and sizes. \\
+Intervening & 32\% & Excluded from this evaluation. \\
+Test & 8\% & Measure savings on later records. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The first half of scoring also supplies recent training examples.
+The second half lets us choose among the six candidates
+(\S\ref{sec:final}). Tree has a solution for each budget before
+validation. All test comparisons on a stream use its final block
+(\texttt{reserve} in the artifact).
 
 For streams with at least ten sources, the unseen-source experiment
 (\S\ref{sec:eval-unseen}) holds out each source whose seeded name hash,
 scaled to the unit interval, falls below 0.2. Held-out sources stay
 in their time blocks but take no part in training or tuning.
 
-\subsection{Protocol}
+\subsection{Compression and measurement protocol}
 
 Our dictionary allocation experiments use \zstd{} 1.5.7 at level 3 (the default), standard frames with magic number and
 content size, no checksum, and a dictionary identifier. Identifiers are assigned explicitly from
 32768--65535, so every frame with a dictionary carries the same two-byte field. Each record is one
 frame. We report total frame bytes, headers included.
 
-A dictionary of size $s$ is trained on a uniform sample of about $100s$ bytes of mining records
-(the size \zstd{} recommends), seeded and kept in time order. The \emph{tuned} trainer runs
+For a dictionary of size $s$, we initially sample about $100s$ bytes
+of mining records uniformly, as recommended by \zstd{}. We use a
+fixed seed and keep the sampled records in time order. The \emph{tuned} trainer runs
 FastCOVER over a grid ($k \in \{50, 100, \dots, 6400\}$ doubling, $d \in \{6, 8\}$, skipping
 $k > s$) and keeps the point that compresses a seeded 16\,MiB uniform sample of the scoring block
-best. We use this search for the tuned single dictionary and within each
-tuned split. The \emph{default} trainer follows \texttt{zstd --train},
+best. We use this search for the tuned single dictionary and for
+final training in each tuned split. The \emph{default} trainer follows \texttt{zstd --train},
 using libzstd's own search over $k$ with $d=8$ and scoring on the
-last 25\% of its samples. Dictionaries are finalised at level 3 with their own training sample.
-The primary comparison uses training-sample seeds 1--3. We identify single-seed diagnostics separately.
+last 25\% of its samples. Dictionaries are finalized at level 3 with their own training sample.
+We use training-sample seeds 1--3 unless stated otherwise.
 
 We report $100(1-b/b_{\mathrm{ref}})$ for the total frame bytes $b$
 and reference bytes $b_{\mathrm{ref}}$ on the same records. We average
 these percentages over paired training seeds. Positive values indicate
 a saving. A compression ratio is raw input bytes divided by frame bytes.
+
+For each test comparison we draw 10,000 paired bootstrap replicates,
+resampling three training seeds and 20 contiguous time sub-blocks
+with replacement. Both methods and all seeds share each time draw.
+The 2.5th and 97.5th percentiles of mean percentage savings give a
+95\% interval for variation over training samples and time within a
+stream. Intervals are pointwise, without adjustment across budgets.
+
+\subsection{Methods compared}
+\label{sec:methods}
+
+Table~\ref{tab:methods} separates the choice of groups from the
+choice of sizes. Tree and Labels use the same size optimizer.
+
+\begin{table}[t]
+\centering
+\caption{Dictionary strategies. Tree is the proposed joint optimizer.
+Proportional shares follow each group's volume in mining bytes.}
+\label{tab:methods}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Method & Groups & Dictionary sizes \\
+\midrule
+Single & All sources together & One dictionary \\
+SourceProp & Up to 16 source groups & Proportional \\
+Labels & Fixed by label & Optimized \\
+Even & From Tree & Equal \\
+Volume & From Tree & Proportional \\
+Tree & Chosen from the hierarchy & Optimized \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Single uses tuned FastCOVER on one mining sample.
+SourceProp assigns one group per source. With more than 16 sources,
+it keeps the 15 largest by mining volume and pools the rest. Labels uses the same partition
+except on Mix, where it groups by host. Even and Volume divide space
+among the active groups of Tree, leaving groups assigned zero without
+a dictionary. These four comparisons and Tree use the same final
+tuning grid and six-sample search per active group.
+
+Two further baselines use validation to select a strategy
+(\S\ref{sec:eval-main}). \emph{Pool} selects a conventional single
+dictionary or none. \emph{Rules} also considers simple partitions
+and the six-sample search.

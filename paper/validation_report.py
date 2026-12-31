@@ -101,13 +101,13 @@ def main():
                 [validation_row(c, label) for c, label in LABELS.items()])
     write_table("screening.tex", ["Corpus", *[f"{k} KiB" for k in BUDGETS]],
                 [validation_cells(c, label, cells) for c, label in LABELS.items()])
-    write_table("memory.tex", ["Corpus", "Tree C", "One C", r"$\Delta$C", "Tree D", "One D", r"$\Delta$D"],
+    write_table("memory.tex", ["Corpus", "Tree C", "Single C", r"$\Delta$C", "Tree D", "Single D", r"$\Delta$D"],
                 [memory_row(c, label) for c, label in LABELS.items()])
     rows, savings = zip(*(batch_row(c, label) for c, label in LABELS.items()))
     single, tree = map(median, zip(*savings))
     print(f"Median validation bytes saved over dictionary-free Zstandard at 128 KiB "
           f"({len(rows)} streams, one record per frame): single {single:.1f}%, tree {tree:.1f}%")
-    write_table("batch.tex", ["Corpus", "N1", "One 1", "Tree 1", "N4", "N16", "N64", "One 64", "Read"], rows)
+    write_table("batch.tex", ["Corpus", "N1", "Single 1", "Tree 1", "N4", "N16", "N64", "Single 64", "Read"], rows)
     write_table("streams.tex", ["Corpus", "Mining records", "Scoring records", "Validation records", "Validation MiB"],
                 [stream_row(c, label) for c, label in LABELS.items()])
 

@@ -1,15 +1,21 @@
 \section{Conclusion}
 \label{sec:conclusion}
 
-A dictionary byte has a different return in each group of sources.
-On fixed source partitions, optimizing sizes saves a median 1.36\%
-over proportional allocation on held-out records. A store with
-informative service labels can use the size optimizer directly.
-When the grouping key is unclear, the hierarchy chooses groups and
-sizes together. It saves a median 0.85\% against rules and sizes
-selected for each stream and budget. A fixed proportional rule costs
-less to train, and a single dictionary can win under a tight memory
-limit.
+Two services can generate similar volumes of logs yet benefit
+from very different dictionary sizes. We measure how compression
+improves with size for each group and allocate space accordingly.
+Across six mixed streams and five budgets, Tree combines this
+allocation with sample selection to save a median 8.85\% over
+one tuned dictionary on later records. With the same six-sample
+search, Tree saves a median 5.70\% over equal shares and 1.37\%
+over shares proportional to log volume.
+
+Stores with informative labels can optimize sizes directly.
+When the grouping is unclear, Tree chooses groups and sizes together.
+It beats the validation-selected rule and size in 20 of 30 cases
+with fewer trainer calls than the full search. Either approach lets
+a reader retrieve one record with its dictionary and a standard
+Zstandard decoder.
 
 Future work could optimize dictionary content within each group
 and adapt allocations as source distributions change. Learned

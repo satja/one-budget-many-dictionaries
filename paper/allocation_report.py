@@ -60,7 +60,7 @@ def main():
         rows = {tag: [label, name] for tag, name in VARIANTS.items()}
         direct = [label]
         if label != "Mix":
-            rows["source"] = [label, "L vs. P"]
+            rows["source"] = [label, "Labels vs. SourceProp"]
         lines.extend([f"## {label}", "", "| Ceiling | Comparison | Sizes (KiB) | Mean % [95% interval] |",
                       "|---|---|---|---|"])
         cells = supplement["cells"][corpus]
@@ -94,7 +94,7 @@ def main():
             if label != "Mix":
                 a, b = selected["label-dp"], selected["fixed"]
                 for block, data in (("source", test), ("source-validation", validation)):
-                    compare(block, "Labels vs TS16p" + (" (validation)" if data is validation else ""),
+                    compare(block, "Labels vs SourceProp" + (" (validation)" if data is validation else ""),
                             values(data, a, "label-dp"), values(data, b, "fixed"), f"{a} / {b}", data is test)
         if len(direct) > 1:
             plain.append(direct)
@@ -103,7 +103,7 @@ def main():
     lines.extend(["## Mixed streams", "", "| Comparison | Cases | Median % | Positive | Above zero | Below zero |",
                   "|---|---|---|---|---|---|"])
     names = {**VARIANTS, "equal-same": "Even (same)", "proportional-same": "Volume (same)",
-             "source": "Labels vs. TS16p", "source-validation": "Labels vs. TS16p (validation)"}
+             "source": "Labels vs. SourceProp", "source-validation": "Labels vs. SourceProp (validation)"}
     for key, name in names.items():
         data = tallies[key]
         if len(data) != (25 if key.startswith("source") else 30):

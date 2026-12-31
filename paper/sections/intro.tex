@@ -23,8 +23,8 @@ no dictionary. A dynamic program combines the curves to minimize
 total frame bytes under the budget.
 
 Operators with reliable labels can supply the groups directly.
-Otherwise we build a hierarchy from source content. At each node
-the algorithm compares a shared dictionary with the best division
+When the grouping is unclear, our joint optimizer, \emph{Tree},
+builds a hierarchy from source content. At each node it compares a shared dictionary with the best division
 of space between its children. The same curves serve many budgets.
 Figure~\ref{fig:routing} shows the resulting allocation for ten
 Online Boutique services.
@@ -32,7 +32,7 @@ Online Boutique services.
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/routing.pdf}
-\caption{Online Boutique at 32\,KiB, seed 1. Dots mark the selected
+\caption{Tree (proposed) on Online Boutique at 32\,KiB, seed 1. Dots mark the selected
 frontier. Each shaded pair shares a dictionary. Bars show allocated
 space. The excerpts show part of each service's message field in
 the RCAEval training data~\cite{rcaevaldata}.}
@@ -43,18 +43,17 @@ six remaining services uses its own dictionary of 1 to 4 KiB.}
 \end{figure*}
 
 When do labels suffice? With source groups fixed,
-optimized sizes beat proportional allocation in 19 of 25 held-out
-comparisons across five mixed streams. On the OpenTelemetry stream,
-sizing one dictionary per service comes within 0.04\% of the
-hierarchy at every budget. On enterprise logs at 32\,KiB, the
-hierarchy saves 37.51\% against optimized sizes on a source partition.
+optimized sizes beat proportional allocation in 19 of 25 tests
+on later records across five mixed streams. On the OpenTelemetry stream,
+sizing one dictionary per service comes within 0.04\% of Tree
+at every budget. On enterprise logs at 32\,KiB, Tree saves 37.51\% against optimized sizes on a source partition.
 An operator who knows to group by log type can narrow that gap
 to 2.79\%.
 
 How close can one automatic procedure come to choosing the best
 rule for each workload? We give simple rules the same six training
 samples per group and select both rule and size on validation.
-Across six mixed streams and five budgets the hierarchy saves a
+Across six mixed streams and five budgets, Tree saves a
 median 0.85\% on the subsequent test block. It costs more to train
 than a fixed rule and takes fewer trainer calls than searching
 the full set. We also measure the trade-offs in point reads,

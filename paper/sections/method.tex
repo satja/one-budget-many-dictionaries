@@ -1,14 +1,19 @@
 \section{Method}
 \label{sec:method}
 
-Figure~\ref{fig:workflow} traces training through deployment.
-We fix groups, dictionaries and routes before validation.
-With predefined groups we optimize only sizes (\S\ref{sec:sizing}).
+Figure~\ref{fig:workflow} follows Tree from training to deployment.
+Tree uses two consecutive blocks of
+training records. The \emph{mining} block supplies examples of each
+source's format and the initial dictionary samples. On the later
+\emph{scoring} block we measure how well the dictionaries compress
+new records and choose the groups, sizes and final dictionaries.
+We fix these choices before validation (\S\ref{sec:splits}).
+With predefined groups we optimize only sizes (\S\ref{sec:dp}).
 
 \begin{figure*}[t]
 \centering
 \input{sections/workflow}
-\caption{Training and deployment. Savings are relative to the best single dictionary within budget \B{}.}
+\caption{Tree (proposed), from training to deployment. The split must save at least 1\% over the best root dictionary within budget \B{} on the scoring sample.}
 \label{fig:workflow}
 \Description{Use labeled training records to build a similarity tree and
 measure compression costs. Optimize groups and sizes within the dictionary
@@ -18,7 +23,8 @@ The writer uses the source map to compress each record independently.
 The reader decodes a frame with its dictionary.}
 \end{figure*}
 
-\subsection{Units and similarity tree}
+\subsection{Building the similarity tree}
+\label{sec:units}
 
 With at most 64 sources, each source forms a unit. Otherwise we
 keep the 63 largest sources by mining bytes and pool the rest in
@@ -39,6 +45,7 @@ To decode a checkout record, the reader looks up the dictionary
 ID in its frame and can skip all cart records.
 
 \subsection{Cost curves}
+\label{sec:curves}
 
 At each node $v$, dictionary sizes $s$ double from 1\,KiB to the
 largest budget. We target $100s$ mining bytes and require at least
@@ -54,6 +61,7 @@ the 127 nodes yielded 980 node--size pairs through 512\,KiB and 2,686
 trainer calls for seed~1.
 
 \subsection{Tree allocation by dynamic programming}
+\label{sec:dp}
 
 Measure sizes in KiB and set $K=\lfloor B/(1\,\mathrm{KiB})\rfloor$.
 Let $S_v$ contain zero and the sizes successfully trained at $v$.
@@ -87,20 +95,20 @@ min-plus convolution takes $O(UK^2)$ time in total after training.
 The tables and backpointers occupy $O(UK)$ space. Our implementation
 also materializes one $O(K^2)$ array of child sums at a time.
 
-\paragraph{Optimizing sizes for a known partition.}\label{sec:sizing}
+\paragraph{Optimizing sizes for a known partition.}
 Place the supplied groups at the leaves of any binary tree and
 omit $h_v$ at internal nodes. The inner minimum combines their cost
 curves without merging groups. The tree affects only the order of
 computation.
 
-\paragraph{Guard against splitting on noise.}\label{sec:guard}
+\subsection{Choosing the final dictionaries}
+\label{sec:final}
+
 Selecting among many frontiers on one sample can inflate estimated
-savings. Before final training, we keep the root if the selected
+savings. Before final training, Tree keeps the root if the selected
 frontier saves less than 1\% over the best root dictionary within
 \B{}. We fixed this threshold after a failure on the BGL control
 during development (\S\ref{sec:eval-ablation}).
-
-\subsection{Per-group choice of the dictionary}
 
 For each active group we train six candidate dictionaries on three
 mining-only and three mixed samples. We use the run seed plus
@@ -118,6 +126,7 @@ with \texttt{ZDICT\_finalizeDictionary}~\cite{zstd} and keep the new
 version if it improves the judge score.
 
 \subsection{Deployment}
+\label{sec:deployment}
 
 Each installed dictionary has a distinct identifier. For a known source,
 the writer looks up the group and emits a standard frame. The reader
