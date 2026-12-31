@@ -38,14 +38,15 @@ def streams():
     for corpus, label in list(LABELS.items()) + [("loghub-hdfs-v2", "HDFS-v2")]:
         sp = json.loads((REPO_ROOT / f"splits/v1/{corpus}.json").read_bytes())
         blocks = {b["name"]: b for b in sp["blocks"]}
-        row = [label] + [f"{blocks[k]['n_records']:,}" for k in ("mining", "scoring", "validation")]
+        row = [label, f"{sp['source_holdout']['distinct_sources']:,}"]
+        row += [f"{blocks[k]['n_records']:,}" for k in ("mining", "scoring", "validation")]
         row.append(f"{blocks['validation']['record_bytes']/2**20:,.1f}")
         if corpus in LABELS:
             row += [f"{blocks['reserve']['n_records']:,}", f"{blocks['reserve']['record_bytes']/2**20:,.1f}"]
         else:
             row += ["---", "---"]
         rows.append(row)
-    write_table("blocks.tex", ["Corpus", "Mining", "Scoring", "Validation", "Val. MiB", "Test", "Test MiB"], rows)
+    write_table("blocks.tex", ["Corpus", "Sources", "Mining", "Scoring", "Validation", "Val. MiB", "Test", "Test MiB"], rows)
 
 
 def comparison(block):

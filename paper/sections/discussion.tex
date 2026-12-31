@@ -1,18 +1,15 @@
 \section{Discussion and Limitations}
 \label{sec:discussion}
 
-For a store that already groups logs by service, the first question
-is whether those groups separate the message formats. If they do,
-Labels can use the existing routes and optimize only dictionary
-sizes. On OTel, Labels comes within 0.04\% of Tree at every budget
-and requires fewer trainer calls (Table~\ref{tab:sweep}).
+If service labels separate message formats, a store can keep its
+routes and optimize sizes with Labels. On OTel this comes within
+0.04\% of Tree at every budget with fewer trainer calls
+(Table~\ref{tab:sweep}).
 
-When several sources share a format and the grouping key is
-unclear, Tree can discover which sources benefit from sharing a
-dictionary. On AIT the choice matters most when space is scarce.
-Tree saves 37.51\% over Labels at 32\,KiB and 1.01\% at 512\,KiB.
-An operator who recognizes that log type is informative can
-recover much of the small-budget gain with a simple rule.
+When several sources share a format, Tree can discover which
+benefit from sharing a dictionary. On AIT, Tree saves 37.51\%
+over Labels at 32\,KiB and 1.01\% at 512\,KiB. Grouping by log
+type recovers much of the small-budget gain.
 
 Single is a practical starting point when memory is tight or much
 of the traffic comes from new sources. Under equal memory limits,
@@ -32,7 +29,7 @@ the scoring sample. On BGL it keeps a 16\,KiB dictionary at every
 budget. A single dictionary tuned on recent records saves slightly
 more space at the first four ceilings.
 
-The win counts summarize six mixed workloads at five budgets.
-All budgets for a stream reuse the same test records, the two
-Train Ticket suites share an application, and Mix includes a
-sample of BGL.
+Five of the six mixed streams come from testbeds, demos or
+benchmarks. The two Train Ticket suites share an application,
+and Mix includes BGL. Each stream reuses the same test records
+at all five budgets.

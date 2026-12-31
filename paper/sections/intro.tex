@@ -14,9 +14,10 @@ source may save too few bytes to justify its own dictionary.
 How should the collector divide 32--512\,KiB of dictionary space
 among its sources?
 
-Volume alone can be misleading. On our enterprise stream, two
-groups contribute 826 and 673\,MB of training records. At a 32\,KiB
-budget our algorithm assigns them 16 and 2\,KiB. The key measurement
+Volume alone can be misleading. On AIT, a simulated enterprise
+network, two groups contribute 826 and 673\,MB of mining data.
+With a 32\,KiB budget and seed~1, our algorithm assigns them
+16 and 2\,KiB, respectively. The key measurement
 is how many frame bytes each group saves with more dictionary space.
 We measure this curve on a later sample, including the cost of using
 no dictionary. A dynamic program combines the curves to minimize
@@ -46,7 +47,7 @@ When do labels suffice? With source groups fixed,
 optimized sizes beat proportional allocation in 19 of 25 tests
 on later records across five mixed streams. On the OpenTelemetry stream,
 sizing one dictionary per service comes within 0.04\% of Tree
-at every budget. On enterprise logs at 32\,KiB, Tree saves 37.51\% against optimized sizes on a source partition.
+at every budget. On AIT at 32\,KiB, Tree saves 37.51\% against optimized sizes on a source partition.
 An operator who knows to group by log type can narrow that gap
 to 2.79\%.
 

@@ -120,6 +120,7 @@ def main():
     table, variants, costs, summary = [], [], [], []
     estimates = {}
     tally = defaultdict(list)
+    single_check = []
     lines = ["# Budget ceilings, exploratory reanalysis", "",
              f"Archived freeze {FROZEN}. No new held-out scores.",
              "At cap B keep the tree at B. Each reference minimizes summed validation bytes",
@@ -192,6 +193,18 @@ def main():
                 if tag in refs:
                     estimates[label, k, tag] = point, lo, hi
                     refs[tag].append(f"{size} / {compact(point)} [{compact(lo)}, {compact(hi)}]")
+            # Only validation has the six-sample version of the tuned single dictionary.
+            six = []
+            for run, ref in zip(fair, cell["roles"]["single"]):
+                r, = [r for r in run["results"] if r["kib"] == k and
+                      r["comparator"] == "tuned/mining-source1-total"]
+                if r["source"] != ref or r["original_bytes"] != ref["validation_bytes"]:
+                    raise ValueError("unmatched Single training run")
+                six.append(r["compressed_bytes"])
+            pools["six-single"][k] = six
+            if label != "BGL":
+                single_check.append([saving(pools[t][choose(pools[t])], training)
+                                     for t in ("single", "six-single")])
             row = [str(k)]
             for tag in VARIANTS:
                 values = []
@@ -241,6 +254,13 @@ def main():
         points, lower, upper = zip(*values)
         ci = "– | –" if tag in VARIANTS else f"{sum(x > 0 for x in lower)} | {sum(x < 0 for x in upper)}"
         lines.append(f"| {tag} | {median(points):+.4f} | {sum(x > 0 for x in points)} | {ci} |")
+    if len(single_check) != 30:
+        raise ValueError("incomplete Single comparison")
+    ordinary, six = map(median, zip(*single_check))
+    lines.extend(["", "### Single on validation only", "",
+                  "Median Tree savings on the same 30 mixed-stream validation cases,",
+                  "with each version of Single selecting its own size up to the ceiling.",
+                  f"Without six-sample search: {ordinary:+.4f}%. With search and re-finalization: {six:+.4f}%."])
     (RESULTS / "revision-cap-report.md").write_text("\n".join(lines)+"\n")
     write_table("cap-reserve.tex", ["Corpus"] + HEADERS, table)
     plot_savings(estimates)

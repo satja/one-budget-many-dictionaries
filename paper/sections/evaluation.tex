@@ -92,14 +92,16 @@ The winning rule varies by stream and budget (Table~\ref{tab:main}).
 On AIT, the preferred grouping switches from log type to source
 at 128\,KiB. On RE3-OB, equal shares by source win at every budget.
 
-Giving Rules the same sample search narrows the advantage of Tree.
-At 128\,KiB on RE3-OB the saving falls
-from 8.26\% against conventional training to 2.73\% against matched
-training. On AIT the corresponding change is from 3.88\% to 0.16\%.
-At 32\,KiB on AIT, by contrast, Tree retains a 5.12\% advantage
-over the best log-type rule. The same 32\,KiB budget gives the
-largest loss on RE3-TT, where Tree uses 4.04\% more
-bytes than a proportional source split.
+On validation at 128\,KiB, Tree saves 8.26\% on RE3-OB against
+the best rule without the six-sample search and 2.73\% with it.
+On AIT the corresponding savings are 3.88\% and 0.16\%.
+On validation at 32\,KiB with the search, Tree saves 5.12\% over the best log-type rule on AIT but uses
+4.04\% more bytes than a proportional source split on RE3-TT.
+
+In a validation-only comparison across the six mixed streams
+and five ceilings, giving Single the six-sample search and
+re-finalization reduces Tree's median saving from 11.87\% to
+10.60\%. Each version of Single selects its own size.
 
 \subsection{Compression on unseen records}
 \label{sec:heldout}
@@ -123,9 +125,12 @@ Tree saves 6.9--16.7\% over Pool on five mixed streams. On Mix it
 uses 2.8\% more. Although host grouping wins on validation, one
 dictionary generalizes better on this later block.
 
-Against Rules, Tree saves a median 0.85\% and wins 20 of 30 cases.
+Against Rules, Tree saves a median 0.85\% and wins 20 of 30 cases
+(Table~\ref{tab:ablation}).
 Eleven intervals lie above zero and five below. All five losses
-with intervals below zero occur on RE3-OB. On AIT, Tree saves
+with intervals below zero occur on RE3-OB. At 32\,KiB on RE3-TT,
+the 4.04\% validation loss becomes a 2.73\% test gain, with an
+interval spanning zero. On AIT, Tree saves
 4.80\% at 64\,KiB. The largest mean saving, 7.04\% on RE3-TT at
 64\,KiB, has a wide interval spanning a 1.0\% loss to a 19.0\% gain.
 Restricting Rules to $b=B$ gives a median saving of 1.09\% and
@@ -245,13 +250,17 @@ has a further option, batching. We compare both choices on validation.
 FSST and OnPair train on the same uniform sample of about 13.1\,MB
 per stream, matching the training target for one 128\,KiB dictionary.
 Tree samples each group separately (\S\ref{sec:benchmark}).
-We charge the FSST symbol table and the OnPair header, tokens and
-token offsets against the budget. OnPair uses 12-bit tokens.
-We exclude external record offsets and verify every decoded record.
+We count the FSST symbol table and the OnPair header, tokens and
+offsets against the budget. We use 12-bit OnPair codes to limit
+the dictionary to 4{,}096 tokens. With at most 16 bytes per token,
+4{,}097 four-byte offsets and a 17-byte header, the dictionary
+occupies at most 81{,}941 bytes. We exclude external record offsets
+and verify every decoded record.
 
-Increasing the sample from 256 records cuts OnPair's payload by
-5.9--21.6\% across the seven streams. OnPair wins on BGL and Mix
-(Table~\ref{tab:codecs}). Tree leads on the other five streams
+Training OnPair on about 13.1\,MB per stream instead of a uniform
+sample of 256 records reduces its validation payload by 5.9--21.6\%.
+OnPair wins on BGL and Mix (Table~\ref{tab:codecs}). Tree leads on
+the other five streams, narrowly on RE3-OB (5.92 versus 5.69),
 while retaining the standard \zstd{} decoder.
 
 \begin{table}[t]
@@ -262,9 +271,13 @@ at 128\,KiB, seed 1. Bold marks the highest ratio per stream.}
 \input{tables/record-codecs.tex}
 \end{table}
 
-For pattern-based compression (PBC), we use published results
-(\S\ref{sec:related}). Our small BGL trial matched 233 of 256
-training records and no validation records.
+The artifact reports separate trials of pattern-based compression
+(PBC) with 96 and 256 training records. We kept these samples
+small across all streams because runs with 256 records already
+exceeded ten minutes on AIT and OTel. On BGL, the published
+PBC-FSST result is 14.6\% of input (\S\ref{sec:related}), compared
+with 42.4\% for Tree under our chronological split and training
+protocol.
 
 With one record per frame and a 128\,KiB dictionary budget,
 median savings over dictionary-free \zstd{} across the seven
@@ -329,10 +342,11 @@ fit. Distinct estimates the sweep with repeated requests pooled.}
 \end{table*}
 
 Probing improves on the default route on all six streams
-(Table~\ref{tab:probe}). On AIT the excess over one dictionary
-falls from 114.1\% to 10.7\%, and on RE2-TT from 17.7\% to 1.3\%.
-The remaining AIT loss reverses a 2.8\% validation gain. A store
-expecting many new sources may benefit from a general dictionary.
+(Table~\ref{tab:probe}). It narrows the gap to Single on all five
+mixed streams. Tree's excess over Single falls from 114.1\%
+to 10.7\% on AIT and from 17.7\% to 1.3\% on RE2-TT. On BGL, Tree saves 0.2\% with an interval
+spanning zero. A store expecting many new sources may benefit
+from a general dictionary.
 
 \subsection{Training time, throughput and memory}
 \label{sec:eval-cost}
@@ -357,7 +371,7 @@ identifiers can be reassigned. Calls vary in cost, so these counts
 cannot establish a speedup. The artifact gives the complete grid.
 
 To illustrate how these costs accumulate, consider a separate
-AIT build at 128\,KiB, training and validation took
+AIT build at 128\,KiB, where training and validation took
 156.9 seconds for Tree and 12.0 seconds for Single.
 At $10^9$ records per day for 30 days, the observed validation
 difference of 17.7 bytes per record would save 530\,GB. Encoding

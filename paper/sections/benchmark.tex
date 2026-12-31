@@ -32,8 +32,8 @@ input in Mix comes from a different release, HDFS-v1.
 
 \begin{table*}[t]
   \centering
-  \caption{Record counts and input volumes by block. Volumes exclude the
-  newline used for storage. HDFS-v2 is a validation-only control.}
+  \caption{Distinct sources per stream, record counts and input volumes
+  by block. Volumes exclude storage newlines. HDFS-v2 is a validation-only control.}
   \label{tab:corpora}
   \input{tables/blocks.tex}
 \end{table*}
@@ -55,8 +55,9 @@ dictionaries (\S\S\ref{sec:units}--\ref{sec:curves}). \\
 Scoring & 10\% & Measure cost curves, allocate space and choose
 the final dictionaries (\S\S\ref{sec:curves}--\ref{sec:final}). \\
 Validation & 10\% & Develop the method and select baseline rules and sizes. \\
-Intervening & 32\% & Excluded from this evaluation. \\
-Test & 8\% & Measure savings on later records. \\
+First test & 8\% & Compare Tree with fewer baselines. \\
+Reserved & 24\% & Unused. \\
+Final test & 8\% & Measure savings on later records. \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -64,8 +65,14 @@ Test & 8\% & Measure savings on later records. \\
 The first half of scoring also supplies recent training examples.
 The second half lets us choose among the six candidates
 (\S\ref{sec:final}). Tree has a solution for each budget before
-validation. All test comparisons on a stream use its final block
-(\texttt{reserve} in the artifact).
+validation.
+
+On the first test block we compared Tree with a narrower set of
+baselines. We kept Tree and its dictionaries unchanged, extended
+the six-sample search to the baselines and added a separate routing
+experiment for new sources. We left the next three blocks unused
+and report all test results on the final test block so that the
+expanded comparison uses fresh records.
 
 For streams with at least ten sources, the unseen-source experiment
 (\S\ref{sec:eval-unseen}) holds out each source whose seeded name hash,

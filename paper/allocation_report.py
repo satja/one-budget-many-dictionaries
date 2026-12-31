@@ -12,6 +12,7 @@ from revision_report import (BUDGETS, DIGEST, FROZEN, HEADERS, LABELS, PLAN, RES
 
 SUPPLEMENT = PLAN.with_name("allocation-freeze.json")
 COMMIT = "d082c9e81ac77f92e2428f7d58ec071305e961ad"
+PRIMARY = {"single": "Single", "builtin": "Pool", "strongest": "Rules"}
 
 
 def read_scores(corpus, block, digest):
@@ -86,6 +87,10 @@ def main():
                     direct.append(r"\textbf{" + n + "}" if lo > 0 or hi < 0 else n)
                 if grid:
                     rows[key].append(f"{point:+.2f}" if abs(point) >= 0.005 else "0.00")
+            for role, name in PRIMARY.items():
+                options[role][k] = [r["validation_bytes"] for r in original[k]["roles"][role]]
+                b = choose(options[role])
+                compare(role, f"Tree vs {name}", tree, scores(parent, original[b], role), f"{k} / {b}")
             for tag, name in VARIANTS.items():
                 b = selected[tag]
                 compare(tag, f"Tree vs {name}", tree, values(test, b, tag), f"{k} / {b}", True)
@@ -102,7 +107,7 @@ def main():
         lines.append("")
     lines.extend(["## Mixed streams", "", "| Comparison | Cases | Median % | Positive | Above zero | Below zero |",
                   "|---|---|---|---|---|---|"])
-    names = {**VARIANTS, "equal-same": "Even (same)", "proportional-same": "Volume (same)",
+    names = {**PRIMARY, **VARIANTS, "equal-same": "Even (same)", "proportional-same": "Volume (same)",
              "source": "Labels vs. SourceProp", "source-validation": "Labels vs. SourceProp (validation)"}
     for key, name in names.items():
         data = tallies[key]

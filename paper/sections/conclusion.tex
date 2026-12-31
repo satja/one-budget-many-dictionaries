@@ -11,11 +11,12 @@ search, Tree saves a median 5.70\% over equal shares and 1.37\%
 over shares proportional to log volume.
 
 Stores with informative labels can optimize sizes directly.
-When the grouping is unclear, Tree chooses groups and sizes together.
-It beats the validation-selected rule and size in 20 of 30 cases
-with fewer trainer calls than the full search. Either approach lets
-a reader retrieve one record with its dictionary and a standard
-Zstandard decoder.
+Learning the groups as well saves a median 0.18\% over Labels.
+On AIT at 32\,KiB, Tree saves 37.51\% over Labels and 2.79\%
+over a proportional split by log type. Tree beats the best rule
+and size selected on validation in 20 of 30 cases with fewer
+trainer calls than the full search. Both Labels and Tree preserve
+independent reads with a standard Zstandard decoder.
 
 Future work could optimize dictionary content within each group
 and adapt allocations as source distributions change. Learned
